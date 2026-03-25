@@ -1,0 +1,1001 @@
+Student_ID,Gender,Age,Department,Attendance,Midterm_Score,Final_Score,Assignments_Avg,Quizzes_Avg,Participation_Score,Projects_Score,Total_Score,Grade,Study_Hours_per_Week,Extracurricular_Activities,Internet_Access_at_Home,Parent_Education_Level,Family_Income_Level,Stress_Level,Sleep_Hours_per_Night
+STU0001,Male,24,Engineering,75.59,62.94,65.07,51.28,59.31,56.87,48.68,59.84,F,18.0,Yes,Yes,PhD,Medium,6,7.88
+STU0002,Female,21,Business,,99.96,93.63,91.6,100.0,63.58,85.58,93.24,A,30.57,Yes,Yes,Bachelor's,High,5,7.38
+STU0003,Female,23,Arts,83.04,47.16,42.55,57.49,43.47,65.34,41.85,47.1,F,13.28,Yes,Yes,Bachelor's,Medium,7,7.65
+STU0004,Female,20,Engineering,81.23,64.66,72.91,69.14,65.03,71.71,48.07,66.95,D,19.93,Yes,Yes,PhD,Medium,6,7.64
+STU0005,Male,24,Computer Science,90.26,100.0,100.0,93.22,98.84,63.79,96.34,96.69,A,39.67,Yes,Yes,High School,High,5,7.18
+STU0006,Male,22,Engineering,,100.0,100.0,89.55,99.77,56.19,100.0,96.22,A,34.96,No,Yes,PhD,Low,2,7.86
+STU0007,Male,18,Science,81.84,71.54,67.15,54.63,66.86,88.22,55.65,66.24,D,16.96,Yes,No,PhD,Medium,5,6.07
+STU0008,Female,24,Computer Science,72.0,64.38,60.05,62.71,67.78,60.96,66.82,63.02,D,22.36,No,Yes,High School,Low,7,6.08
+STU0009,Female,22,Business,56.7,36.43,43.07,46.96,36.04,43.14,31.03,40.09,F,9.84,No,Yes,Bachelor's,High,3,7.69
+STU0010,Female,23,Arts,87.45,70.37,100.0,69.26,85.88,83.87,40.2,79.78,C,21.04,Yes,Yes,High School,Medium,6,7.99
+STU0011,Male,23,Engineering,62.77,38.83,32.69,38.33,38.45,51.63,6.23,33.95,F,2.94,Yes,Yes,High School,Low,6,5.75
+STU0012,Other,18,Computer Science,70.02,53.45,46.27,51.99,50.51,69.34,33.96,49.27,F,,Yes,Yes,High School,Medium,7,7.81
+STU0013,Female,19,Science,86.3,50.21,59.44,50.19,58.69,81.5,26.08,53.44,F,10.09,No,Yes,High School,Medium,6,6.48
+STU0014,Male,18,Computer Science,90.13,43.5,91.39,66.82,65.27,59.36,41.9,66.57,D,14.56,Yes,Yes,Bachelor's,High,4,6.26
+STU0015,Male,21,Science,89.06,87.55,100.0,88.36,96.89,75.85,87.88,92.41,A,37.83,Yes,Yes,PhD,Low,2,8.57
+STU0016,Male,24,Business,78.03,31.3,61.12,49.96,49.48,79.68,30.71,48.72,F,10.21,Yes,Yes,Master's,Low,7,7.31
+STU0017,Male,20,Arts,56.96,25.5,47.11,41.56,41.15,35.58,30.08,38.0,F,2.16,No,Yes,Bachelor's,Medium,5,7.29
+STU0018,Female,19,Business,92.9,62.43,57.65,74.15,50.61,64.45,59.23,61.11,D,20.59,Yes,Yes,High School,Low,7,6.08
+STU0019,Male,18,Engineering,65.27,27.41,42.52,37.98,37.51,44.05,36.63,37.05,F,7.12,Yes,Yes,PhD,Medium,4,6.69
+STU0020,Male,22,Computer Science,61.89,51.73,58.93,38.65,59.83,58.42,26.31,50.89,F,6.15,No,Yes,PhD,High,3,6.76
+STU0021,Female,19,Science,89.99,60.0,77.3,77.26,66.59,74.84,85.62,72.61,C,26.73,No,Yes,High School,High,7,5.27
+STU0022,Male,24,Science,67.73,70.57,100.0,92.58,82.55,34.82,100.0,86.53,B,41.9,No,No,Bachelor's,Low,7,4.17
+STU0023,Male,19,Computer Science,92.86,69.55,72.22,68.88,67.38,77.7,49.74,68.59,D,18.54,Yes,Yes,High School,High,6,7.86
+STU0024,Male,24,Computer Science,95.19,71.29,66.55,77.32,63.76,73.64,69.8,69.75,D,15.57,Yes,Yes,PhD,High,7,7.06
+STU0025,Male,18,Engineering,74.55,87.75,72.73,60.71,83.56,58.52,60.23,73.8,C,24.93,No,Yes,PhD,Low,7,6.99
+STU0026,Female,24,Business,83.39,68.93,79.81,61.83,85.78,58.34,52.51,71.19,C,16.92,Yes,Yes,Bachelor's,Medium,5,7.19
+STU0027,Male,19,Science,87.18,93.73,93.25,68.86,90.71,73.23,69.68,86.1,B,24.24,No,Yes,Master's,High,4,7.35
+STU0028,Female,22,Engineering,75.1,37.52,58.49,47.84,45.68,70.58,41.18,49.24,F,10.64,No,Yes,High School,Low,6,7.83
+STU0029,Female,23,Business,83.07,87.66,100.0,60.18,93.91,60.04,59.59,84.29,B,17.51,No,Yes,Master's,Low,4,7.29
+STU0030,Male,19,Engineering,81.26,33.08,77.13,50.33,47.1,48.18,30.78,53.01,F,11.05,No,Yes,PhD,Low,5,6.31
+STU0031,Female,24,Science,97.32,88.69,90.08,95.69,85.9,74.82,90.56,89.44,B,31.99,No,Yes,Master's,High,4,7.41
+STU0032,Male,23,Computer Science,91.22,79.92,82.39,76.74,80.87,80.54,64.09,78.85,C,20.02,Yes,Yes,High School,High,4,7.9
+STU0033,Male,24,Computer Science,96.0,57.02,100.0,74.47,74.04,72.59,59.97,77.46,C,20.38,Yes,No,High School,Medium,5,7.05
+STU0034,Female,22,Business,100.0,83.2,100.0,98.62,97.58,65.02,100.0,93.6,A,42.49,Yes,Yes,PhD,Medium,10,4.36
+STU0035,Other,24,Arts,85.45,62.5,100.0,68.61,74.78,76.0,57.84,77.98,C,24.41,Yes,Yes,Bachelor's,Medium,6,7.28
+STU0036,Female,18,Business,100.0,91.29,100.0,87.35,100.0,94.15,80.88,93.72,A,28.04,No,Yes,Bachelor's,Medium,2,8.17
+STU0037,Male,20,Arts,90.53,93.05,89.76,77.41,98.75,72.62,62.58,86.06,B,25.54,Yes,Yes,PhD,Medium,5,7.16
+STU0038,Male,19,Engineering,91.94,65.66,84.49,67.92,76.98,57.49,58.55,72.6,C,18.89,No,Yes,High School,Medium,7,7.19
+STU0039,Female,20,Engineering,97.62,49.06,60.54,64.09,54.11,74.92,39.46,56.17,F,10.48,No,No,Bachelor's,Low,7,6.46
+STU0040,Male,24,Science,91.31,35.32,79.15,73.03,58.47,74.56,43.12,61.37,D,19.1,Yes,Yes,Master's,Medium,7,6.49
+STU0041,Male,22,Arts,100.0,94.91,100.0,78.3,95.25,71.9,59.11,89.5,B,24.22,Yes,Yes,PhD,High,2,8.95
+STU0042,Female,19,Science,88.03,67.71,76.77,58.84,62.06,76.26,52.92,67.93,D,15.63,No,Yes,Master's,Medium,6,6.57
+STU0043,Male,24,Computer Science,79.13,50.95,80.53,62.91,60.85,54.23,60.5,65.21,D,24.96,Yes,Yes,High School,High,7,6.43
+STU0044,Female,23,Arts,95.05,68.84,97.42,71.99,83.07,76.3,52.11,79.44,C,19.34,Yes,Yes,Bachelor's,Medium,6,7.24
+STU0045,Male,21,Business,84.78,72.42,90.94,80.48,76.97,65.54,54.74,78.45,C,22.71,Yes,No,High School,Low,5,6.26
+STU0046,Female,24,Computer Science,84.21,69.4,61.9,56.39,63.58,73.53,42.6,61.77,D,16.53,Yes,Yes,Master's,Low,7,7.63
+STU0047,Male,20,Computer Science,99.15,98.76,100.0,100.0,100.0,79.18,100.0,98.65,A,38.76,No,Yes,High School,High,4,8.1
+STU0048,Female,19,Business,59.35,42.16,65.09,58.43,54.35,45.52,54.22,55.22,F,26.78,No,Yes,High School,Medium,10,3.5
+STU0049,Female,20,Computer Science,91.13,46.53,56.37,56.19,56.74,64.87,54.61,54.17,F,10.83,Yes,Yes,PhD,Low,7,6.2
+STU0050,Male,19,Arts,95.67,77.87,55.05,72.3,67.93,76.89,48.98,65.12,D,16.58,No,Yes,PhD,Low,7,7.95
+STU0051,Other,24,Science,95.97,100.0,100.0,93.93,100.0,74.17,91.37,96.94,A,39.36,No,Yes,High School,Medium,5,7.02
+STU0052,Female,18,Computer Science,69.27,46.35,70.76,51.61,55.0,46.71,43.91,56.32,F,13.11,Yes,Yes,PhD,High,7,6.6
+STU0053,Female,23,Arts,100.0,91.55,100.0,78.26,89.12,81.59,65.72,89.19,B,22.59,Yes,Yes,High School,High,4,7.73
+STU0054,Female,24,Engineering,78.85,39.92,74.91,60.19,55.35,66.72,54.01,59.5,F,20.11,No,Yes,Master's,High,7,7.95
+STU0055,Female,20,Arts,97.22,100.0,98.28,100.0,95.5,74.39,100.0,97.67,A,45.23,No,Yes,PhD,Low,9,5.33
+STU0056,Female,21,Science,77.63,55.41,66.77,66.07,60.25,71.42,61.84,62.91,D,22.97,No,Yes,High School,Medium,6,6.54
+STU0057,Male,21,Arts,97.66,100.0,92.18,77.52,90.76,80.77,76.76,89.68,B,29.69,Yes,Yes,PhD,Low,4,8.41
+STU0058,Male,22,Business,100.0,83.73,94.15,81.02,93.16,67.16,88.5,87.56,B,29.57,No,Yes,High School,Low,3,8.01
+STU0059,Male,19,Science,,46.31,83.5,44.19,61.25,80.83,31.75,60.77,D,14.68,No,Yes,PhD,Low,7,6.55
+STU0060,Male,20,Engineering,100.0,88.03,100.0,76.23,92.2,87.67,54.14,87.46,B,21.65,Yes,Yes,Bachelor's,Low,4,8.97
+STU0061,Male,22,Business,100.0,100.0,100.0,100.0,99.9,90.02,85.01,97.99,A,36.45,No,Yes,High School,Medium,3,7.56
+STU0062,Male,20,Arts,46.65,30.16,40.36,25.99,40.87,41.33,11.92,32.91,F,6.58,Yes,Yes,Bachelor's,Low,3,6.04
+STU0063,Female,19,Science,100.0,74.38,68.99,76.94,80.48,56.62,60.88,71.25,C,20.01,Yes,No,High School,Low,7,7.33
+STU0064,Male,24,Engineering,100.0,90.88,100.0,83.69,100.0,90.93,77.61,92.58,A,26.28,No,Yes,Bachelor's,High,4,7.25
+STU0065,Male,24,Business,85.38,100.0,100.0,98.62,93.59,68.91,96.92,97.29,A,49.74,Yes,Yes,High School,Low,7,5.82
+STU0066,Female,21,Engineering,97.65,80.75,100.0,85.19,88.51,81.65,62.6,87.16,B,23.9,Yes,No,PhD,Medium,3,7.94
+STU0067,Male,24,Arts,,80.75,96.21,80.42,85.67,64.62,86.22,86.35,B,37.31,No,Yes,Bachelor's,Low,10,5.06
+STU0068,Female,24,Engineering,81.84,64.06,55.58,65.08,61.67,84.83,37.02,59.34,F,11.76,Yes,Yes,PhD,Medium,7,6.81
+STU0069,Male,18,Computer Science,99.91,83.98,100.0,92.73,93.54,74.46,92.06,92.19,A,42.46,No,Yes,High School,Medium,9,5.29
+STU0070,Other,21,Business,80.45,50.47,75.06,54.42,59.85,59.16,38.85,59.88,F,12.95,Yes,Yes,PhD,Medium,4,7.64
+STU0071,Female,22,Engineering,54.87,40.81,51.39,35.89,42.79,35.38,17.22,41.35,F,7.68,Yes,Yes,High School,High,3,6.54
+STU0072,Male,23,Arts,90.28,79.05,100.0,94.28,84.54,61.53,96.95,90.13,A,41.12,No,Yes,PhD,High,10,5.91
+STU0073,Male,18,Arts,95.5,66.45,100.0,84.26,69.95,65.88,56.79,80.22,B,27.44,No,Yes,Bachelor's,Low,5,7.56
+STU0074,Female,22,Engineering,77.55,100.0,100.0,100.0,93.51,43.52,100.0,96.53,A,46.37,No,Yes,High School,Low,7,3.84
+STU0075,Female,19,Arts,81.39,34.99,61.16,58.26,52.41,69.38,34.57,51.06,F,12.74,Yes,Yes,PhD,Low,5,7.81
+STU0076,Female,18,Science,79.02,63.89,71.35,69.09,74.94,83.09,62.28,69.19,D,24.55,No,Yes,High School,Medium,7,6.74
+STU0077,Female,22,Science,81.55,67.39,59.54,54.04,70.2,85.76,50.55,62.15,D,15.62,Yes,Yes,High School,Medium,6,7.88
+STU0078,Male,19,Science,89.31,68.21,66.76,57.22,72.03,62.92,54.12,64.76,D,18.35,No,No,High School,Medium,6,7.15
+STU0079,Male,21,Computer Science,92.0,78.28,94.45,80.05,81.3,70.87,73.34,83.64,B,,Yes,Yes,Master's,Low,2,7.05
+STU0080,Male,23,Engineering,98.08,53.88,71.61,62.8,56.84,90.8,43.5,62.53,D,13.75,No,Yes,High School,Low,5,7.5
+STU0081,Female,19,Computer Science,84.27,73.95,75.99,82.83,65.91,71.74,69.16,74.6,C,23.06,Yes,No,PhD,Low,5,6.11
+STU0082,Female,24,Arts,65.62,34.21,44.18,48.56,36.28,53.84,43.38,41.96,F,9.5,No,No,Master's,Low,4,5.8
+STU0083,Male,20,Computer Science,42.36,33.64,39.11,29.5,36.81,31.32,22.23,33.99,F,5.51,Yes,Yes,PhD,High,3,5.88
+STU0084,Male,19,Arts,79.48,76.7,100.0,70.29,83.31,75.37,63.31,83.15,B,23.81,Yes,Yes,Master's,High,4,7.89
+STU0085,Male,19,Arts,77.92,57.49,64.99,56.72,63.4,51.61,45.95,59.14,F,,Yes,Yes,High School,High,5,7.57
+STU0086,Male,23,Business,94.0,68.43,86.57,67.68,80.76,80.01,62.15,75.85,C,20.13,Yes,Yes,Bachelor's,Low,5,8.52
+STU0087,Female,20,Science,99.06,100.0,100.0,76.47,97.63,82.7,89.32,94.3,A,29.75,No,Yes,Bachelor's,High,3,8.03
+STU0088,Female,24,Arts,87.37,100.0,100.0,87.38,93.3,70.33,100.0,95.95,A,38.7,Yes,No,High School,High,3,7.8
+STU0089,Female,22,Business,82.13,55.96,80.28,56.04,75.02,73.58,49.6,66.64,D,12.56,No,Yes,Master's,Low,4,7.53
+STU0090,Male,22,Science,92.25,97.4,100.0,82.41,98.88,74.14,84.76,93.78,A,32.93,Yes,Yes,PhD,High,4,8.23
+STU0091,Male,19,Arts,80.31,68.45,98.15,77.77,93.01,58.9,92.89,84.67,B,36.71,No,Yes,Bachelor's,Low,10,4.5
+STU0092,Female,20,Arts,95.44,61.33,85.02,60.99,73.64,77.28,50.67,70.53,C,14.18,Yes,Yes,High School,Low,4,6.88
+STU0093,Female,20,Computer Science,85.17,79.62,68.8,62.66,75.02,52.22,29.78,66.48,D,12.41,Yes,No,High School,Low,6,7.51
+STU0094,Female,24,Computer Science,95.85,52.87,73.88,67.94,58.55,82.8,56.98,64.96,D,13.56,No,Yes,Master's,Medium,6,6.93
+STU0095,Female,23,Science,94.71,93.04,100.0,86.81,94.4,84.45,66.58,91.6,A,32.17,No,Yes,Bachelor's,Low,5,8.84
+STU0096,Female,21,Arts,88.31,53.11,62.32,65.93,49.92,64.08,56.18,58.79,F,15.7,Yes,Yes,High School,High,7,6.4
+STU0097,Female,22,Engineering,91.19,60.58,83.4,65.45,65.27,64.0,63.43,70.22,C,21.26,No,Yes,Bachelor's,High,6,7.3
+STU0098,Male,23,Computer Science,70.66,60.23,67.63,47.62,67.64,50.33,38.4,58.99,F,13.55,No,Yes,PhD,Low,4,7.71
+STU0099,Male,18,Science,78.97,71.32,89.29,69.77,78.89,62.55,67.58,77.32,C,23.94,No,Yes,High School,Medium,5,6.73
+STU0100,Male,22,Arts,78.67,67.38,68.0,64.89,65.58,65.09,70.88,67.28,D,25.48,Yes,No,High School,Medium,10,4.29
+STU0101,Male,23,Arts,78.81,96.71,100.0,93.2,94.65,79.2,91.45,95.73,A,44.38,No,Yes,PhD,Medium,9,4.26
+STU0102,Female,22,Engineering,95.84,74.49,63.84,59.59,67.24,91.56,63.3,67.54,D,14.98,Yes,Yes,High School,High,5,7.34
+STU0103,Male,21,Science,94.8,60.52,88.47,62.62,80.16,84.16,58.8,73.59,C,19.56,No,Yes,Master's,Medium,6,7.22
+STU0104,Female,18,Arts,84.94,61.11,62.75,61.61,62.65,69.17,65.91,62.79,D,12.88,No,Yes,PhD,Medium,7,7.7
+STU0105,Female,21,Computer Science,100.0,100.0,100.0,93.53,94.1,70.73,91.88,96.16,A,31.99,Yes,Yes,Master's,Low,5,8.48
+STU0106,Male,24,Engineering,92.88,52.1,64.05,60.35,63.23,91.1,47.52,60.12,D,14.22,No,Yes,PhD,Medium,5,6.91
+STU0107,Male,18,Science,100.0,99.68,100.0,83.58,100.0,77.52,81.74,94.51,A,34.32,No,Yes,PhD,Medium,2,7.69
+STU0108,Female,19,Engineering,86.12,52.12,83.93,58.32,70.5,71.71,59.95,67.78,D,21.92,No,Yes,Master's,Medium,7,6.68
+STU0109,Male,23,Computer Science,87.57,62.81,73.0,70.63,72.36,76.33,48.41,67.74,D,14.7,No,Yes,PhD,Low,7,6.52
+STU0110,Male,18,Science,85.53,100.0,100.0,91.12,100.0,69.04,100.0,97.12,A,,No,Yes,Bachelor's,Low,2,8.87
+STU0111,Male,24,Engineering,80.05,100.0,100.0,95.15,91.72,75.55,100.0,97.22,A,48.47,No,Yes,Master's,Medium,8,5.79
+STU0112,Male,24,Business,70.6,58.61,69.75,68.43,73.5,61.04,76.88,67.42,D,29.12,No,Yes,PhD,High,9,3.49
+STU0113,Female,21,Computer Science,64.39,43.17,49.08,28.3,51.62,61.4,40.03,44.45,F,4.73,Yes,Yes,Master's,High,5,7.9
+STU0114,Female,22,Computer Science,70.6,57.26,34.68,53.81,48.42,60.96,19.64,44.38,F,12.84,Yes,Yes,PhD,Low,7,6.94
+STU0115,Female,18,Computer Science,,86.57,100.0,100.0,92.66,63.93,100.0,94.1,A,47.62,Yes,Yes,PhD,Medium,10,5.26
+STU0116,Female,23,Business,100.0,73.53,100.0,74.34,80.08,80.74,79.64,84.54,B,23.54,Yes,Yes,Bachelor's,High,5,8.63
+STU0117,Female,18,Business,79.11,45.58,66.0,65.17,54.14,62.67,44.13,57.23,F,11.42,Yes,No,Bachelor's,Medium,3,5.02
+STU0118,Male,20,Arts,100.0,97.28,100.0,89.34,100.0,67.16,73.21,93.4,A,33.27,No,Yes,Bachelor's,Low,3,8.43
+STU0119,Female,22,Engineering,77.6,41.15,56.01,60.15,43.06,52.08,51.11,50.94,F,10.85,Yes,Yes,PhD,High,6,7.27
+STU0120,Female,23,Arts,90.38,75.2,100.0,78.26,87.25,79.71,78.24,86.07,B,26.28,Yes,Yes,Bachelor's,Low,4,7.21
+STU0121,Female,23,Engineering,93.99,86.7,87.84,84.24,81.35,62.6,81.76,84.5,B,29.77,No,Yes,Master's,Medium,8,5.82
+STU0122,Female,19,Business,81.38,82.15,100.0,92.81,89.15,61.06,88.66,90.29,A,35.75,Yes,Yes,PhD,Low,7,5.47
+STU0123,Male,21,Business,90.57,100.0,100.0,90.83,93.24,61.95,100.0,96.05,A,34.7,No,No,Master's,Low,2,7.23
+STU0124,Male,19,Arts,95.96,73.64,100.0,78.95,79.53,72.19,72.13,84.03,B,24.25,No,No,Bachelor's,Low,5,7.19
+STU0125,Male,23,Science,81.07,74.17,100.0,79.8,88.79,63.31,95.41,87.1,B,40.81,Yes,Yes,PhD,Low,10,3.35
+STU0126,Male,22,Arts,69.66,55.09,57.35,45.69,53.32,51.67,36.47,52.26,F,15.33,Yes,Yes,Master's,High,6,6.69
+STU0127,Female,18,Engineering,94.07,70.55,79.19,79.78,72.44,60.97,77.15,75.33,C,25.38,No,Yes,High School,Medium,9,5.79
+STU0128,Female,18,Arts,79.81,70.25,72.49,69.44,68.2,61.99,62.82,69.55,D,18.5,No,Yes,Master's,High,6,7.4
+STU0129,Male,22,Computer Science,85.82,79.1,77.03,62.74,91.68,59.07,49.72,73.24,C,15.99,Yes,Yes,PhD,Medium,4,7.89
+STU0130,Female,23,Engineering,92.1,97.84,100.0,86.93,100.0,67.31,85.9,94.46,A,36.53,No,Yes,High School,Medium,2,8.56
+STU0131,Male,24,Engineering,100.0,100.0,100.0,78.65,100.0,87.41,96.37,95.81,A,31.54,Yes,No,Bachelor's,Medium,4,7.72
+STU0132,Male,18,Science,77.29,43.18,75.22,48.89,55.33,71.38,30.19,56.58,F,11.81,Yes,Yes,Bachelor's,Medium,3,5.68
+STU0133,Male,24,Business,85.89,85.85,86.37,69.7,88.63,55.6,80.38,81.83,B,21.75,Yes,Yes,Master's,Medium,7,6.06
+STU0134,Male,18,Engineering,,54.27,82.83,59.37,67.41,83.01,45.45,66.9,D,17.98,Yes,Yes,Bachelor's,High,7,7.75
+STU0135,Female,18,Business,79.5,68.73,71.22,57.15,66.06,58.5,40.16,64.23,D,18.52,No,Yes,Master's,Medium,6,7.12
+STU0136,Male,21,Arts,81.27,41.07,79.0,52.95,69.68,59.0,25.7,58.35,F,,No,Yes,Master's,Low,5,6.86
+STU0137,Female,21,Computer Science,88.87,65.25,76.66,86.01,73.82,62.18,63.89,72.92,C,28.61,Yes,No,Master's,High,9,3.16
+STU0138,Female,20,Science,77.27,94.86,100.0,87.76,100.0,62.37,89.27,93.92,A,38.09,Yes,Yes,Master's,High,8,3.68
+STU0139,Male,19,Business,98.54,65.47,71.85,73.04,63.8,98.64,52.26,69.01,D,18.62,No,Yes,PhD,Medium,4,7.16
+STU0140,Other,22,Engineering,63.82,68.96,52.34,46.03,54.3,35.66,44.97,54.17,F,10.98,No,Yes,PhD,Low,5,7.46
+STU0141,Other,22,Business,53.7,38.04,42.55,42.76,40.01,22.39,41.48,40.08,F,10.96,No,Yes,High School,Low,6,6.09
+STU0142,Male,22,Engineering,85.72,63.05,60.86,55.24,59.09,71.26,36.46,58.47,F,10.78,No,No,High School,Medium,5,6.42
+STU0143,Female,20,Business,85.1,95.76,93.71,95.53,97.8,73.77,100.0,94.54,A,45.86,No,Yes,Bachelor's,Medium,10,4.45
+STU0144,Male,21,Engineering,100.0,100.0,100.0,91.27,100.0,80.53,80.26,95.74,A,31.31,Yes,No,PhD,Low,3,7.76
+STU0145,Male,23,Arts,90.08,86.46,100.0,86.2,93.56,78.02,87.46,91.55,A,35.24,Yes,Yes,High School,High,2,7.92
+STU0146,Male,24,Engineering,87.74,62.24,69.63,74.06,70.07,58.88,64.99,67.49,D,30.11,Yes,Yes,PhD,High,10,3.36
+STU0147,Female,24,Engineering,94.27,76.27,62.97,73.93,70.59,65.97,50.67,67.62,D,16.31,Yes,Yes,PhD,Medium,5,6.07
+STU0148,Female,23,Computer Science,54.47,28.99,29.74,24.02,25.01,44.81,24.1,28.41,F,5.12,No,Yes,Bachelor's,High,4,5.48
+STU0149,Male,20,Engineering,,100.0,100.0,100.0,99.01,87.88,100.0,99.29,A,49.28,No,Yes,Bachelor's,High,7,5.78
+STU0150,Male,23,Computer Science,91.17,71.57,96.16,82.14,84.55,78.55,69.95,83.25,B,28.35,Yes,Yes,Master's,Low,4,8.02
+STU0151,Female,22,Science,79.64,54.09,67.06,66.3,65.22,69.79,71.4,64.09,D,26.1,Yes,Yes,PhD,High,9,3.23
+STU0152,Male,19,Computer Science,98.66,72.51,59.93,65.62,67.35,68.19,41.43,63.23,D,,No,Yes,Master's,Low,6,6.81
+STU0153,Male,18,Arts,81.95,36.45,76.49,51.67,53.62,69.79,30.45,55.53,F,10.7,Yes,No,Master's,Medium,7,7.22
+STU0154,Female,24,Computer Science,,79.83,85.42,75.98,87.46,58.19,72.3,80.14,B,23.49,Yes,No,Master's,Medium,5,6.21
+STU0155,Other,21,Science,63.92,73.57,95.39,78.3,86.38,68.82,70.62,82.66,B,35.33,No,Yes,PhD,Low,8,4.61
+STU0156,Male,21,Arts,96.68,75.57,95.9,76.33,93.47,67.23,51.26,81.74,B,21.4,No,No,PhD,Low,4,7.58
+STU0157,Female,20,Business,88.13,52.61,63.51,62.62,58.5,62.54,44.1,58.16,F,12.35,No,Yes,Master's,Medium,7,7.81
+STU0158,Female,21,Business,77.08,50.43,63.16,57.51,51.61,46.94,56.45,56.49,F,16.29,Yes,Yes,PhD,Low,7,7.04
+STU0159,Male,22,Computer Science,45.97,29.63,31.94,40.88,36.67,37.64,27.39,33.01,F,7.57,No,Yes,Master's,Medium,4,5.95
+STU0160,Female,24,Computer Science,84.12,79.66,77.66,73.34,75.78,67.73,56.53,74.72,C,20.97,No,No,High School,Medium,4,6.63
+STU0161,Male,23,Science,89.51,93.93,100.0,87.64,98.44,86.74,90.3,94.84,A,37.72,Yes,Yes,PhD,Medium,5,7.93
+STU0162,Female,22,Science,94.5,100.0,100.0,90.55,100.0,83.36,94.42,97.19,A,32.71,No,Yes,Bachelor's,Medium,2,7.57
+STU0163,Female,20,Engineering,88.56,65.21,93.1,65.56,79.39,62.94,55.75,75.38,C,14.72,Yes,Yes,Bachelor's,Medium,5,7.35
+STU0164,Female,22,Science,,40.02,55.84,43.21,47.08,68.46,27.39,46.9,F,5.98,Yes,Yes,Master's,Medium,4,7.47
+STU0165,Male,23,Engineering,98.18,100.0,100.0,91.39,91.74,66.11,90.18,95.2,A,,Yes,Yes,High School,High,3,8.89
+STU0166,Female,19,Arts,91.47,100.0,100.0,94.24,94.99,65.99,89.37,95.87,A,35.36,Yes,Yes,PhD,High,3,7.5
+STU0167,Male,20,Computer Science,83.28,56.71,72.54,79.05,70.24,67.81,71.86,69.02,D,31.24,No,Yes,Master's,Medium,8,4.54
+STU0168,Male,19,Arts,92.35,92.94,100.0,93.11,98.62,62.56,93.03,94.5,A,38.03,Yes,No,High School,High,3,7.65
+STU0169,Male,18,Science,97.68,86.43,97.46,100.0,100.0,88.79,92.61,94.42,A,38.99,No,Yes,High School,Low,8,3.02
+STU0170,Female,19,Arts,95.57,54.65,82.16,84.99,63.22,99.25,59.01,72.35,C,20.45,No,Yes,PhD,Low,6,6.79
+STU0171,Female,18,Arts,56.74,51.79,33.95,30.67,42.72,42.45,15.03,37.33,F,4.11,No,Yes,Bachelor's,Medium,6,7.01
+STU0172,Male,18,Arts,88.98,98.63,98.67,77.96,100.0,64.67,80.66,92.19,A,28.81,No,Yes,Bachelor's,High,2,7.8
+STU0173,Female,19,Science,100.0,86.97,100.0,80.75,90.65,78.7,78.82,89.74,B,25.32,No,Yes,High School,Low,4,8.56
+STU0174,Male,20,Arts,53.51,32.79,43.74,36.88,35.84,37.23,22.98,36.78,F,8.04,Yes,Yes,Bachelor's,Low,5,6.38
+STU0175,Female,23,Engineering,68.3,31.32,50.01,39.88,39.2,57.26,11.95,39.29,F,3.2,No,No,High School,Low,3,5.59
+STU0176,Male,22,Science,58.88,18.77,59.16,36.86,36.74,33.88,35.35,39.83,F,8.23,Yes,Yes,High School,Low,5,6.26
+STU0177,Female,22,Arts,92.21,77.05,100.0,76.89,91.19,76.95,82.15,86.98,B,30.93,Yes,No,High School,High,3,8.55
+STU0178,Male,23,Science,48.57,44.65,41.5,37.5,34.18,57.97,13.46,38.98,F,3.71,Yes,Yes,Bachelor's,Low,6,6.33
+STU0179,Female,24,Business,62.1,65.19,58.55,47.29,70.08,29.66,48.13,57.19,F,10.98,No,Yes,Master's,Low,3,7.07
+STU0180,Male,24,Engineering,65.09,38.87,36.44,43.4,32.86,40.39,28.94,37.18,F,10.79,No,Yes,Bachelor's,Low,6,7.2
+STU0181,Male,18,Arts,56.68,36.05,48.5,33.85,31.69,40.9,0.0,36.28,F,,No,Yes,Master's,Medium,5,5.07
+STU0182,Male,18,Business,65.44,49.28,73.86,55.66,61.52,57.77,28.97,58.46,F,11.48,No,Yes,Bachelor's,Low,5,5.41
+STU0183,Female,20,Business,78.04,79.01,91.46,63.76,83.35,71.34,79.59,81.19,B,23.9,Yes,Yes,PhD,Low,5,7.85
+STU0184,Female,21,Science,100.0,66.97,95.86,76.0,80.53,88.1,58.4,79.99,C,20.79,No,Yes,PhD,High,2,7.02
+STU0185,Male,19,Business,,36.7,60.81,47.25,50.32,49.78,32.38,48.31,F,10.43,No,Yes,Bachelor's,Low,5,7.89
+STU0186,Female,18,Engineering,,100.0,100.0,91.8,100.0,72.45,91.56,96.55,A,35.75,Yes,Yes,PhD,Low,4,7.5
+STU0187,Female,22,Engineering,79.85,46.65,89.76,65.6,76.64,54.88,63.73,69.7,D,18.83,Yes,No,PhD,Low,4,7.13
+STU0188,Female,20,Computer Science,67.98,44.94,53.63,41.53,45.84,53.73,34.62,46.97,F,10.93,Yes,Yes,PhD,Medium,6,7.42
+STU0189,Female,19,Engineering,95.26,99.61,100.0,92.39,100.0,76.39,100.0,97.58,A,38.08,Yes,Yes,PhD,High,4,8.03
+STU0190,Male,20,Business,72.21,48.71,62.52,53.78,59.16,44.08,35.35,53.78,F,11.4,Yes,Yes,Master's,High,4,7.66
+STU0191,Male,19,Engineering,86.86,85.45,92.58,75.7,75.81,65.09,72.23,83.18,B,24.44,Yes,Yes,High School,Medium,2,7.45
+STU0192,Female,19,Science,68.54,27.52,33.22,31.93,26.21,60.63,21.26,31.08,F,2.88,Yes,Yes,Master's,Medium,4,5.29
+STU0193,Female,23,Computer Science,93.55,74.0,73.47,80.16,67.3,68.56,67.26,73.12,C,26.26,No,Yes,High School,High,9,5.61
+STU0194,Female,18,Business,96.21,86.88,100.0,79.97,95.68,74.96,70.27,89.06,B,24.22,No,Yes,High School,Low,3,8.33
+STU0195,Male,20,Computer Science,87.82,100.0,89.19,89.23,96.29,87.22,86.77,92.27,A,37.31,Yes,Yes,Bachelor's,High,7,5.18
+STU0196,Male,20,Business,87.36,49.18,65.05,68.23,58.9,89.79,35.53,59.23,F,15.92,Yes,Yes,Bachelor's,Medium,5,7.11
+STU0197,Female,23,Science,86.88,84.34,100.0,69.5,90.64,47.89,65.52,84.52,B,24.17,No,Yes,Bachelor's,Low,2,8.52
+STU0198,Female,22,Computer Science,86.53,96.42,98.94,82.46,96.66,70.36,66.31,90.92,A,30.95,Yes,Yes,Bachelor's,High,2,7.54
+STU0199,Female,22,Arts,81.21,54.81,75.08,54.12,64.8,94.14,54.45,64.73,D,16.12,Yes,Yes,Bachelor's,Low,7,7.36
+STU0200,Female,24,Business,58.02,29.6,29.41,33.34,27.5,51.21,31.78,31.18,F,10.27,Yes,Yes,Master's,Low,4,6.18
+STU0201,Female,18,Arts,62.81,56.59,65.63,47.34,64.99,50.43,46.85,57.92,F,10.03,Yes,Yes,Master's,Medium,5,6.92
+STU0202,Male,18,Computer Science,88.93,100.0,100.0,89.83,94.65,84.27,89.93,96.15,A,37.72,Yes,Yes,PhD,High,5,7.62
+STU0203,Male,21,Arts,100.0,72.82,91.26,77.2,78.13,82.18,69.0,80.55,B,24.6,No,Yes,Master's,Medium,4,8.3
+STU0204,Female,23,Arts,90.41,75.24,89.35,63.98,82.9,79.42,43.56,76.3,C,20.09,Yes,Yes,Master's,High,4,6.28
+STU0205,Female,22,Computer Science,92.44,97.79,97.39,76.89,95.75,71.85,51.67,88.4,B,22.11,Yes,No,Bachelor's,High,2,7.31
+STU0206,Male,19,Science,100.0,88.59,100.0,75.11,88.75,82.04,57.63,87.15,B,27.21,Yes,Yes,PhD,Low,3,7.07
+STU0207,Male,20,Arts,89.19,77.18,77.72,74.28,80.11,75.62,69.81,76.41,C,20.6,No,Yes,Master's,Low,2,7.31
+STU0208,Female,18,Arts,53.48,48.59,35.36,32.8,39.12,51.44,12.45,37.17,F,3.17,No,Yes,Master's,Low,4,7.38
+STU0209,Male,20,Science,71.21,73.78,91.66,75.65,78.5,52.65,100.0,82.36,B,39.45,Yes,Yes,PhD,Medium,7,4.91
+STU0210,Male,20,Arts,85.27,79.87,61.63,63.08,69.88,63.62,23.28,63.5,D,16.52,Yes,Yes,High School,Low,5,6.85
+STU0211,Female,21,Arts,99.23,100.0,100.0,100.0,95.53,60.11,100.0,97.56,A,41.63,Yes,Yes,Bachelor's,Medium,10,5.55
+STU0212,Female,22,Arts,88.1,44.28,71.15,62.42,57.55,66.6,37.64,58.19,F,10.35,Yes,No,Master's,Low,6,7.38
+STU0213,Female,18,Engineering,72.38,47.29,59.59,46.37,51.64,67.43,41.75,52.35,F,11.94,No,Yes,Master's,Medium,4,7.56
+STU0214,Male,20,Science,100.0,84.62,100.0,90.15,89.75,84.63,70.31,89.92,B,30.47,No,Yes,PhD,High,5,7.08
+STU0215,Female,18,Arts,78.3,38.24,57.64,52.93,45.4,52.67,55.7,50.42,F,17.38,Yes,Yes,Master's,Medium,7,6.59
+STU0216,Male,19,Science,91.63,95.56,100.0,92.39,100.0,54.27,100.0,95.46,A,44.52,Yes,No,Bachelor's,Medium,9,3.76
+STU0217,Male,21,Business,81.43,44.25,66.98,54.23,57.46,63.72,27.43,54.32,F,11.54,No,Yes,Master's,Medium,5,6.58
+STU0218,Female,19,Business,91.24,74.16,70.69,72.51,63.88,82.23,46.39,69.3,D,20.11,No,Yes,High School,High,4,6.27
+STU0219,Female,18,Arts,,55.94,100.0,66.8,82.38,56.91,43.47,74.43,C,20.15,Yes,Yes,Bachelor's,Medium,4,7.89
+STU0220,Female,24,Science,,97.94,99.64,87.3,100.0,54.01,88.22,93.98,A,33.65,Yes,Yes,High School,High,5,7.0
+STU0221,Female,18,Science,87.0,82.13,98.76,84.25,92.73,63.71,74.84,87.68,B,31.9,Yes,Yes,PhD,Low,7,3.06
+STU0222,Female,22,Science,78.85,54.35,72.75,55.82,67.99,66.34,40.14,61.55,D,20.39,No,No,Bachelor's,Low,7,6.65
+STU0223,Male,20,Engineering,77.61,64.56,74.58,62.24,69.64,74.51,58.78,68.15,D,19.78,No,Yes,Master's,High,6,6.12
+STU0224,Male,20,Business,91.89,64.76,83.34,66.61,77.15,70.94,23.02,68.91,D,13.19,No,Yes,Bachelor's,Medium,4,7.7
+STU0225,Male,19,Science,83.22,65.03,66.18,57.87,63.28,77.13,53.34,63.62,D,11.7,No,Yes,Bachelor's,Low,7,6.68
+STU0226,Male,21,Science,92.5,79.83,100.0,85.42,94.15,83.44,100.0,91.36,A,31.88,Yes,Yes,Bachelor's,Medium,5,7.66
+STU0227,Other,24,Engineering,96.89,55.18,70.57,62.59,63.97,65.74,27.09,60.28,D,10.42,No,Yes,High School,Medium,5,6.16
+STU0228,Male,23,Engineering,85.38,91.53,100.0,88.46,88.88,80.81,100.0,94.08,A,36.84,No,Yes,PhD,High,4,8.26
+STU0229,Female,20,Science,55.46,34.77,41.61,28.38,43.38,47.32,32.04,37.42,F,8.73,No,Yes,Bachelor's,Low,6,5.52
+STU0230,Female,22,Computer Science,68.62,55.07,56.09,50.08,54.93,42.83,25.39,51.08,F,8.33,Yes,Yes,Master's,High,3,7.9
+STU0231,Female,19,Science,80.28,48.15,65.68,51.66,55.57,81.83,31.64,55.59,F,10.06,No,Yes,Bachelor's,High,3,6.73
+STU0232,Female,19,Science,79.75,58.7,92.3,64.42,73.29,62.54,57.5,72.85,C,17.5,No,Yes,Bachelor's,High,5,7.09
+STU0233,Female,23,Engineering,75.85,73.72,71.91,49.22,70.97,41.25,52.8,65.42,D,19.01,No,Yes,PhD,High,5,7.6
+STU0234,Female,22,Engineering,99.98,100.0,100.0,92.05,100.0,72.92,50.32,92.49,A,28.13,Yes,Yes,Master's,Medium,5,8.7
+STU0235,Male,21,Science,62.31,43.97,39.11,31.29,36.6,40.32,43.06,39.36,F,4.93,No,Yes,Master's,Low,4,7.35
+STU0236,Female,22,Science,88.94,89.07,97.39,95.71,85.38,64.33,86.34,91.1,A,32.11,Yes,No,High School,Low,5,8.35
+STU0237,Male,21,Science,73.71,59.16,100.0,70.51,74.26,54.52,52.66,75.79,C,19.22,Yes,Yes,Master's,Low,5,6.59
+STU0238,Male,22,Engineering,92.13,87.43,100.0,65.4,95.62,71.13,54.51,85.24,B,21.63,No,Yes,Master's,Medium,2,8.32
+STU0239,Female,22,Science,98.53,81.59,98.19,80.42,89.08,75.87,62.93,85.82,B,22.56,Yes,Yes,Master's,Medium,4,7.03
+STU0240,Male,18,Science,73.73,50.07,83.94,56.1,72.57,58.01,67.98,67.27,D,20.27,No,Yes,Bachelor's,High,4,7.33
+STU0241,Female,19,Arts,96.02,84.3,100.0,71.84,91.82,82.69,66.87,86.85,B,22.53,Yes,Yes,High School,High,4,7.19
+STU0242,Female,22,Computer Science,60.96,27.59,45.78,35.33,40.89,41.31,29.16,37.29,F,6.61,Yes,Yes,Master's,High,6,6.95
+STU0243,Female,23,Business,88.04,59.08,93.57,74.36,72.86,82.24,51.94,75.27,C,23.41,No,Yes,Master's,High,6,7.46
+STU0244,Male,22,Computer Science,96.38,66.83,87.04,80.99,74.76,64.86,67.73,76.81,C,25.98,No,Yes,Master's,Low,4,7.0
+STU0245,Male,20,Arts,81.54,54.07,74.9,53.18,64.54,71.39,47.52,62.49,D,15.35,Yes,Yes,Bachelor's,High,6,6.3
+STU0246,Female,19,Business,93.96,95.71,100.0,92.75,97.12,91.6,98.37,96.97,A,36.31,Yes,Yes,Bachelor's,Medium,2,8.92
+STU0247,Male,20,Science,85.33,78.17,100.0,87.21,87.88,66.49,88.86,88.62,B,37.98,Yes,No,High School,Medium,2,7.17
+STU0248,Other,19,Arts,72.58,39.85,33.08,34.2,32.1,60.0,35.48,36.43,F,5.84,Yes,Yes,PhD,Medium,4,6.82
+STU0249,Other,20,Science,100.0,80.22,100.0,77.6,82.18,70.32,58.17,84.25,B,24.81,No,Yes,High School,High,4,7.96
+STU0250,Female,22,Engineering,57.63,30.98,15.08,40.68,26.18,40.98,18.15,25.61,F,2.97,Yes,Yes,Bachelor's,Low,5,7.49
+STU0251,Male,22,Arts,99.39,87.14,100.0,82.35,96.17,95.19,76.67,91.18,A,28.88,Yes,Yes,Master's,Low,2,7.18
+STU0252,Male,18,Engineering,88.15,100.0,100.0,80.29,96.93,78.0,78.13,93.45,A,37.83,No,Yes,Master's,High,4,8.62
+STU0253,Female,23,Arts,71.83,50.47,58.85,48.1,56.55,61.65,27.42,51.91,F,6.76,Yes,Yes,High School,High,3,6.21
+STU0254,Male,20,Arts,,67.64,85.53,64.03,75.75,51.64,52.39,71.85,C,20.23,No,Yes,Master's,Medium,4,7.39
+STU0255,Male,21,Engineering,93.42,94.37,100.0,86.96,100.0,67.57,98.12,94.83,A,32.65,No,Yes,Bachelor's,Medium,4,8.33
+STU0256,Female,18,Business,85.73,84.07,95.93,66.49,83.44,85.98,53.85,82.59,B,20.4,No,Yes,High School,Low,4,6.51
+STU0257,Female,20,Computer Science,91.1,100.0,100.0,99.31,99.37,76.99,96.64,98.35,A,37.46,Yes,Yes,PhD,Medium,3,8.99
+STU0258,Female,20,Science,74.02,35.98,27.79,45.98,30.85,64.57,18.88,33.82,F,8.19,No,Yes,Bachelor's,Medium,3,7.02
+STU0259,Female,18,Arts,78.64,55.19,81.06,54.46,68.93,64.62,52.86,65.75,D,17.38,No,Yes,Bachelor's,High,4,7.7
+STU0260,Male,22,Science,71.89,31.11,27.08,38.71,36.78,51.38,18.75,31.18,F,4.26,No,Yes,Master's,Low,6,7.89
+STU0261,Female,20,Engineering,84.15,68.86,76.31,74.4,71.97,70.64,73.18,73.13,C,32.06,Yes,No,Bachelor's,High,9,4.76
+STU0262,Other,22,Science,70.97,42.7,51.25,47.99,50.69,41.47,65.11,49.46,F,11.29,Yes,Yes,Bachelor's,Low,6,7.66
+STU0263,Male,18,Engineering,80.72,80.49,78.93,96.77,78.97,48.52,91.89,81.78,B,39.64,Yes,Yes,PhD,High,9,3.2
+STU0264,Female,22,Science,82.89,73.59,72.25,71.17,78.28,58.96,53.59,70.49,C,19.57,Yes,Yes,Master's,Low,6,7.87
+STU0265,Female,19,Computer Science,64.43,79.37,67.85,87.36,77.38,53.46,96.81,76.79,C,37.45,No,Yes,Bachelor's,Medium,10,4.2
+STU0266,Female,21,Computer Science,96.97,83.37,100.0,82.27,90.02,61.88,64.02,86.68,B,26.16,No,Yes,Master's,Low,3,7.31
+STU0267,Female,24,Computer Science,79.09,49.06,63.85,66.84,54.43,64.54,64.15,59.72,F,22.15,No,Yes,Bachelor's,Low,6,6.27
+STU0268,Female,20,Computer Science,90.8,52.75,73.55,58.97,65.59,62.69,54.21,62.89,D,15.47,Yes,Yes,PhD,High,6,7.82
+STU0269,Male,23,Computer Science,64.98,45.15,70.34,49.26,54.47,43.38,41.14,55.03,F,12.85,No,Yes,Master's,Low,5,7.54
+STU0270,Male,21,Computer Science,83.37,50.09,80.67,59.49,66.33,79.69,70.4,67.34,D,15.38,Yes,Yes,Master's,Low,4,7.06
+STU0271,Female,24,Engineering,66.51,55.6,50.71,43.34,51.38,53.58,15.58,47.52,F,5.16,Yes,No,PhD,Low,3,7.93
+STU0272,Female,22,Arts,90.23,70.09,86.0,70.78,79.89,63.15,85.54,77.94,C,26.06,Yes,No,High School,High,5,8.35
+STU0273,Female,20,Science,97.92,100.0,100.0,95.56,99.19,80.21,100.0,98.26,A,38.61,No,Yes,Bachelor's,Low,4,7.91
+STU0274,Female,22,Computer Science,54.37,18.98,34.65,26.16,23.35,28.8,31.37,27.71,F,5.7,No,No,Bachelor's,High,3,5.75
+STU0275,Female,19,Engineering,93.08,73.34,79.41,70.75,81.9,78.28,59.56,74.8,C,18.77,Yes,Yes,High School,Medium,6,6.69
+STU0276,Female,18,Engineering,97.83,66.03,60.24,84.16,64.33,89.34,91.45,70.26,C,26.55,No,Yes,Master's,High,9,3.23
+STU0277,Female,20,Engineering,66.4,52.11,50.71,29.44,51.14,59.74,17.32,45.03,F,3.62,Yes,Yes,Master's,Low,4,6.5
+STU0278,Female,24,Arts,71.31,67.3,92.31,72.51,81.9,78.63,91.82,81.31,B,36.29,No,Yes,PhD,Medium,8,5.82
+STU0279,Female,24,Science,72.0,31.8,65.05,33.3,40.07,38.21,33.76,45.01,F,3.15,Yes,No,PhD,Low,6,7.96
+STU0280,Female,19,Arts,100.0,86.38,100.0,82.41,100.0,81.27,69.9,90.01,A,27.75,Yes,Yes,PhD,High,4,8.23
+STU0281,Female,19,Business,94.49,95.54,100.0,79.82,97.89,62.16,94.83,93.24,A,32.96,Yes,Yes,High School,Medium,3,7.91
+STU0282,Male,20,Engineering,71.59,45.1,55.02,56.37,40.24,55.54,36.94,49.48,F,11.41,No,Yes,High School,Medium,4,5.41
+STU0283,Male,22,Business,97.69,57.27,62.57,65.75,65.9,78.17,31.73,59.75,F,12.27,No,No,Master's,Medium,5,6.52
+STU0284,Male,23,Computer Science,96.04,82.22,100.0,84.65,87.35,99.63,60.75,88.04,B,,No,Yes,PhD,Low,5,7.59
+STU0285,Female,24,Computer Science,78.95,36.83,64.5,50.58,55.89,62.56,46.63,52.75,F,15.88,No,No,Master's,Medium,5,6.08
+STU0286,Male,24,Arts,78.43,77.93,90.49,81.95,84.81,61.96,86.04,83.63,B,30.22,No,Yes,High School,Medium,8,3.64
+STU0287,Male,19,Science,80.23,93.49,79.68,66.08,78.73,74.23,33.11,76.07,C,18.93,Yes,Yes,Bachelor's,Medium,4,6.2
+STU0288,Female,21,Business,77.7,58.02,67.85,53.65,64.24,61.63,47.91,60.6,D,15.18,No,Yes,Master's,Medium,6,6.59
+STU0289,Male,19,Science,84.1,41.44,66.9,47.77,55.11,85.59,48.12,55.54,F,11.19,Yes,Yes,High School,High,6,7.19
+STU0290,Female,23,Arts,96.66,77.72,93.96,81.46,91.6,84.02,62.4,84.14,B,,No,Yes,PhD,Low,5,8.76
+STU0291,Male,22,Computer Science,76.94,56.8,48.35,50.86,55.19,69.84,33.59,51.12,F,12.27,No,Yes,Bachelor's,Low,6,6.74
+STU0292,Male,22,Science,86.94,54.72,47.83,54.79,45.08,50.87,45.53,50.24,F,11.21,No,Yes,Bachelor's,Medium,7,6.64
+STU0293,Female,21,Science,100.0,90.55,100.0,82.53,100.0,99.85,88.59,93.87,A,30.05,Yes,Yes,Bachelor's,High,3,7.16
+STU0294,Male,24,Computer Science,57.09,48.21,37.79,44.05,40.93,39.1,47.29,42.66,F,9.91,No,Yes,PhD,Medium,6,7.49
+STU0295,Male,19,Business,93.95,42.61,65.06,51.5,62.43,75.06,42.14,55.36,F,14.6,Yes,Yes,Bachelor's,Low,6,7.88
+STU0296,Female,22,Computer Science,54.13,44.87,48.93,40.49,45.12,36.78,13.13,42.08,F,5.23,No,Yes,High School,Low,4,7.91
+STU0297,Female,23,Science,82.43,73.87,80.11,88.03,75.93,55.7,100.0,80.09,B,34.85,Yes,Yes,Master's,Low,10,3.12
+STU0298,Male,20,Business,,81.27,100.0,82.35,86.53,61.63,69.64,86.37,B,29.39,Yes,Yes,Bachelor's,Medium,3,8.16
+STU0299,Female,18,Business,,35.36,52.88,49.64,41.63,62.1,40.66,46.13,F,10.16,Yes,Yes,Bachelor's,Medium,5,6.96
+STU0300,Male,18,Computer Science,80.93,68.36,54.99,72.03,57.86,45.04,81.59,63.34,D,21.79,Yes,Yes,High School,High,5,6.04
+STU0301,Male,18,Science,80.06,100.0,99.29,96.04,100.0,61.62,100.0,97.24,A,46.85,No,Yes,PhD,High,10,5.44
+STU0302,Female,24,Arts,88.54,91.9,100.0,80.48,89.29,81.41,88.22,91.87,A,31.34,No,Yes,Bachelor's,Low,2,7.88
+STU0303,Female,19,Science,80.9,37.6,47.44,58.58,46.54,71.04,49.68,47.96,F,10.36,Yes,No,High School,Low,7,6.11
+STU0304,Female,21,Engineering,70.55,52.92,40.27,61.15,50.74,60.76,45.04,49.11,F,12.84,No,Yes,High School,High,5,6.77
+STU0305,Female,22,Arts,97.1,100.0,100.0,89.43,100.0,68.72,100.0,96.85,A,38.11,Yes,No,PhD,Low,5,7.1
+STU0306,Other,20,Business,88.35,91.24,100.0,80.88,95.84,54.82,71.89,89.46,B,28.82,No,Yes,PhD,High,4,8.18
+STU0307,Female,23,Arts,96.92,70.71,78.88,64.09,69.66,87.95,66.09,72.87,C,17.55,No,Yes,Master's,Medium,7,7.11
+STU0308,Male,20,Business,66.18,62.44,55.66,49.22,58.19,48.46,40.08,54.72,F,11.35,No,Yes,Bachelor's,Low,4,7.35
+STU0309,Female,23,Business,90.21,77.72,78.12,68.81,80.89,71.33,49.25,73.67,C,22.99,Yes,Yes,Master's,Low,6,7.21
+STU0310,Male,24,Arts,95.99,63.75,69.17,77.31,66.88,74.82,60.4,68.21,D,19.38,No,Yes,High School,High,4,6.04
+STU0311,Male,19,Business,81.64,46.94,78.66,63.2,64.63,72.04,32.76,62.09,D,19.07,Yes,Yes,Bachelor's,Medium,5,6.57
+STU0312,Male,18,Business,75.42,29.59,52.8,43.06,48.02,78.77,30.76,44.15,F,,No,Yes,High School,Low,5,6.12
+STU0313,Male,19,Engineering,89.13,74.43,100.0,87.32,90.13,85.93,73.16,87.33,B,28.84,Yes,Yes,High School,Low,4,7.29
+STU0314,Other,24,Science,83.84,76.8,70.21,74.32,74.5,43.75,95.94,74.15,C,30.06,No,Yes,High School,High,9,4.79
+STU0315,Female,21,Science,100.0,100.0,100.0,89.71,90.78,76.91,85.36,94.92,A,30.23,Yes,Yes,PhD,Medium,4,8.77
+STU0316,Female,21,Engineering,75.96,65.92,74.14,61.92,66.11,47.3,69.61,67.65,D,22.59,Yes,Yes,PhD,High,7,6.95
+STU0317,Male,24,Arts,,65.36,91.99,73.94,76.65,77.34,48.98,76.06,C,21.24,Yes,Yes,Bachelor's,Medium,2,8.11
+STU0318,Male,23,Computer Science,91.32,100.0,100.0,99.66,90.11,73.09,100.0,97.62,A,37.56,No,Yes,High School,Medium,5,7.52
+STU0319,Male,22,Computer Science,77.87,49.48,56.89,51.38,47.64,68.36,32.11,51.38,F,11.47,Yes,Yes,High School,High,5,7.64
+STU0320,Male,22,Computer Science,95.72,100.0,91.68,73.88,94.5,72.64,91.7,90.42,A,30.83,No,Yes,Bachelor's,High,2,7.9
+STU0321,Female,23,Engineering,65.04,48.42,62.85,42.83,55.11,41.64,24.74,50.6,F,11.46,Yes,Yes,Master's,Medium,4,6.36
+STU0322,Female,21,Engineering,78.77,73.85,87.63,77.4,83.27,54.33,59.94,77.78,C,21.54,Yes,Yes,High School,High,5,8.97
+STU0323,Female,21,Business,95.91,75.38,77.39,66.33,75.36,61.39,43.16,70.8,C,17.78,Yes,Yes,PhD,Low,4,6.33
+STU0324,Male,21,Computer Science,82.97,64.56,89.95,74.77,78.5,53.74,58.57,75.23,C,20.36,No,Yes,Master's,Low,4,7.9
+STU0325,Female,19,Arts,93.56,100.0,100.0,90.02,97.91,60.1,100.0,96.3,A,38.56,No,Yes,Master's,Low,4,8.11
+STU0326,Female,21,Arts,94.09,80.7,98.28,84.03,89.7,64.92,92.93,88.68,B,33.45,No,Yes,Master's,Low,4,8.34
+STU0327,Female,20,Computer Science,96.68,50.69,70.62,70.19,62.91,66.42,48.94,62.43,D,14.97,No,Yes,Master's,Low,7,6.98
+STU0328,Female,18,Computer Science,82.31,74.88,49.07,68.2,69.34,69.79,31.43,59.69,F,19.79,No,Yes,Master's,High,7,6.67
+STU0329,Male,21,Computer Science,89.48,80.76,86.0,78.79,80.81,75.13,62.19,80.17,B,24.83,No,No,Master's,Medium,7,7.91
+STU0330,Male,23,Engineering,83.45,85.42,65.75,63.64,76.3,70.69,57.93,70.87,C,18.25,No,Yes,Bachelor's,High,7,6.63
+STU0331,Male,18,Engineering,83.85,58.76,72.3,63.36,69.88,78.83,38.77,64.31,D,13.55,Yes,Yes,Bachelor's,Low,4,6.1
+STU0332,Female,19,Engineering,82.21,100.0,100.0,89.05,92.8,64.98,100.0,95.89,A,35.95,Yes,Yes,Master's,Low,3,8.18
+STU0333,Male,23,Science,80.9,42.6,66.93,66.75,64.75,56.92,51.15,58.52,F,17.13,No,Yes,PhD,High,6,7.56
+STU0334,Male,18,Arts,81.48,62.36,56.99,76.04,65.57,87.3,91.11,66.98,D,32.02,No,Yes,Bachelor's,High,7,4.94
+STU0335,Male,23,Arts,89.07,88.66,98.89,79.57,85.22,80.31,69.64,88.21,B,24.89,No,Yes,Bachelor's,Medium,4,7.37
+STU0336,Male,19,Business,84.08,49.88,77.33,66.38,65.46,68.79,58.97,65.37,D,22.46,No,Yes,Master's,Low,7,6.98
+STU0337,Female,20,Engineering,84.0,58.29,70.79,60.59,61.72,68.03,44.38,62.45,D,16.15,No,Yes,PhD,High,6,7.22
+STU0338,Female,19,Science,77.29,64.44,46.41,49.75,53.44,64.73,25.32,50.93,F,9.99,Yes,Yes,Master's,Medium,4,7.43
+STU0339,Male,19,Science,75.74,46.84,52.01,40.32,51.18,58.57,38.51,47.86,F,6.2,No,Yes,PhD,Low,5,6.12
+STU0340,Male,23,Arts,97.36,81.38,100.0,67.6,95.94,79.17,61.18,85.16,B,23.0,No,Yes,PhD,Low,4,7.91
+STU0341,Female,24,Engineering,69.9,56.98,69.35,75.27,60.83,60.91,76.2,66.56,D,28.5,No,Yes,High School,Low,9,4.38
+STU0342,Male,22,Business,95.55,90.6,100.0,77.93,93.04,69.18,69.96,89.1,B,28.05,Yes,Yes,Bachelor's,High,4,8.14
+STU0343,Male,21,Engineering,,85.79,84.75,74.5,87.13,61.43,54.02,79.47,C,22.7,Yes,Yes,Master's,Low,5,8.54
+STU0344,Male,21,Computer Science,59.91,24.73,35.16,30.3,32.81,27.17,24.19,30.09,F,3.33,Yes,Yes,Bachelor's,Low,6,7.19
+STU0345,Male,20,Engineering,67.57,45.71,32.98,45.46,34.31,62.94,27.64,39.13,F,10.8,Yes,Yes,Bachelor's,Medium,6,5.38
+STU0346,Female,20,Computer Science,100.0,94.25,100.0,76.47,100.0,64.17,64.33,89.67,B,24.17,No,Yes,PhD,High,4,7.61
+STU0347,Female,21,Computer Science,99.07,90.27,100.0,91.54,91.92,83.91,66.68,91.36,A,29.68,Yes,No,Bachelor's,Medium,4,8.18
+STU0348,Male,22,Business,88.73,83.31,84.64,73.81,88.8,59.44,66.81,80.05,B,27.0,Yes,Yes,High School,High,4,7.32
+STU0349,Male,21,Arts,94.66,86.95,88.09,84.67,89.78,64.34,67.13,84.18,B,23.98,Yes,No,Master's,Low,4,8.14
+STU0350,Female,24,Engineering,63.09,34.94,34.04,40.47,37.52,43.29,15.13,34.15,F,2.69,Yes,Yes,Bachelor's,Medium,5,5.08
+STU0351,Female,22,Computer Science,80.89,67.04,76.73,58.59,68.77,66.66,58.55,68.47,D,17.1,Yes,Yes,Master's,High,7,7.13
+STU0352,Female,20,Engineering,84.31,52.29,87.5,61.71,61.27,54.56,48.23,66.63,D,14.96,No,Yes,Bachelor's,High,4,7.13
+STU0353,Female,18,Arts,82.1,62.04,77.28,66.63,69.55,59.51,85.6,71.04,C,19.15,Yes,Yes,Master's,Low,4,6.88
+STU0354,Male,23,Arts,86.05,77.59,83.29,77.51,80.35,68.58,71.91,78.83,C,25.23,Yes,Yes,Master's,Low,2,7.12
+STU0355,Male,24,Science,96.08,72.9,98.23,81.13,80.78,64.76,49.17,81.01,B,23.66,Yes,Yes,Master's,Medium,3,7.01
+STU0356,Female,24,Arts,82.71,57.47,100.0,70.63,83.32,80.45,61.65,78.48,C,23.62,No,Yes,Bachelor's,Medium,4,7.47
+STU0357,Male,20,Business,80.9,44.92,74.08,75.24,59.24,47.5,80.85,64.83,D,32.97,No,Yes,High School,High,8,5.82
+STU0358,Female,20,Computer Science,68.78,55.62,41.02,46.88,44.27,52.84,23.1,44.67,F,7.74,No,Yes,Master's,Medium,3,5.27
+STU0359,Female,19,Science,92.66,78.59,100.0,86.29,92.22,86.85,87.83,89.94,B,34.29,No,No,PhD,Low,5,7.81
+STU0360,Female,24,Business,90.09,91.89,89.96,68.71,93.98,58.83,74.26,84.53,B,31.34,No,Yes,PhD,Medium,7,3.59
+STU0361,Male,19,Engineering,64.31,49.0,42.82,42.44,42.33,50.35,30.08,43.36,F,6.95,No,Yes,PhD,Medium,4,6.73
+STU0362,Female,19,Computer Science,80.5,44.75,58.79,42.77,57.94,65.73,7.34,47.99,F,5.16,No,Yes,High School,High,3,7.43
+STU0363,Male,23,Arts,90.11,76.62,91.91,65.77,95.48,64.02,67.81,80.72,B,19.17,No,Yes,Master's,Low,5,7.83
+STU0364,Female,19,Computer Science,74.96,61.68,65.93,55.4,58.35,59.19,29.03,58.5,F,14.91,Yes,Yes,High School,High,4,6.54
+STU0365,Female,22,Engineering,85.86,59.34,80.16,61.39,68.83,74.3,58.26,68.52,D,21.86,Yes,Yes,Master's,Low,5,6.61
+STU0366,Male,21,Science,95.59,96.24,100.0,86.64,99.8,71.8,75.38,93.16,A,31.79,No,No,High School,Low,3,8.23
+STU0367,Other,18,Science,100.0,73.93,95.32,74.52,96.02,87.64,66.57,83.66,B,21.76,Yes,Yes,Master's,High,3,8.55
+STU0368,Female,20,Science,93.41,84.38,100.0,71.45,88.52,78.65,65.41,86.14,B,24.28,No,Yes,PhD,Medium,5,7.03
+STU0369,Male,22,Arts,86.24,56.55,94.15,66.24,70.65,63.16,57.91,73.04,C,19.07,Yes,Yes,Master's,High,7,7.3
+STU0370,Male,18,Business,49.86,34.21,32.16,22.58,28.45,51.16,31.26,31.73,F,5.09,Yes,Yes,High School,Medium,4,7.8
+STU0371,Male,24,Business,83.32,61.96,61.41,60.03,67.79,59.25,54.33,61.16,D,14.99,No,Yes,Master's,High,4,7.77
+STU0372,Male,24,Computer Science,100.0,99.74,100.0,92.25,96.33,88.56,86.87,96.52,A,33.25,Yes,Yes,Bachelor's,High,4,8.33
+STU0373,Male,24,Arts,68.45,100.0,89.65,90.23,90.57,47.53,100.0,91.35,A,45.4,No,Yes,Master's,Medium,10,5.99
+STU0374,Female,22,Science,82.65,73.24,75.14,81.52,75.35,62.96,96.55,77.18,C,30.21,No,Yes,PhD,Medium,7,5.64
+STU0375,Male,22,Science,73.49,52.76,26.16,48.81,41.0,57.17,33.14,39.94,F,5.2,Yes,Yes,Master's,Medium,6,7.69
+STU0376,Male,20,Engineering,,66.53,67.55,68.84,72.4,66.13,62.8,67.43,D,25.02,No,Yes,Bachelor's,High,7,3.41
+STU0377,Female,21,Engineering,92.63,77.65,73.38,67.56,75.98,49.97,57.59,71.09,C,13.14,Yes,Yes,Bachelor's,Medium,4,7.35
+STU0378,Male,19,Science,82.24,97.76,100.0,98.05,100.0,70.38,100.0,97.67,A,47.79,Yes,Yes,Bachelor's,Medium,7,5.28
+STU0379,Female,24,Science,99.2,100.0,100.0,86.44,99.47,78.34,77.43,94.57,A,33.61,No,Yes,High School,Medium,5,7.42
+STU0380,Male,23,Arts,76.09,70.67,96.77,62.55,77.2,63.73,57.52,77.58,C,22.06,No,Yes,Bachelor's,Low,4,7.87
+STU0381,Male,21,Business,100.0,70.17,100.0,94.1,84.09,85.02,76.55,86.97,B,35.64,No,Yes,High School,Medium,4,7.3
+STU0382,Female,23,Engineering,87.3,70.4,95.73,80.96,83.38,73.78,47.75,80.05,B,26.57,No,Yes,Bachelor's,Medium,4,7.26
+STU0383,Female,20,Business,96.27,100.0,100.0,95.31,97.78,56.95,88.37,95.76,A,39.3,No,Yes,High School,Medium,3,8.15
+STU0384,Female,20,Arts,83.82,71.28,79.97,63.61,67.8,56.45,59.77,70.93,C,20.89,Yes,Yes,Bachelor's,Low,6,6.62
+STU0385,Female,20,Science,70.85,23.96,44.38,47.53,28.49,60.01,23.56,36.86,F,4.07,No,Yes,Bachelor's,Low,6,7.24
+STU0386,Female,18,Business,93.24,62.54,64.89,58.62,63.52,76.59,36.48,60.97,D,15.97,Yes,Yes,Master's,Medium,7,6.54
+STU0387,Male,23,Science,87.8,100.0,93.84,84.37,100.0,62.35,66.78,90.3,A,36.5,No,Yes,Bachelor's,Medium,4,8.5
+STU0388,Male,21,Science,56.4,39.79,53.0,44.24,54.8,52.49,45.29,47.77,F,9.65,Yes,Yes,Master's,Medium,4,5.55
+STU0389,Female,21,Computer Science,81.05,72.5,87.53,72.91,79.1,62.28,56.41,76.36,C,19.62,Yes,Yes,Bachelor's,Medium,5,6.68
+STU0390,Female,22,Business,88.68,68.59,57.34,67.5,59.38,79.8,67.88,64.06,D,17.29,Yes,Yes,Bachelor's,Low,7,7.62
+STU0391,Other,22,Business,,59.32,68.68,65.95,62.14,87.29,63.29,65.67,D,14.75,Yes,Yes,Master's,Medium,7,6.97
+STU0392,Male,24,Science,88.74,82.95,100.0,74.17,86.24,73.77,77.19,86.9,B,26.05,Yes,Yes,Master's,Low,2,8.74
+STU0393,Male,22,Arts,94.09,87.91,86.95,75.55,91.37,80.83,62.35,83.16,B,21.47,No,Yes,High School,High,4,7.82
+STU0394,Female,20,Computer Science,88.15,100.0,100.0,100.0,100.0,64.44,100.0,98.22,A,48.63,Yes,Yes,PhD,Low,7,3.98
+STU0395,Male,21,Science,93.77,73.63,100.0,79.12,83.35,83.93,85.96,86.41,B,30.01,No,No,Master's,High,5,7.46
+STU0396,Female,23,Engineering,94.69,63.18,65.13,63.31,58.2,77.93,46.52,62.46,D,14.59,Yes,Yes,High School,Low,7,7.6
+STU0397,Female,20,Engineering,72.86,49.04,82.66,62.25,70.88,55.34,58.93,66.28,D,25.13,No,Yes,Bachelor's,Low,9,5.86
+STU0398,Male,18,Computer Science,70.46,36.29,43.9,45.89,41.68,44.18,10.77,38.78,F,8.83,Yes,No,Master's,Low,5,7.26
+STU0399,Female,22,Arts,90.91,91.24,100.0,91.18,97.29,67.88,92.2,93.83,A,37.43,Yes,Yes,Master's,Medium,5,7.63
+STU0400,Female,20,Science,99.96,100.0,100.0,100.0,100.0,68.87,100.0,98.44,A,36.06,No,Yes,Bachelor's,Low,2,8.41
+STU0401,Male,20,Business,94.61,98.42,99.67,84.58,92.21,83.3,98.62,95.43,A,33.55,No,Yes,Bachelor's,Medium,5,8.25
+STU0402,Female,18,Computer Science,71.39,44.7,58.01,49.83,44.39,69.31,39.88,50.85,F,12.53,Yes,Yes,Bachelor's,Low,7,7.72
+STU0403,Female,19,Arts,84.88,58.35,66.84,69.29,61.79,77.07,42.35,62.64,D,17.13,Yes,Yes,Bachelor's,Low,5,6.18
+STU0404,Female,21,Business,90.58,74.96,98.59,82.35,87.09,97.33,73.87,86.56,B,23.37,No,Yes,PhD,High,4,8.35
+STU0405,Male,23,Engineering,70.03,72.55,54.52,73.07,61.76,51.42,73.31,64.26,D,29.73,Yes,No,Master's,Low,10,4.73
+STU0406,Female,24,Engineering,86.99,39.56,68.27,62.52,66.22,75.55,47.57,58.32,F,16.91,Yes,Yes,Bachelor's,Medium,4,7.96
+STU0407,Male,19,Business,93.49,95.2,100.0,85.4,96.05,62.97,72.51,91.61,A,34.19,No,Yes,Bachelor's,High,3,7.8
+STU0408,Male,22,Computer Science,81.63,85.89,97.16,55.68,88.77,63.33,77.49,83.62,B,20.07,Yes,Yes,PhD,High,4,7.84
+STU0409,Female,20,Engineering,95.2,63.55,70.9,60.44,67.85,61.39,55.55,65.18,D,14.56,Yes,Yes,Master's,Low,7,6.23
+STU0410,Male,18,Science,,100.0,96.37,81.86,100.0,85.68,80.71,93.36,A,26.13,No,Yes,High School,Low,3,7.09
+STU0411,Male,18,Business,90.8,67.0,87.72,76.89,73.73,69.09,63.52,76.16,C,27.0,Yes,Yes,Master's,High,3,8.26
+STU0412,Female,21,Business,63.08,33.89,47.59,45.4,40.01,29.92,31.32,40.57,F,8.95,No,Yes,High School,Medium,4,7.83
+STU0413,Female,19,Engineering,81.09,55.13,57.1,53.95,61.11,58.02,39.37,54.81,F,11.98,No,Yes,PhD,Low,7,6.79
+STU0414,Female,24,Computer Science,100.0,86.98,59.4,68.17,78.46,97.93,64.15,71.92,C,18.16,Yes,Yes,Bachelor's,High,4,6.11
+STU0415,Female,21,Science,,56.29,66.34,70.11,62.4,84.06,64.3,64.68,D,15.36,Yes,Yes,PhD,Medium,4,6.34
+STU0416,Male,20,Computer Science,89.83,85.41,97.58,92.02,100.0,79.56,61.25,89.41,B,28.81,No,Yes,Master's,Low,2,7.07
+STU0417,Male,21,Arts,90.4,79.91,86.07,70.93,92.89,73.57,52.87,79.0,C,22.77,No,Yes,Bachelor's,High,5,7.79
+STU0418,Male,23,Arts,80.74,39.9,62.62,54.39,44.23,62.78,44.81,52.09,F,11.1,Yes,Yes,Master's,High,5,7.74
+STU0419,Female,18,Engineering,94.12,98.8,100.0,85.43,90.94,75.45,70.63,92.44,A,28.44,No,Yes,High School,Low,2,8.64
+STU0420,Female,18,Engineering,96.51,77.15,100.0,89.08,92.55,79.66,100.0,90.89,A,36.41,Yes,Yes,Master's,Medium,3,8.35
+STU0421,Female,22,Engineering,58.3,40.39,42.17,43.41,48.11,35.67,21.09,40.07,F,6.58,No,Yes,PhD,Medium,4,5.14
+STU0422,Female,22,Arts,68.58,68.69,88.34,71.78,77.39,62.49,76.87,77.41,C,37.82,No,Yes,PhD,High,8,5.24
+STU0423,Male,24,Computer Science,71.8,47.74,67.22,48.21,54.97,68.66,20.68,53.69,F,11.96,No,Yes,PhD,Medium,3,5.78
+STU0424,Female,20,Computer Science,86.6,86.0,98.06,83.04,87.93,67.31,90.98,89.53,B,34.41,Yes,Yes,Bachelor's,High,7,3.61
+STU0425,Male,23,Engineering,86.78,100.0,100.0,88.84,94.16,64.2,96.93,95.64,A,37.24,No,Yes,Master's,Low,3,7.0
+STU0426,Female,19,Science,,81.68,95.23,73.75,94.14,53.73,100.0,86.91,B,37.82,No,Yes,Bachelor's,Medium,8,5.23
+STU0427,Male,21,Computer Science,98.43,100.0,100.0,98.05,98.09,96.34,93.08,98.64,A,35.06,No,Yes,Master's,Low,4,7.14
+STU0428,Female,24,Arts,85.37,72.34,100.0,96.44,87.68,63.78,65.64,86.07,B,43.07,No,Yes,High School,High,9,4.29
+STU0429,Male,20,Business,100.0,85.18,100.0,94.85,83.46,86.53,90.42,92.24,A,32.69,Yes,Yes,Master's,Low,7,4.05
+STU0430,Male,22,Business,56.91,37.33,50.66,47.85,49.01,43.63,15.69,42.89,F,9.44,No,Yes,Master's,Medium,3,7.16
+STU0431,Male,21,Business,77.16,97.61,100.0,87.36,100.0,59.29,84.22,93.89,A,43.73,Yes,Yes,Master's,Low,10,5.98
+STU0432,Female,22,Science,,67.4,78.04,50.64,66.0,67.43,25.87,64.32,D,13.49,No,Yes,Master's,Medium,5,6.38
+STU0433,Female,21,Engineering,,100.0,100.0,93.42,100.0,68.2,63.66,93.79,A,32.49,No,Yes,High School,Medium,5,8.6
+STU0434,Male,19,Arts,80.08,82.82,79.65,63.91,81.26,71.46,60.98,75.97,C,21.09,Yes,Yes,Bachelor's,Medium,6,7.35
+STU0435,Male,20,Science,84.92,85.44,84.24,64.59,82.59,58.01,56.0,77.29,C,23.16,Yes,Yes,PhD,Medium,5,7.73
+STU0436,Female,21,Arts,89.93,75.19,76.55,72.61,61.35,76.57,44.06,70.85,C,20.63,No,No,Master's,Medium,3,7.92
+STU0437,Male,23,Arts,81.28,71.63,82.09,79.51,73.56,65.93,60.73,75.29,C,22.12,No,Yes,PhD,High,5,7.97
+STU0438,Female,24,Engineering,77.76,78.32,77.33,76.72,79.34,69.73,68.46,76.42,C,,No,No,PhD,Low,8,4.62
+STU0439,Female,18,Business,90.47,100.0,100.0,94.57,97.26,66.28,100.0,97.23,A,37.15,Yes,Yes,PhD,High,4,7.53
+STU0440,Male,23,Engineering,69.76,45.09,57.99,36.49,50.44,66.61,39.37,49.36,F,5.46,No,Yes,PhD,Low,5,5.98
+STU0441,Male,23,Science,77.85,43.25,85.25,67.53,71.73,60.87,75.13,68.51,D,30.87,Yes,Yes,Master's,Low,9,3.05
+STU0442,Other,24,Science,93.85,100.0,100.0,100.0,99.61,100.0,100.0,99.96,A,45.69,No,Yes,PhD,Low,8,5.98
+STU0443,Male,18,Science,87.12,71.23,70.74,83.52,60.5,53.55,93.24,73.14,C,31.03,Yes,Yes,Master's,High,10,4.61
+STU0444,Male,23,Engineering,80.84,35.57,56.1,53.46,44.91,88.96,42.63,49.75,F,12.81,Yes,Yes,High School,Medium,6,6.12
+STU0445,Female,21,Arts,92.32,73.57,89.71,97.21,82.14,72.59,100.0,86.22,B,,Yes,Yes,Bachelor's,Medium,8,4.32
+STU0446,Female,21,Arts,54.08,25.34,57.94,31.48,37.51,45.49,26.71,40.03,F,11.05,No,Yes,Bachelor's,High,3,7.21
+STU0447,Other,21,Computer Science,98.58,69.09,80.96,69.7,78.7,72.82,44.43,72.02,C,22.14,No,Yes,Master's,Medium,4,7.68
+STU0448,Female,18,Science,92.87,62.68,83.99,61.08,66.02,58.61,31.96,66.96,D,14.46,Yes,Yes,Master's,Low,4,6.63
+STU0449,Male,23,Arts,81.97,60.89,52.37,43.57,55.94,60.29,17.0,50.4,F,3.64,Yes,Yes,Bachelor's,Medium,4,7.75
+STU0450,Male,18,Computer Science,89.72,96.35,100.0,91.43,90.81,68.12,88.68,94.16,A,32.7,Yes,Yes,PhD,Medium,4,7.65
+STU0451,Female,21,Arts,75.75,72.26,81.71,66.49,75.51,62.43,50.88,72.4,C,23.64,No,Yes,Master's,Medium,4,6.09
+STU0452,Female,24,Science,73.75,36.81,51.5,49.31,47.69,70.21,30.33,45.93,F,11.17,No,Yes,PhD,Low,6,6.95
+STU0453,Male,23,Business,97.06,92.13,97.52,86.81,94.02,79.56,81.3,91.7,A,37.19,No,Yes,Master's,Medium,5,7.88
+STU0454,Female,23,Science,83.99,46.98,62.99,63.25,53.89,69.27,36.64,55.8,F,13.18,Yes,Yes,Master's,Medium,7,7.54
+STU0455,Male,22,Engineering,66.44,38.97,50.48,35.97,44.87,57.0,40.76,44.22,F,,No,Yes,High School,Medium,3,7.46
+STU0456,Female,22,Arts,86.56,52.61,55.3,52.49,54.34,51.7,46.86,53.09,F,12.99,No,Yes,High School,High,6,7.01
+STU0457,Male,19,Arts,92.76,82.67,100.0,77.43,94.8,57.58,67.86,86.43,B,27.54,No,Yes,Bachelor's,High,5,8.51
+STU0458,Male,20,Engineering,93.65,90.51,100.0,85.85,98.75,59.95,94.62,92.84,A,31.84,Yes,Yes,High School,Medium,3,7.34
+STU0459,Male,22,Engineering,92.02,61.04,100.0,63.47,87.63,69.89,53.76,77.41,C,17.55,No,Yes,High School,High,5,7.31
+STU0460,Male,18,Business,,84.75,100.0,91.62,93.21,43.24,99.1,91.32,A,41.14,No,Yes,Bachelor's,High,8,3.35
+STU0461,Male,22,Arts,,78.36,88.82,74.68,75.29,73.1,74.93,80.55,B,21.75,No,Yes,PhD,Low,3,7.44
+STU0462,Female,19,Arts,79.13,34.43,49.18,57.55,46.09,49.62,33.59,44.9,F,10.6,No,Yes,High School,High,5,6.42
+STU0463,Female,23,Business,98.52,89.12,99.07,84.24,100.0,83.69,82.96,92.07,A,27.05,No,Yes,PhD,High,4,8.4
+STU0464,Female,19,Computer Science,71.69,49.0,51.55,59.34,62.59,61.73,47.02,53.24,F,12.12,Yes,Yes,Bachelor's,Medium,6,7.66
+STU0465,Other,23,Business,71.67,33.46,58.18,47.8,53.08,54.33,36.5,47.57,F,11.81,Yes,Yes,Master's,Low,5,6.43
+STU0466,Male,24,Science,,38.36,35.5,51.19,34.48,45.73,13.07,36.74,F,5.43,Yes,Yes,PhD,Low,5,6.89
+STU0467,Male,24,Arts,89.4,98.91,100.0,70.57,100.0,69.15,76.02,91.37,A,29.01,Yes,No,Bachelor's,Low,2,8.84
+STU0468,Female,23,Engineering,79.71,57.34,81.13,81.18,67.88,67.06,72.09,72.26,C,22.39,No,Yes,PhD,High,6,7.62
+STU0469,Male,20,Science,96.37,91.99,100.0,95.84,93.96,85.21,100.0,96.03,A,36.41,No,Yes,Bachelor's,Medium,2,7.63
+STU0470,Other,22,Arts,86.59,57.7,59.26,60.22,57.91,86.81,65.1,60.84,D,15.34,Yes,Yes,Bachelor's,Low,6,7.65
+STU0471,Male,18,Business,68.35,59.52,64.29,54.81,68.33,65.87,45.32,60.26,D,18.28,Yes,Yes,Master's,Low,7,6.26
+STU0472,Other,18,Science,97.01,100.0,100.0,94.5,92.05,79.26,100.0,97.34,A,39.35,Yes,Yes,PhD,High,4,7.6
+STU0473,Male,21,Arts,100.0,99.63,100.0,97.28,94.8,77.15,73.4,95.18,A,31.73,No,Yes,Master's,Low,5,7.73
+STU0474,Female,23,Computer Science,93.82,70.92,60.56,66.88,71.84,67.62,46.57,64.18,D,12.9,No,Yes,Master's,Medium,6,7.6
+STU0475,Female,18,Computer Science,79.86,82.4,99.21,79.06,98.07,77.45,95.94,90.45,A,34.46,No,Yes,PhD,Low,8,5.65
+STU0476,Other,20,Engineering,77.89,55.43,62.02,68.73,55.43,63.98,84.61,63.08,D,29.98,Yes,Yes,PhD,Medium,10,3.08
+STU0477,Male,23,Arts,100.0,96.9,100.0,87.57,100.0,86.31,73.67,94.04,A,26.32,Yes,Yes,Bachelor's,Medium,3,8.45
+STU0478,Female,20,Computer Science,70.06,36.99,58.24,44.51,52.49,50.15,20.15,46.08,F,4.41,Yes,Yes,PhD,Medium,4,5.61
+STU0479,Other,18,Business,73.59,57.22,53.42,56.05,53.98,46.46,30.98,52.23,F,13.11,No,No,Bachelor's,High,4,6.18
+STU0480,Female,18,Arts,77.52,55.58,91.17,65.62,61.2,58.01,58.71,70.54,C,22.73,No,Yes,Bachelor's,High,7,6.97
+STU0481,Female,21,Business,78.47,54.79,54.62,49.88,46.37,59.74,22.84,50.21,F,10.12,Yes,Yes,Bachelor's,Medium,6,7.78
+STU0482,Female,18,Business,81.9,81.68,85.36,96.49,80.23,67.44,91.47,85.31,B,39.26,Yes,Yes,Bachelor's,Medium,8,3.62
+STU0483,Male,23,Computer Science,78.63,75.58,91.36,85.41,87.27,55.53,59.67,81.15,B,31.01,No,Yes,Bachelor's,Low,8,5.65
+STU0484,Female,24,Arts,88.37,66.44,79.42,69.01,76.74,70.94,40.52,70.03,C,18.02,No,Yes,Bachelor's,Low,5,7.46
+STU0485,Female,23,Science,92.05,72.47,87.8,79.37,77.81,85.41,74.43,80.25,B,23.75,Yes,Yes,PhD,Low,5,6.4
+STU0486,Female,23,Computer Science,64.21,44.95,38.51,44.8,40.58,34.64,39.45,41.17,F,9.6,Yes,Yes,PhD,High,5,5.01
+STU0487,Male,21,Computer Science,100.0,94.39,100.0,84.86,97.03,58.83,86.63,92.64,A,34.76,No,Yes,High School,Low,5,8.16
+STU0488,Male,21,Arts,85.94,36.6,39.83,50.96,37.12,81.21,39.32,42.44,F,10.74,Yes,Yes,PhD,Medium,6,7.0
+STU0489,Female,18,Arts,75.47,51.76,84.81,71.18,69.1,45.74,63.26,68.82,D,23.09,Yes,Yes,Master's,Medium,5,7.84
+STU0490,Female,19,Business,91.29,80.31,100.0,81.32,90.01,69.23,71.71,86.91,B,24.42,No,Yes,High School,High,5,7.66
+STU0491,Male,19,Arts,84.06,79.92,81.6,79.74,72.39,73.34,74.41,78.85,C,27.03,Yes,Yes,PhD,High,3,8.11
+STU0492,Female,21,Business,90.04,67.02,94.67,81.09,79.81,71.44,61.88,79.79,C,28.62,No,Yes,Master's,Low,5,7.68
+STU0493,Male,18,Computer Science,86.93,95.38,100.0,100.0,97.58,68.81,82.77,95.32,A,44.91,Yes,Yes,PhD,High,8,4.09
+STU0494,Male,19,Engineering,90.76,99.6,100.0,88.08,100.0,73.33,79.64,94.74,A,35.83,No,Yes,Bachelor's,Medium,3,8.25
+STU0495,Male,18,Science,84.36,57.38,51.86,67.09,50.47,92.68,51.67,57.41,F,18.17,Yes,Yes,High School,Medium,7,7.69
+STU0496,Male,18,Computer Science,93.63,79.71,78.48,71.02,80.11,92.71,70.38,77.73,C,21.03,Yes,No,Bachelor's,High,3,7.13
+STU0497,Female,18,Arts,99.82,100.0,100.0,82.63,100.0,72.92,85.64,94.6,A,31.67,Yes,Yes,High School,Medium,4,7.71
+STU0498,Male,22,Science,96.73,98.01,100.0,81.16,98.26,87.89,72.15,93.11,A,23.73,No,Yes,High School,High,2,7.44
+STU0499,Other,23,Engineering,,85.18,82.68,84.87,75.15,84.41,59.03,80.6,B,24.08,Yes,Yes,Bachelor's,Medium,4,7.97
+STU0500,Other,18,Engineering,82.06,76.21,92.38,97.88,89.35,65.45,89.83,87.26,B,37.07,Yes,Yes,High School,Low,9,3.32
+STU0501,Female,22,Business,98.9,100.0,100.0,91.93,100.0,70.04,89.04,96.2,A,34.3,No,Yes,High School,High,4,8.23
+STU0502,Female,21,Science,91.35,86.72,100.0,84.69,94.5,77.59,84.47,91.16,A,36.88,Yes,Yes,PhD,High,10,5.89
+STU0503,Male,19,Business,81.42,61.52,80.35,63.8,71.14,62.08,46.81,67.97,D,20.61,No,No,Master's,High,7,7.36
+STU0504,Female,23,Computer Science,68.31,46.56,58.0,47.7,43.37,50.85,35.1,49.48,F,11.85,No,No,Bachelor's,Medium,7,6.86
+STU0505,Female,24,Science,84.26,39.28,70.76,55.58,58.89,59.73,44.64,56.26,F,10.59,No,Yes,PhD,Low,4,6.72
+STU0506,Male,19,Computer Science,84.67,67.16,67.96,68.63,74.99,77.73,47.78,67.03,D,19.95,Yes,Yes,PhD,High,5,6.28
+STU0507,Female,23,Business,45.58,33.93,28.18,28.84,25.49,28.79,14.1,28.07,F,3.53,No,Yes,Bachelor's,Medium,5,7.82
+STU0508,Female,24,Science,96.61,97.11,100.0,93.74,100.0,69.67,100.0,96.82,A,34.63,Yes,Yes,High School,High,3,8.71
+STU0509,Female,19,Business,87.26,67.6,59.43,66.94,69.17,77.58,49.46,63.48,D,18.6,No,Yes,Bachelor's,Medium,5,7.87
+STU0510,Female,23,Science,85.54,50.24,63.59,63.7,51.2,66.99,70.6,59.9,F,26.71,Yes,Yes,Master's,Low,10,3.54
+STU0511,Female,19,Business,87.28,63.89,75.33,84.61,67.64,68.65,82.79,73.5,C,33.2,No,Yes,Master's,Medium,9,4.84
+STU0512,Male,19,Engineering,84.4,79.46,92.2,84.44,78.85,77.85,84.68,85.05,B,34.84,No,Yes,Bachelor's,Medium,9,4.67
+STU0513,Female,24,Business,90.12,54.81,67.77,65.93,60.96,85.23,64.91,64.16,D,15.1,Yes,Yes,PhD,High,6,7.7
+STU0514,Female,19,Engineering,50.31,21.09,51.58,35.07,38.58,18.97,32.66,36.66,F,9.77,No,No,Bachelor's,Medium,5,7.04
+STU0515,Male,19,Business,80.42,50.69,70.92,61.07,54.2,63.05,33.29,58.56,F,16.46,Yes,No,Master's,High,5,7.48
+STU0516,Male,24,Science,72.14,37.66,39.2,53.0,40.36,43.61,53.29,42.63,F,11.79,No,Yes,Bachelor's,Medium,6,6.39
+STU0517,Male,21,Science,88.94,94.15,86.29,80.11,93.42,67.29,81.26,86.59,B,30.36,Yes,Yes,High School,Low,5,7.64
+STU0518,Female,18,Science,92.12,74.15,84.24,74.12,82.47,73.63,55.82,76.65,C,20.57,No,No,Bachelor's,Medium,5,7.33
+STU0519,Other,20,Arts,89.32,75.08,90.61,76.36,85.11,67.91,83.61,82.2,B,26.13,No,Yes,PhD,High,4,8.44
+STU0520,Male,22,Computer Science,82.21,47.38,56.17,57.36,45.63,55.52,34.44,50.89,F,12.89,Yes,Yes,High School,Medium,6,6.52
+STU0521,Female,20,Science,72.09,100.0,100.0,76.08,99.39,46.91,100.0,93.7,A,45.54,No,Yes,Master's,Medium,7,3.36
+STU0522,Male,20,Engineering,92.15,99.09,100.0,75.93,100.0,81.0,78.65,93.08,A,29.65,Yes,Yes,Bachelor's,Low,4,8.2
+STU0523,Other,23,Science,96.9,80.56,100.0,75.86,97.59,92.87,84.62,89.38,B,27.59,Yes,Yes,PhD,High,3,8.8
+STU0524,Female,18,Arts,100.0,100.0,100.0,92.54,100.0,59.4,100.0,96.85,A,34.55,No,Yes,PhD,Low,3,7.24
+STU0525,Female,23,Engineering,80.43,79.02,86.37,94.32,84.83,61.07,97.47,85.42,B,39.79,No,No,Master's,Medium,10,3.99
+STU0526,Male,18,Arts,85.7,72.3,78.82,65.48,70.9,75.88,54.87,71.86,C,19.35,No,Yes,Bachelor's,Low,6,6.5
+STU0527,Male,24,Engineering,73.28,55.12,60.32,62.4,51.95,58.3,39.85,56.35,F,17.93,Yes,Yes,PhD,Medium,6,6.27
+STU0528,Male,24,Business,51.12,37.81,24.31,33.57,24.65,29.76,16.97,28.65,F,3.98,Yes,Yes,High School,Medium,6,5.77
+STU0529,Male,18,Computer Science,56.15,16.18,29.67,32.19,20.82,40.14,6.57,24.0,F,2.85,No,Yes,Bachelor's,Low,6,6.52
+STU0530,Female,19,Computer Science,88.43,64.88,95.16,66.96,90.33,73.76,48.95,77.19,C,16.57,Yes,Yes,Master's,Low,4,7.61
+STU0531,Female,21,Arts,,72.62,77.21,62.07,72.91,65.08,76.39,72.67,C,15.21,No,Yes,High School,Medium,6,7.79
+STU0532,Other,19,Computer Science,71.87,23.71,63.51,43.65,45.43,57.02,29.62,45.06,F,7.02,No,Yes,Bachelor's,Low,3,7.17
+STU0533,Other,21,Arts,77.05,45.45,68.82,53.14,59.92,61.45,30.97,55.58,F,10.55,No,Yes,PhD,Low,7,6.63
+STU0534,Female,23,Arts,98.63,100.0,100.0,100.0,94.54,73.66,94.45,97.58,A,38.41,Yes,Yes,Master's,Medium,3,7.1
+STU0535,Female,21,Arts,77.9,91.23,87.01,93.54,86.94,70.49,98.5,89.36,B,,Yes,Yes,Master's,High,10,3.97
+STU0536,Female,23,Computer Science,84.74,71.64,79.69,61.53,78.79,63.02,57.55,71.82,C,15.06,No,Yes,Bachelor's,Low,5,7.23
+STU0537,Female,24,Arts,,100.0,100.0,81.22,100.0,69.95,78.44,93.52,A,29.67,Yes,Yes,Master's,Low,4,8.57
+STU0538,Male,20,Computer Science,91.24,71.21,86.26,79.77,68.76,95.29,79.46,79.55,C,22.56,No,Yes,High School,High,7,6.23
+STU0539,Male,24,Arts,100.0,91.06,100.0,79.08,98.5,79.22,77.04,91.14,A,30.1,No,Yes,Bachelor's,Low,5,7.76
+STU0540,Male,24,Science,100.0,93.04,100.0,79.31,93.77,54.0,80.56,90.29,A,31.54,Yes,Yes,High School,Medium,4,8.58
+STU0541,Female,20,Arts,80.4,42.35,45.9,45.09,41.5,76.87,12.17,42.63,F,2.53,No,Yes,Master's,Low,4,6.15
+STU0542,Female,21,Engineering,94.68,100.0,98.34,77.44,100.0,88.26,72.62,92.71,A,28.76,No,Yes,Master's,Medium,2,7.5
+STU0543,Male,21,Arts,79.98,52.64,63.67,65.03,65.77,68.56,31.31,58.33,F,16.33,No,Yes,Master's,High,5,7.23
+STU0544,Female,23,Business,94.34,66.33,88.85,61.15,76.59,81.79,34.9,72.09,C,18.66,No,Yes,High School,High,5,7.31
+STU0545,Female,19,Arts,97.64,96.29,100.0,92.44,100.0,99.71,90.46,96.97,A,32.34,No,Yes,Master's,High,3,7.73
+STU0546,Male,23,Engineering,77.27,91.37,87.09,84.87,82.03,52.19,68.21,83.69,B,35.11,Yes,Yes,Bachelor's,Low,7,5.9
+STU0547,Male,19,Engineering,98.33,100.0,100.0,87.31,100.0,80.0,86.31,95.73,A,31.29,Yes,Yes,PhD,High,2,8.2
+STU0548,Female,24,Computer Science,82.72,74.08,76.18,52.17,72.43,85.87,47.05,69.25,D,17.76,No,Yes,Bachelor's,Low,5,7.26
+STU0549,Female,20,Science,80.81,69.22,74.26,49.01,73.15,86.46,54.26,67.71,D,14.35,Yes,Yes,PhD,Low,5,7.52
+STU0550,Female,24,Arts,96.6,87.35,82.91,77.57,83.65,73.62,48.88,79.43,C,23.4,No,Yes,Master's,Low,5,8.85
+STU0551,Female,18,Computer Science,92.91,71.57,100.0,72.01,79.08,94.43,69.1,83.23,B,22.27,No,Yes,Bachelor's,High,3,8.83
+STU0552,Female,21,Science,,47.95,29.5,35.97,34.29,52.76,21.79,35.95,F,3.65,No,Yes,High School,High,4,5.75
+STU0553,Female,19,Arts,96.57,87.87,74.9,84.56,73.17,92.21,83.96,81.19,B,30.51,No,No,PhD,Low,10,4.68
+STU0554,Female,23,Business,100.0,100.0,100.0,91.27,93.47,87.7,100.0,97.42,A,35.04,Yes,Yes,High School,High,3,7.03
+STU0555,Female,20,Arts,88.86,49.99,87.76,51.09,71.28,74.14,49.79,66.69,D,15.65,Yes,Yes,PhD,Low,5,7.39
+STU0556,Male,19,Engineering,54.37,20.51,38.33,38.42,28.16,65.59,0.0,30.4,F,5.94,No,Yes,Master's,High,4,6.73
+STU0557,Male,23,Engineering,56.88,35.42,60.09,28.02,48.91,40.22,20.57,43.05,F,2.35,Yes,No,Bachelor's,Medium,4,7.3
+STU0558,Male,21,Business,87.15,67.41,66.31,69.42,75.94,88.74,67.02,69.21,D,23.2,No,Yes,PhD,High,4,6.38
+STU0559,Female,24,Computer Science,96.84,55.86,69.53,66.29,61.21,98.08,55.63,64.83,D,19.35,Yes,Yes,Bachelor's,High,4,6.63
+STU0560,Female,21,Science,83.83,39.96,77.76,49.85,62.03,80.7,34.4,58.36,F,13.03,No,Yes,PhD,High,6,7.34
+STU0561,Female,22,Arts,75.4,42.36,70.15,55.58,56.4,59.6,29.0,55.0,F,8.76,No,Yes,PhD,Low,5,6.88
+STU0562,Male,18,Engineering,40.97,37.94,33.59,35.94,49.58,35.22,41.9,37.54,F,9.56,No,Yes,Master's,Low,3,5.63
+STU0563,Male,22,Computer Science,92.16,100.0,100.0,96.8,84.91,60.98,87.0,94.76,A,38.88,Yes,Yes,PhD,Medium,4,7.65
+STU0564,Male,20,Business,84.47,67.25,79.87,57.7,69.97,63.05,27.07,66.28,D,13.79,Yes,Yes,High School,Medium,4,7.97
+STU0565,Male,19,Engineering,77.51,61.64,73.38,66.24,70.78,68.21,61.12,67.63,D,30.15,No,Yes,PhD,Medium,9,3.61
+STU0566,Female,20,Business,79.67,54.85,60.43,64.57,53.88,49.47,39.3,56.34,F,11.86,Yes,Yes,PhD,Low,6,6.7
+STU0567,Male,24,Arts,89.72,76.89,85.63,86.51,84.09,68.8,100.0,84.02,B,32.95,Yes,Yes,PhD,Medium,10,4.34
+STU0568,Male,23,Science,52.09,40.28,23.31,32.75,31.49,61.12,42.5,33.59,F,5.02,Yes,Yes,Master's,Medium,3,5.26
+STU0569,Female,21,Engineering,84.1,56.86,62.72,59.51,64.12,65.74,55.41,60.34,D,16.05,Yes,No,Bachelor's,High,7,6.78
+STU0570,Male,22,Engineering,80.58,63.35,61.43,44.47,56.73,74.8,30.31,56.45,F,12.01,Yes,Yes,Bachelor's,Medium,5,6.37
+STU0571,Female,22,Arts,82.06,78.5,82.94,75.68,81.59,71.32,55.9,77.32,C,24.12,Yes,Yes,Master's,High,7,7.63
+STU0572,Female,24,Computer Science,98.33,100.0,100.0,90.39,100.0,75.59,100.0,97.34,A,38.76,Yes,Yes,High School,Low,5,8.26
+STU0573,Male,22,Science,87.47,66.26,85.94,71.08,76.76,68.42,71.83,75.58,C,20.51,Yes,No,High School,Low,7,7.85
+STU0574,Female,24,Engineering,77.75,51.78,50.34,47.59,51.81,63.87,17.23,47.8,F,4.05,Yes,Yes,Master's,High,3,5.71
+STU0575,Female,20,Science,87.77,79.08,90.73,79.14,90.91,49.71,87.76,83.75,B,27.98,Yes,Yes,Bachelor's,Medium,3,7.57
+STU0576,Female,21,Engineering,63.61,31.55,72.22,48.01,43.49,60.36,33.52,51.09,F,11.55,Yes,Yes,High School,Low,5,6.93
+STU0577,Male,19,Science,97.45,47.99,69.42,73.55,59.33,76.78,56.8,62.78,D,15.08,Yes,Yes,Master's,High,6,6.75
+STU0578,Female,23,Business,74.4,80.1,100.0,82.1,84.0,69.34,100.0,89.21,B,,Yes,Yes,Bachelor's,Low,7,5.61
+STU0579,Female,19,Engineering,,100.0,100.0,88.39,100.0,77.14,73.13,94.43,A,34.82,No,Yes,High School,Low,3,7.44
+STU0580,Male,20,Science,95.72,81.86,100.0,77.31,86.74,74.95,74.62,86.94,B,25.48,No,Yes,High School,Medium,3,7.79
+STU0581,Male,23,Computer Science,85.45,59.2,73.08,47.93,53.77,70.34,55.38,62.0,D,12.0,Yes,Yes,Master's,Low,5,7.48
+STU0582,Other,22,Business,100.0,97.98,100.0,97.62,100.0,82.01,91.37,97.37,A,38.49,Yes,Yes,Bachelor's,High,5,7.6
+STU0583,Female,18,Business,52.78,24.91,24.14,39.48,23.18,56.98,11.38,26.9,F,5.69,Yes,Yes,High School,Medium,6,6.06
+STU0584,Male,20,Computer Science,64.87,34.5,52.71,53.16,45.39,52.52,41.0,46.31,F,11.54,No,Yes,Master's,High,6,6.75
+STU0585,Female,20,Science,87.65,94.75,100.0,93.29,100.0,73.0,85.83,94.92,A,33.48,No,Yes,High School,High,3,8.2
+STU0586,Male,21,Arts,78.95,63.54,83.06,56.93,75.15,50.54,56.39,69.18,D,21.93,Yes,Yes,Bachelor's,High,7,7.4
+STU0587,Male,19,Computer Science,78.49,63.72,77.13,69.92,71.27,62.32,53.23,68.98,D,18.78,Yes,Yes,PhD,Medium,6,6.01
+STU0588,Male,20,Science,83.7,68.27,92.39,66.68,80.09,81.5,39.88,75.48,C,19.92,Yes,Yes,High School,Low,6,7.02
+STU0589,Male,20,Computer Science,75.72,93.62,90.4,100.0,86.27,64.86,100.0,91.92,A,49.48,Yes,Yes,Bachelor's,High,9,4.54
+STU0590,Male,22,Computer Science,69.44,29.52,45.12,46.06,36.24,44.74,52.01,41.14,F,,Yes,Yes,High School,Low,6,6.08
+STU0591,Male,22,Engineering,93.83,81.21,94.88,69.17,97.91,65.33,53.14,82.26,B,20.76,No,Yes,PhD,Low,6,6.91
+STU0592,Female,23,Science,75.62,40.73,33.74,38.77,35.36,53.08,18.56,35.85,F,5.86,Yes,Yes,PhD,High,6,7.27
+STU0593,Male,24,Arts,81.48,58.25,74.95,58.12,65.82,75.18,40.52,63.9,D,11.25,No,Yes,High School,Low,4,7.99
+STU0594,Male,24,Engineering,98.29,83.58,88.89,83.78,92.52,87.4,100.0,88.2,B,26.72,Yes,Yes,Master's,Medium,9,3.09
+STU0595,Female,18,Computer Science,75.07,74.74,76.3,59.75,67.81,25.51,72.34,69.64,D,23.17,Yes,No,High School,Medium,6,6.44
+STU0596,Male,24,Computer Science,70.07,48.79,37.13,33.31,46.06,55.24,28.23,40.38,F,7.58,No,No,Bachelor's,Low,5,7.47
+STU0597,Female,21,Computer Science,81.35,80.26,92.23,88.13,78.3,66.56,92.3,85.95,B,37.82,No,Yes,Master's,Low,9,4.51
+STU0598,Male,18,Science,100.0,100.0,100.0,97.23,100.0,70.38,100.0,98.1,A,37.16,Yes,Yes,Bachelor's,Medium,3,8.23
+STU0599,Male,23,Science,55.21,31.71,49.02,26.62,40.26,40.26,8.53,35.97,F,3.29,No,Yes,Bachelor's,Low,6,7.15
+STU0600,Male,22,Engineering,100.0,94.26,100.0,79.38,100.0,93.31,84.98,93.63,A,29.43,Yes,Yes,Master's,Low,4,7.02
+STU0601,Male,24,Arts,76.05,74.36,56.81,60.07,60.52,64.93,35.31,60.31,D,15.64,No,Yes,PhD,Low,5,6.69
+STU0602,Male,19,Engineering,84.92,88.69,91.82,71.96,87.58,62.94,59.93,83.0,B,16.85,No,Yes,Bachelor's,Low,4,6.36
+STU0603,Male,22,Business,71.13,79.99,98.3,76.6,92.47,55.03,83.8,86.27,B,36.26,Yes,No,High School,High,8,5.13
+STU0604,Male,21,Computer Science,93.92,72.57,100.0,93.73,83.74,72.85,100.0,89.22,B,42.64,Yes,Yes,PhD,Low,7,3.29
+STU0605,Male,22,Computer Science,73.08,40.24,61.1,51.97,54.45,61.28,34.25,51.17,F,11.61,No,Yes,PhD,Medium,4,5.55
+STU0606,Male,21,Computer Science,73.01,60.15,51.65,43.03,56.95,44.11,27.17,50.19,F,2.79,Yes,Yes,Master's,High,3,7.32
+STU0607,Male,21,Engineering,,74.43,71.9,64.56,70.94,62.86,53.82,69.07,D,19.09,No,Yes,High School,High,5,6.91
+STU0608,Male,21,Engineering,89.82,99.74,100.0,100.0,98.29,82.21,100.0,98.88,A,44.59,No,Yes,High School,Medium,7,3.34
+STU0609,Female,23,Computer Science,64.08,53.89,75.92,58.78,64.93,50.54,64.06,64.29,D,18.53,Yes,Yes,PhD,Low,6,7.07
+STU0610,Female,21,Engineering,87.37,52.45,71.91,60.78,61.08,61.4,36.11,60.19,D,15.84,No,Yes,Bachelor's,High,5,7.82
+STU0611,Male,21,Science,100.0,100.0,100.0,74.1,100.0,71.91,75.35,92.24,A,26.72,Yes,Yes,Bachelor's,High,2,8.89
+STU0612,Female,19,Science,58.63,32.95,30.12,49.86,29.68,54.11,42.32,36.17,F,11.62,Yes,Yes,High School,Low,5,5.15
+STU0613,Female,18,Engineering,58.39,37.41,56.55,40.9,44.11,41.54,16.67,43.43,F,4.79,No,Yes,PhD,Low,6,5.79
+STU0614,Male,20,Computer Science,,51.31,75.24,62.45,67.83,78.91,60.31,65.29,D,14.86,Yes,Yes,PhD,Medium,4,6.56
+STU0615,Female,18,Engineering,97.99,100.0,100.0,98.72,97.89,72.13,100.0,98.2,A,39.98,No,Yes,PhD,High,4,8.64
+STU0616,Female,21,Engineering,47.72,37.64,34.22,26.5,33.23,26.88,14.36,31.47,F,2.83,No,Yes,Master's,Low,5,7.19
+STU0617,Male,19,Engineering,100.0,74.69,81.65,78.14,65.74,82.44,72.37,76.9,C,21.28,Yes,No,High School,Low,5,7.63
+STU0618,Male,22,Business,,36.18,46.16,32.73,35.97,39.06,7.3,36.39,F,10.7,Yes,Yes,High School,Medium,6,7.9
+STU0619,Female,19,Science,90.35,83.91,78.53,81.13,77.02,79.13,100.0,82.29,B,34.82,No,Yes,Bachelor's,High,7,4.71
+STU0620,Female,21,Arts,74.51,37.33,65.77,53.42,48.85,68.45,43.95,53.07,F,10.09,Yes,Yes,Bachelor's,Low,5,7.88
+STU0621,Male,19,Arts,100.0,65.94,96.78,80.88,77.75,76.42,52.78,79.36,C,21.83,No,Yes,High School,Medium,4,8.22
+STU0622,Male,24,Business,74.69,52.23,50.15,43.74,56.1,63.24,32.21,49.16,F,7.38,No,No,High School,High,3,5.07
+STU0623,Male,19,Engineering,50.14,28.08,44.9,29.12,32.61,36.23,2.76,32.45,F,6.5,No,Yes,Bachelor's,High,6,7.25
+STU0624,Female,21,Business,81.22,84.77,91.58,76.26,84.67,71.31,58.47,82.56,B,24.93,No,Yes,High School,High,4,7.91
+STU0625,Female,23,Business,,85.65,92.48,80.41,89.85,63.11,100.0,87.99,B,38.33,No,Yes,Bachelor's,High,10,3.29
+STU0626,Male,24,Computer Science,90.03,100.0,100.0,92.75,94.49,65.79,96.98,96.35,A,39.55,Yes,Yes,High School,Medium,2,7.12
+STU0627,Male,19,Science,71.72,46.14,67.43,58.36,64.6,50.3,51.76,58.04,F,19.05,No,Yes,Master's,Low,4,6.54
+STU0628,Female,20,Arts,73.84,38.53,44.16,40.33,45.36,61.76,33.12,42.07,F,8.95,No,Yes,Master's,High,4,5.27
+STU0629,Male,20,Engineering,89.89,98.87,92.13,94.25,89.66,83.54,97.83,94.02,A,40.28,No,Yes,PhD,High,7,5.56
+STU0630,Male,19,Arts,,94.23,100.0,78.56,100.0,89.01,76.69,92.46,A,23.41,No,No,High School,Low,2,8.79
+STU0631,Female,23,Arts,86.56,64.62,52.52,50.36,64.68,59.82,19.92,53.54,F,4.4,No,Yes,Bachelor's,High,6,6.45
+STU0632,Female,22,Science,66.13,46.7,51.78,56.23,43.53,44.53,54.71,50.28,F,18.65,No,Yes,High School,High,6,6.68
+STU0633,Female,21,Arts,93.66,76.51,89.54,73.8,77.2,68.02,34.43,76.1,C,13.57,Yes,Yes,High School,Low,4,7.5
+STU0634,Female,20,Arts,100.0,88.29,90.59,86.07,86.39,74.03,77.84,86.82,B,25.22,Yes,Yes,PhD,Low,4,7.37
+STU0635,Male,22,Business,75.38,65.48,74.72,83.22,63.03,42.14,87.42,72.16,C,37.78,No,Yes,Bachelor's,High,8,5.53
+STU0636,Male,19,Science,88.31,87.61,100.0,85.77,89.9,78.55,85.53,91.24,A,34.14,No,Yes,High School,Low,4,7.28
+STU0637,Female,22,Computer Science,,77.08,67.33,79.21,70.2,63.88,59.53,70.88,C,23.02,No,Yes,Bachelor's,Medium,5,7.85
+STU0638,Male,24,Engineering,92.64,69.7,100.0,83.57,87.37,78.74,71.05,84.74,B,27.44,Yes,Yes,High School,Medium,3,7.26
+STU0639,Male,18,Arts,97.46,62.85,100.0,84.42,81.83,74.81,79.17,83.22,B,34.86,No,Yes,PhD,High,9,5.15
+STU0640,Male,20,Engineering,85.36,55.49,88.46,76.83,71.23,68.06,69.37,73.82,C,24.5,No,Yes,Bachelor's,High,6,7.1
+STU0641,Male,19,Computer Science,59.09,37.47,35.01,42.34,33.83,40.42,28.33,36.21,F,5.48,No,Yes,High School,Low,6,7.51
+STU0642,Male,21,Engineering,99.3,100.0,100.0,100.0,93.46,79.16,82.11,96.52,A,37.78,No,Yes,Master's,Low,3,8.05
+STU0643,Male,23,Computer Science,85.27,61.91,89.77,65.88,78.8,59.5,53.18,72.95,C,21.05,No,Yes,Bachelor's,High,5,6.21
+STU0644,Male,24,Business,90.3,60.94,67.94,61.73,67.29,72.03,49.95,63.6,D,15.79,No,Yes,PhD,High,4,7.49
+STU0645,Male,19,Arts,61.27,26.65,56.95,39.71,38.71,63.59,29.24,42.52,F,,Yes,Yes,Master's,Medium,6,5.58
+STU0646,Female,21,Computer Science,70.9,80.41,100.0,89.9,84.7,61.92,100.0,90.15,A,44.1,No,Yes,Bachelor's,Low,9,4.23
+STU0647,Female,23,Engineering,100.0,75.4,100.0,90.2,95.48,82.91,97.06,90.78,A,30.45,No,Yes,Bachelor's,High,5,8.97
+STU0648,Female,23,Arts,69.47,70.64,63.4,51.46,68.26,42.38,35.87,60.1,D,16.08,No,Yes,Bachelor's,High,4,7.43
+STU0649,Female,19,Business,99.29,95.33,100.0,75.06,99.65,85.11,40.28,88.34,B,21.77,No,Yes,Bachelor's,Low,4,7.02
+STU0650,Female,24,Arts,87.79,43.38,82.57,56.35,65.18,76.87,49.45,63.51,D,18.94,No,Yes,High School,Low,5,6.56
+STU0651,Male,22,Computer Science,100.0,100.0,100.0,100.0,93.99,82.68,90.38,97.57,A,36.83,No,Yes,High School,High,3,8.63
+STU0652,Female,22,Business,81.99,57.87,68.34,53.46,70.6,67.74,45.31,61.38,D,16.9,No,Yes,Bachelor's,High,6,7.88
+STU0653,Female,23,Engineering,80.75,53.03,71.74,56.39,60.37,63.2,42.41,60.26,D,11.79,No,Yes,PhD,High,4,6.4
+STU0654,Female,22,Business,88.6,71.59,72.68,61.45,76.25,77.38,34.04,67.45,D,13.3,No,Yes,High School,Low,4,7.09
+STU0655,Male,18,Business,87.31,46.23,69.26,57.49,65.04,83.82,28.4,57.96,F,11.34,Yes,Yes,Bachelor's,High,7,6.48
+STU0656,Male,23,Science,50.27,35.85,39.27,37.0,37.97,43.52,22.52,36.48,F,9.6,Yes,No,Bachelor's,High,6,7.11
+STU0657,Male,23,Business,78.18,85.78,54.91,52.63,64.44,52.83,40.1,61.65,D,15.5,Yes,No,PhD,High,7,7.73
+STU0658,Male,21,Business,98.46,100.0,100.0,94.5,87.53,69.81,100.0,96.42,A,39.09,No,Yes,PhD,Medium,4,7.89
+STU0659,Female,22,Arts,55.57,48.06,18.21,35.85,32.94,51.72,32.0,32.85,F,2.68,Yes,Yes,PhD,Medium,4,6.08
+STU0660,Female,24,Engineering,100.0,94.56,99.67,92.47,98.37,70.36,63.54,92.11,A,30.12,Yes,Yes,Master's,Low,5,7.18
+STU0661,Male,23,Arts,91.36,67.6,87.94,70.78,74.87,75.1,44.32,73.97,C,22.67,Yes,Yes,Bachelor's,High,6,7.29
+STU0662,Other,24,Arts,86.85,52.12,78.57,53.26,66.02,66.03,45.9,63.01,D,14.69,Yes,Yes,PhD,High,6,7.27
+STU0663,Female,18,Computer Science,67.41,41.02,53.69,41.99,49.51,43.21,52.89,47.74,F,10.15,No,No,Bachelor's,Low,7,6.45
+STU0664,Male,21,Arts,93.99,91.53,100.0,100.0,100.0,83.51,100.0,97.06,A,37.32,Yes,No,High School,Low,3,7.61
+STU0665,Male,19,Science,80.31,51.03,68.32,53.85,58.53,71.32,44.55,58.62,F,14.41,Yes,No,Bachelor's,Low,5,7.97
+STU0666,Male,24,Science,68.47,74.96,83.66,84.54,79.08,41.22,93.78,80.05,B,42.32,No,Yes,Bachelor's,High,9,3.16
+STU0667,Male,23,Computer Science,79.72,63.37,67.93,69.91,64.76,68.59,65.01,66.51,D,19.15,Yes,Yes,Master's,Medium,7,6.92
+STU0668,Male,18,Engineering,91.33,78.59,66.41,62.79,72.67,76.42,52.98,68.7,D,16.47,No,Yes,High School,Low,7,6.55
+STU0669,Male,20,Engineering,68.9,47.89,60.76,50.32,51.76,63.49,58.92,55.03,F,13.91,Yes,Yes,High School,High,5,7.16
+STU0670,Male,18,Arts,94.24,88.06,88.01,79.27,85.45,77.06,48.94,82.0,B,23.48,Yes,Yes,Master's,Low,3,8.26
+STU0671,Male,18,Arts,75.7,39.94,73.08,66.41,54.23,74.83,52.72,59.96,F,16.67,Yes,Yes,PhD,High,6,6.47
+STU0672,Female,21,Arts,62.55,46.16,44.65,34.0,46.19,48.77,16.81,41.01,F,4.96,No,Yes,PhD,Low,4,5.55
+STU0673,Male,19,Engineering,83.66,65.71,84.86,80.54,71.05,64.2,73.79,75.9,C,26.46,Yes,Yes,Bachelor's,High,3,7.89
+STU0674,Female,20,Business,98.08,99.62,100.0,78.78,97.56,68.71,74.04,92.32,A,25.96,Yes,Yes,Master's,Low,2,8.74
+STU0675,Male,22,Science,91.55,78.2,84.41,67.89,90.35,63.9,67.65,78.28,C,22.12,No,Yes,PhD,Medium,3,7.6
+STU0676,Other,22,Business,97.14,53.37,50.65,63.87,56.49,67.47,52.62,54.94,F,11.71,Yes,Yes,High School,Low,7,6.08
+STU0677,Male,24,Business,72.47,72.73,88.96,77.77,76.06,60.16,100.0,81.59,B,39.43,Yes,Yes,Master's,Low,10,3.8
+STU0678,Male,18,Engineering,98.86,81.69,93.56,88.48,91.95,76.4,100.0,89.46,B,30.57,Yes,Yes,PhD,Medium,4,8.65
+STU0679,Other,21,Business,74.5,43.29,70.65,72.83,60.1,62.9,48.11,60.44,D,16.53,Yes,Yes,High School,Low,6,6.59
+STU0680,Female,21,Computer Science,86.69,93.18,71.15,83.24,81.65,57.26,69.19,78.63,C,28.64,Yes,Yes,Master's,Medium,5,8.59
+STU0681,Female,22,Arts,66.06,58.79,57.67,65.6,54.69,44.29,56.11,58.01,F,27.58,No,Yes,Bachelor's,High,8,3.44
+STU0682,Male,24,Computer Science,89.69,89.72,100.0,86.78,90.75,63.03,83.42,91.01,A,30.56,No,Yes,Bachelor's,Medium,2,7.53
+STU0683,Male,24,Science,84.41,72.33,72.3,61.24,73.44,89.22,64.72,70.85,C,19.74,No,Yes,High School,Medium,4,6.26
+STU0684,Female,24,Arts,62.71,40.38,40.34,37.45,36.13,48.51,15.58,37.43,F,8.26,Yes,Yes,PhD,High,5,5.95
+STU0685,Female,20,Business,55.81,18.8,43.17,30.51,36.47,43.98,27.59,32.99,F,2.49,Yes,No,PhD,Medium,6,6.33
+STU0686,Female,19,Science,93.8,86.53,63.74,64.02,82.04,74.27,45.55,70.02,C,13.9,Yes,Yes,Master's,Medium,5,6.77
+STU0687,Female,20,Arts,69.12,72.71,83.97,57.55,78.13,70.83,50.35,72.59,C,24.54,Yes,Yes,High School,High,7,7.42
+STU0688,Male,23,Business,92.11,77.1,100.0,69.77,94.25,57.55,52.02,82.24,B,21.04,Yes,Yes,PhD,Low,4,7.72
+STU0689,Female,23,Computer Science,98.21,80.23,100.0,80.56,88.06,77.97,63.85,86.23,B,26.82,No,Yes,Bachelor's,Low,5,7.93
+STU0690,Male,19,Arts,98.09,93.75,84.01,87.45,85.31,62.24,61.53,83.76,B,25.58,No,Yes,High School,Medium,5,8.31
+STU0691,Male,22,Business,76.25,54.19,66.2,56.2,65.7,37.2,61.85,59.76,F,20.45,No,No,Bachelor's,Low,6,6.45
+STU0692,Male,19,Computer Science,91.37,95.15,100.0,86.14,100.0,65.75,100.0,95.0,A,39.49,Yes,Yes,High School,Low,3,7.04
+STU0693,Female,21,Science,94.67,100.0,100.0,91.94,100.0,79.86,100.0,97.78,A,36.44,No,No,Master's,Medium,3,8.76
+STU0694,Male,23,Science,72.52,58.38,97.47,63.72,79.59,50.04,43.7,73.1,C,18.09,No,Yes,PhD,High,7,7.96
+STU0695,Male,18,Science,87.2,79.18,100.0,98.91,93.9,73.72,100.0,92.71,A,43.79,No,Yes,PhD,Low,10,3.12
+STU0696,Female,18,Science,99.14,61.7,76.43,64.83,70.62,80.38,36.27,66.61,D,11.46,No,Yes,PhD,Medium,5,7.4
+STU0697,Male,22,Engineering,100.0,90.01,98.27,73.88,100.0,78.61,62.41,88.15,B,21.1,Yes,Yes,Bachelor's,High,3,7.93
+STU0698,Female,21,Arts,100.0,100.0,100.0,99.67,100.0,92.65,82.34,97.82,A,38.57,Yes,Yes,PhD,Low,3,7.55
+STU0699,Male,20,Arts,76.92,91.74,94.9,88.35,97.35,55.58,80.42,89.96,B,38.13,No,Yes,High School,High,7,4.01
+STU0700,Female,21,Engineering,,91.82,100.0,88.09,90.23,70.73,100.0,93.73,A,39.62,No,Yes,Bachelor's,Medium,2,7.71
+STU0701,Female,18,Business,94.48,100.0,100.0,82.39,98.84,57.55,70.55,92.18,A,33.24,No,Yes,Master's,High,3,7.61
+STU0702,Male,18,Business,76.92,54.32,51.53,51.93,56.99,62.53,51.82,53.41,F,15.15,No,Yes,Bachelor's,High,6,7.31
+STU0703,Male,23,Science,66.74,46.33,38.55,49.98,46.06,50.82,26.94,42.41,F,10.18,No,Yes,Master's,Medium,6,7.74
+STU0704,Male,21,Computer Science,84.76,73.08,83.75,54.74,82.91,55.99,31.17,70.0,C,16.74,No,Yes,Bachelor's,Low,6,6.99
+STU0705,Male,21,Business,95.91,100.0,99.69,96.44,100.0,80.71,60.63,94.45,A,33.42,No,Yes,PhD,Low,3,8.0
+STU0706,Other,18,Computer Science,100.0,91.14,100.0,75.01,92.31,72.61,80.12,89.91,B,22.74,No,Yes,Master's,High,2,8.75
+STU0707,Male,20,Arts,70.05,51.56,64.1,79.95,57.54,73.36,67.26,63.47,D,36.15,No,Yes,PhD,High,9,3.58
+STU0708,Female,22,Computer Science,91.59,85.09,100.0,79.4,92.78,48.93,67.84,86.69,B,25.09,Yes,Yes,Bachelor's,High,3,8.64
+STU0709,Male,24,Arts,93.29,59.79,76.47,64.48,69.34,77.11,57.62,67.93,D,17.71,No,Yes,Master's,High,5,6.88
+STU0710,Female,22,Engineering,65.55,48.79,61.48,39.2,50.3,52.87,14.52,48.72,F,7.27,Yes,Yes,High School,Low,3,5.27
+STU0711,Female,21,Engineering,87.57,74.52,71.66,66.93,71.76,67.24,49.45,69.23,D,18.74,Yes,No,High School,Medium,7,7.74
+STU0712,Female,22,Science,,56.26,48.75,53.98,52.06,63.39,47.49,52.35,F,12.76,No,Yes,Bachelor's,Medium,5,7.9
+STU0713,Male,18,Business,91.05,91.06,100.0,84.35,84.32,73.52,94.76,92.0,A,36.81,No,Yes,Master's,Medium,5,8.05
+STU0714,Male,18,Science,82.76,82.55,79.8,58.8,85.34,76.83,49.13,74.67,C,18.59,Yes,Yes,High School,High,5,8.0
+STU0715,Male,21,Arts,99.5,78.35,96.65,96.29,88.32,62.88,89.75,88.81,B,33.74,Yes,Yes,PhD,High,9,5.98
+STU0716,Female,21,Science,80.1,48.15,74.94,72.84,62.88,56.02,66.33,64.92,D,25.67,No,Yes,PhD,Medium,9,3.78
+STU0717,Female,24,Computer Science,100.0,97.5,100.0,87.83,96.17,69.5,79.96,93.64,A,34.83,Yes,Yes,Bachelor's,Low,2,8.79
+STU0718,Other,24,Arts,100.0,83.8,92.02,86.82,90.84,69.03,86.1,87.33,B,27.05,No,Yes,PhD,Medium,4,8.39
+STU0719,Male,23,Engineering,76.11,80.41,94.33,84.65,83.21,64.32,100.0,87.35,B,41.9,No,Yes,PhD,Low,7,4.86
+STU0720,Female,21,Business,69.33,48.67,41.03,34.85,41.48,61.36,12.01,40.17,F,8.28,Yes,Yes,PhD,High,6,6.03
+STU0721,Female,20,Arts,85.51,74.14,100.0,100.0,90.21,79.06,100.0,91.51,A,45.32,No,Yes,High School,Medium,7,3.97
+STU0722,Male,22,Arts,95.56,93.49,100.0,98.77,98.53,82.5,84.22,95.59,A,35.63,Yes,Yes,Master's,Medium,3,8.32
+STU0723,Male,21,Computer Science,86.46,56.36,78.46,59.03,61.02,76.03,36.08,63.92,D,10.84,No,Yes,Bachelor's,High,4,6.99
+STU0724,Female,19,Business,72.82,42.64,53.53,32.81,55.97,44.14,24.37,44.56,F,4.86,No,Yes,Master's,Low,3,5.06
+STU0725,Female,23,Engineering,65.05,65.0,60.52,45.0,58.97,66.88,26.07,56.03,F,10.5,Yes,Yes,Master's,Medium,4,7.16
+STU0726,Female,19,Arts,85.63,83.16,81.71,67.64,81.77,66.4,78.82,78.91,C,21.83,Yes,Yes,Master's,Medium,6,6.35
+STU0727,Male,18,Arts,,83.92,100.0,87.84,100.0,85.6,68.73,90.31,A,32.42,No,No,High School,Low,2,8.83
+STU0728,Female,24,Computer Science,69.51,29.09,57.6,42.78,33.05,41.85,34.91,42.74,F,10.22,No,Yes,PhD,Medium,5,7.52
+STU0729,Male,22,Science,80.18,96.69,100.0,84.31,89.81,61.73,96.32,93.52,A,38.24,Yes,Yes,Bachelor's,Medium,5,8.51
+STU0730,Male,21,Engineering,92.51,50.81,45.37,55.35,50.3,83.44,45.9,50.67,F,13.49,No,Yes,Master's,High,7,7.15
+STU0731,Male,19,Business,67.08,65.63,86.91,82.46,63.88,53.94,91.19,77.4,C,39.84,Yes,Yes,PhD,Low,9,4.48
+STU0732,Female,22,Arts,86.86,60.65,67.61,56.58,53.91,61.95,47.04,60.5,D,16.72,Yes,Yes,High School,Medium,6,6.33
+STU0733,Female,18,Arts,60.51,39.33,35.39,38.35,43.24,61.5,13.91,36.76,F,4.92,Yes,Yes,Master's,Medium,5,7.72
+STU0734,Female,24,Engineering,93.35,83.72,100.0,80.47,89.81,62.96,73.04,87.43,B,31.29,No,Yes,PhD,High,4,7.92
+STU0735,Male,20,Science,85.4,51.69,70.1,43.78,71.87,68.12,56.64,60.28,D,13.99,Yes,Yes,High School,Medium,5,6.39
+STU0736,Female,23,Arts,,84.37,100.0,96.4,87.01,74.78,95.5,92.54,A,41.41,No,Yes,PhD,High,7,4.84
+STU0737,Male,22,Engineering,84.74,89.93,100.0,81.94,93.37,88.75,100.0,93.55,A,30.91,Yes,Yes,Bachelor's,Medium,2,8.89
+STU0738,Female,22,Computer Science,84.8,90.62,100.0,84.42,98.01,63.26,82.41,91.52,A,29.38,No,Yes,PhD,High,4,7.61
+STU0739,Male,20,Science,83.44,46.89,74.61,45.86,63.11,63.99,14.33,55.66,F,12.16,No,No,PhD,Low,4,7.03
+STU0740,Male,22,Business,93.05,90.37,100.0,86.34,93.91,69.99,99.27,93.36,A,35.91,Yes,Yes,Bachelor's,Low,5,7.85
+STU0741,Male,18,Arts,71.01,40.1,56.19,46.28,44.9,59.19,30.54,47.14,F,8.43,Yes,Yes,Bachelor's,Medium,6,7.52
+STU0742,Male,18,Engineering,75.43,61.28,53.26,75.58,58.43,66.22,59.53,60.41,D,29.17,Yes,No,PhD,Medium,10,3.71
+STU0743,Female,20,Computer Science,94.53,69.0,73.08,58.32,77.93,86.56,62.57,69.96,D,15.31,No,Yes,Bachelor's,High,4,6.73
+STU0744,Female,23,Business,100.0,100.0,100.0,92.41,100.0,87.56,82.73,96.51,A,33.54,No,Yes,PhD,High,5,7.11
+STU0745,Male,21,Engineering,89.82,65.32,84.28,58.84,71.64,66.88,40.74,69.23,D,13.99,No,Yes,Master's,Low,5,6.34
+STU0746,Female,19,Engineering,60.69,47.44,51.37,34.16,44.45,56.68,37.71,46.01,F,10.91,Yes,Yes,PhD,Medium,5,5.42
+STU0747,Male,21,Business,89.42,72.04,73.82,68.88,69.46,72.45,75.86,72.33,C,23.27,Yes,Yes,High School,High,5,7.01
+STU0748,Female,22,Computer Science,91.04,64.57,92.5,77.73,72.17,80.28,68.74,78.28,C,24.7,Yes,Yes,Bachelor's,Low,6,6.45
+STU0749,Female,19,Computer Science,93.98,69.7,96.37,65.89,83.77,83.21,65.83,80.16,B,23.31,Yes,No,Master's,Low,5,6.21
+STU0750,Female,20,Science,84.92,64.68,82.88,73.08,77.85,84.24,55.73,73.71,C,22.86,Yes,Yes,Bachelor's,High,5,6.77
+STU0751,Male,20,Arts,97.27,84.6,100.0,79.28,91.95,74.27,79.42,88.89,B,24.35,No,Yes,Bachelor's,Medium,5,7.62
+STU0752,Female,23,Business,61.51,16.21,12.65,33.07,23.03,43.76,19.5,19.88,F,2.98,Yes,Yes,Bachelor's,Low,6,7.82
+STU0753,Female,19,Business,87.17,100.0,96.22,82.28,100.0,74.21,93.29,94.06,A,39.06,No,Yes,High School,High,3,8.47
+STU0754,Male,18,Business,94.23,89.81,95.02,74.72,93.96,87.21,74.31,88.11,B,29.48,Yes,Yes,High School,Low,3,7.54
+STU0755,Male,19,Computer Science,97.73,78.39,83.54,76.98,84.48,78.77,80.0,80.77,B,25.09,Yes,No,PhD,Medium,8,5.16
+STU0756,Female,22,Arts,60.61,26.91,54.59,30.87,36.25,60.96,19.81,39.12,F,5.16,Yes,Yes,High School,High,4,5.08
+STU0757,Female,18,Science,92.21,87.06,100.0,83.48,91.72,80.67,93.81,91.87,A,32.54,Yes,No,Bachelor's,Medium,2,7.19
+STU0758,Female,24,Engineering,93.32,82.23,92.82,80.83,93.89,72.64,63.35,84.52,B,24.7,Yes,Yes,Master's,Medium,3,8.96
+STU0759,Female,24,Engineering,100.0,87.76,100.0,86.94,90.98,85.63,91.06,92.47,A,31.92,No,Yes,Master's,Low,5,7.09
+STU0760,Female,24,Business,100.0,100.0,100.0,94.33,100.0,75.65,98.45,97.78,A,38.19,Yes,Yes,Master's,Medium,4,7.35
+STU0761,Male,20,Arts,,100.0,100.0,88.73,100.0,77.43,81.47,95.33,A,36.11,No,Yes,Bachelor's,Low,2,7.53
+STU0762,Male,19,Computer Science,96.61,100.0,100.0,100.0,100.0,66.56,97.07,98.03,A,39.31,No,No,High School,High,2,7.17
+STU0763,Male,24,Arts,82.79,67.0,97.31,74.17,76.29,65.55,38.5,76.69,C,21.93,No,Yes,Master's,High,5,7.98
+STU0764,Female,21,Arts,70.96,14.78,67.06,51.56,39.36,66.76,30.04,45.18,F,,No,Yes,Bachelor's,Low,6,7.2
+STU0765,Male,23,Computer Science,87.44,49.26,61.7,58.21,58.7,77.62,24.71,54.86,F,11.5,Yes,Yes,Bachelor's,Low,7,7.56
+STU0766,Female,21,Business,86.54,63.3,87.32,62.58,70.38,75.44,67.55,73.34,C,15.13,Yes,Yes,Master's,Low,5,6.84
+STU0767,Female,24,Arts,91.25,99.75,100.0,86.75,98.93,75.88,59.24,92.56,A,28.32,Yes,Yes,Master's,Medium,2,8.81
+STU0768,Female,23,Engineering,70.99,91.82,100.0,92.5,99.67,58.39,100.0,94.72,A,45.52,Yes,Yes,PhD,High,7,3.06
+STU0769,Male,22,Computer Science,69.54,29.07,30.26,45.46,26.82,42.96,24.18,31.93,F,2.57,Yes,Yes,PhD,High,6,7.18
+STU0770,Female,21,Science,61.98,62.7,46.47,42.44,50.35,47.52,29.78,48.69,F,11.29,No,Yes,Bachelor's,Medium,4,5.92
+STU0771,Male,19,Business,60.2,25.1,34.16,31.17,20.62,49.99,33.02,30.77,F,6.46,Yes,Yes,PhD,Low,6,6.83
+STU0772,Female,19,Computer Science,93.0,75.0,89.46,78.38,80.29,63.16,70.85,80.09,B,29.35,Yes,Yes,PhD,High,7,5.26
+STU0773,Male,21,Science,85.86,45.56,65.86,54.42,59.58,51.17,26.91,53.81,F,11.92,No,Yes,Master's,Medium,5,7.07
+STU0774,Male,24,Science,95.38,94.02,100.0,91.1,92.65,87.59,78.85,93.7,A,29.49,Yes,Yes,PhD,Low,3,8.72
+STU0775,Female,19,Arts,74.51,84.18,99.72,67.27,92.04,60.11,65.79,84.82,B,21.95,Yes,Yes,Bachelor's,High,5,7.78
+STU0776,Male,22,Arts,52.41,32.21,46.16,30.35,38.07,44.03,35.49,38.32,F,6.11,No,Yes,Master's,Low,4,5.75
+STU0777,Male,18,Arts,44.82,33.6,35.83,33.86,31.38,41.41,26.29,33.86,F,6.17,Yes,Yes,PhD,Medium,3,6.88
+STU0778,Female,24,Computer Science,91.87,38.27,63.64,57.59,55.15,63.67,33.58,52.54,F,10.25,No,Yes,PhD,High,5,6.55
+STU0779,Female,22,Computer Science,91.67,85.44,100.0,86.29,100.0,69.3,86.01,91.37,A,26.91,No,Yes,PhD,Low,2,7.64
+STU0780,Female,23,Business,78.76,81.69,89.87,65.59,90.8,78.05,73.84,82.08,B,23.23,Yes,Yes,High School,Low,6,7.92
+STU0781,Female,22,Arts,92.52,89.35,100.0,90.08,91.19,69.13,100.0,93.42,A,42.93,No,Yes,PhD,Low,9,4.22
+STU0782,Female,24,Science,86.36,46.83,52.59,54.59,59.67,66.43,49.95,52.59,F,10.29,Yes,Yes,PhD,Medium,6,6.02
+STU0783,Male,23,Engineering,83.28,75.42,67.71,63.35,76.57,59.93,77.47,70.45,C,19.48,Yes,Yes,Bachelor's,Low,6,6.91
+STU0784,Male,24,Business,91.59,72.71,81.74,63.26,74.94,65.86,53.18,72.38,C,20.15,Yes,Yes,PhD,High,4,8.49
+STU0785,Male,19,Computer Science,83.67,72.43,64.93,64.73,64.8,77.99,41.02,65.02,D,16.64,No,Yes,High School,High,6,6.54
+STU0786,Female,18,Business,80.12,78.26,95.85,100.0,92.66,39.33,100.0,89.35,B,45.33,No,Yes,Master's,Low,8,3.53
+STU0787,Female,24,Business,93.04,62.6,67.06,57.17,65.7,69.86,32.21,60.98,D,13.55,No,Yes,PhD,Medium,7,6.14
+STU0788,Male,24,Business,63.03,57.34,50.61,43.77,49.72,52.68,30.83,49.3,F,,No,Yes,PhD,High,4,7.22
+STU0789,Male,19,Business,68.3,70.53,84.18,52.86,76.61,71.61,33.8,69.64,D,18.12,No,Yes,Bachelor's,High,4,6.98
+STU0790,Female,20,Engineering,90.92,37.38,47.11,58.34,40.21,61.38,52.51,46.92,F,10.84,No,No,PhD,High,5,6.72
+STU0791,Male,19,Arts,100.0,84.78,97.25,85.53,86.9,66.94,73.57,87.46,B,30.15,No,Yes,PhD,Low,5,7.97
+STU0792,Female,23,Science,59.48,35.54,52.16,35.51,48.93,38.98,35.3,42.84,F,4.91,No,Yes,PhD,High,4,7.4
+STU0793,Female,19,Business,83.01,62.67,62.64,55.89,66.56,73.43,11.06,57.41,F,10.01,No,Yes,PhD,Low,5,7.17
+STU0794,Female,19,Business,85.98,55.85,81.16,61.0,72.7,70.03,51.91,67.48,D,19.28,No,Yes,Master's,Low,4,6.93
+STU0795,Male,18,Business,,59.79,94.62,71.51,81.33,46.5,47.25,73.98,C,22.48,No,Yes,Bachelor's,Low,5,7.9
+STU0796,Female,19,Arts,77.63,80.82,100.0,99.38,85.83,63.1,100.0,91.85,A,,Yes,Yes,Master's,Low,8,4.63
+STU0797,Female,24,Computer Science,96.01,78.24,93.85,87.14,83.03,92.32,94.25,87.82,B,29.13,No,Yes,High School,Low,5,7.2
+STU0798,Female,18,Computer Science,71.05,32.45,43.7,39.53,45.37,59.48,3.94,37.24,F,6.59,Yes,Yes,PhD,High,4,7.33
+STU0799,Female,21,Engineering,99.46,92.91,69.49,69.37,81.74,81.21,70.58,77.25,C,21.02,Yes,Yes,High School,Low,5,7.81
+STU0800,Female,20,Computer Science,85.11,67.25,87.43,77.27,69.99,70.33,75.72,77.09,C,24.0,Yes,Yes,Master's,Low,5,6.84
+STU0801,Female,18,Business,89.18,95.98,99.58,71.97,98.86,75.49,76.37,90.94,A,27.64,Yes,Yes,High School,Low,3,8.97
+STU0802,Male,23,Business,80.7,55.87,57.1,59.55,59.76,51.89,52.78,56.74,F,15.38,No,Yes,PhD,Low,7,7.17
+STU0803,Female,21,Business,78.46,60.8,61.65,64.06,63.85,60.45,53.75,61.17,D,16.45,Yes,No,High School,Low,4,6.35
+STU0804,Female,18,Engineering,87.99,100.0,100.0,90.51,95.31,68.6,100.0,96.54,A,39.29,Yes,Yes,Master's,Low,2,8.44
+STU0805,Male,18,Business,,77.55,73.42,75.99,84.92,60.18,54.51,73.44,C,24.59,Yes,No,PhD,High,7,7.23
+STU0806,Female,20,Computer Science,88.17,72.06,83.89,75.74,70.47,77.39,84.66,78.12,C,27.51,No,Yes,Bachelor's,Low,7,3.99
+STU0807,Female,24,Arts,100.0,90.63,100.0,76.96,95.87,73.66,77.67,90.24,A,27.79,Yes,Yes,Master's,Low,5,8.99
+STU0808,Female,23,Arts,81.06,36.48,45.71,47.35,49.78,61.25,25.95,42.86,F,4.12,Yes,Yes,PhD,High,5,6.91
+STU0809,Male,22,Science,89.47,61.44,72.86,65.13,70.11,58.98,55.89,66.18,D,16.17,No,Yes,Bachelor's,High,5,7.85
+STU0810,Male,22,Computer Science,84.82,75.41,82.78,83.68,83.28,71.64,50.64,77.35,C,23.19,No,Yes,High School,Medium,7,7.4
+STU0811,Other,18,Business,87.85,87.59,99.92,71.32,88.49,79.7,55.58,85.96,B,26.77,No,Yes,High School,High,4,9.0
+STU0812,Female,19,Arts,100.0,94.11,100.0,82.53,98.79,76.39,75.11,92.12,A,28.16,No,Yes,High School,High,2,7.32
+STU0813,Male,23,Computer Science,98.83,75.43,100.0,70.52,87.53,87.14,76.46,85.19,B,20.63,No,Yes,PhD,Low,2,8.25
+STU0814,Female,21,Arts,100.0,100.0,100.0,94.86,94.35,78.53,84.11,96.0,A,37.98,No,Yes,High School,Medium,3,8.54
+STU0815,Female,19,Business,100.0,78.46,100.0,75.86,93.56,54.73,66.38,84.73,B,22.32,No,Yes,High School,Low,4,8.89
+STU0816,Female,19,Arts,83.77,59.85,56.48,58.89,54.06,66.5,45.19,56.81,F,17.8,No,Yes,Bachelor's,Medium,7,6.97
+STU0817,Female,23,Science,86.69,84.04,94.34,95.86,85.69,67.6,92.45,89.6,B,41.81,No,Yes,Bachelor's,Low,9,3.26
+STU0818,Male,24,Science,62.88,55.68,41.23,35.36,50.62,51.34,25.9,43.87,F,4.16,Yes,Yes,Bachelor's,High,5,7.37
+STU0819,Male,18,Arts,,68.61,91.95,77.99,79.57,74.16,69.65,79.66,C,22.08,No,Yes,PhD,High,5,6.3
+STU0820,Male,18,Computer Science,87.82,98.14,100.0,87.52,99.92,63.41,87.78,94.6,A,39.05,Yes,Yes,Master's,Medium,4,8.13
+STU0821,Female,18,Computer Science,89.58,94.23,100.0,91.0,96.09,86.37,93.29,95.47,A,30.75,Yes,No,High School,Low,2,7.55
+STU0822,Male,18,Computer Science,91.2,45.07,60.23,59.29,59.72,72.3,42.97,55.13,F,10.25,No,Yes,High School,Low,7,7.07
+STU0823,Male,22,Arts,94.87,84.16,100.0,81.23,87.46,73.9,62.28,86.89,B,22.86,No,Yes,PhD,High,3,8.4
+STU0824,Male,18,Computer Science,,79.04,63.78,53.37,69.09,71.28,40.92,64.65,D,10.74,No,Yes,High School,High,4,7.65
+STU0825,Female,22,Business,71.51,73.89,99.66,61.01,89.18,57.39,83.26,82.62,B,24.3,No,Yes,PhD,Medium,4,6.92
+STU0826,Female,22,Science,85.72,72.95,68.63,65.55,65.85,94.23,64.7,69.86,D,20.01,Yes,Yes,PhD,High,4,7.01
+STU0827,Male,24,Business,76.68,48.36,71.26,49.23,54.65,59.24,38.05,56.65,F,14.85,Yes,Yes,PhD,Medium,6,7.3
+STU0828,Male,18,Computer Science,62.86,61.82,58.65,43.59,60.92,53.81,33.58,54.66,F,10.6,No,Yes,Master's,Medium,5,6.84
+STU0829,Female,20,Business,66.82,53.49,50.59,37.68,56.37,45.97,20.35,46.7,F,2.84,Yes,Yes,PhD,Medium,5,6.56
+STU0830,Male,21,Computer Science,76.1,68.14,69.93,60.81,74.02,69.59,59.42,67.45,D,18.77,No,Yes,Master's,Medium,6,6.51
+STU0831,Male,19,Arts,74.46,70.18,82.64,77.47,76.87,62.66,73.26,76.23,C,27.99,Yes,Yes,Master's,High,10,5.94
+STU0832,Male,22,Business,71.26,75.92,89.05,78.53,79.12,53.62,100.0,82.52,B,36.37,Yes,Yes,High School,Medium,8,5.6
+STU0833,Male,23,Arts,,71.33,69.88,63.33,71.98,69.27,57.31,68.18,D,20.04,No,Yes,Bachelor's,High,7,6.18
+STU0834,Male,23,Arts,85.06,52.78,61.6,77.59,60.02,54.95,28.62,58.0,F,14.45,No,Yes,Master's,Medium,5,7.71
+STU0835,Female,21,Engineering,82.11,60.28,69.12,66.12,66.01,69.88,66.09,65.89,D,23.76,Yes,Yes,Master's,High,5,6.53
+STU0836,Male,23,Computer Science,85.13,63.78,86.93,90.83,81.53,54.24,84.99,79.36,C,36.19,No,No,Bachelor's,Medium,10,5.16
+STU0837,Female,20,Science,87.69,93.47,100.0,85.02,91.66,83.24,83.65,92.81,A,40.58,Yes,Yes,Master's,High,9,5.71
+STU0838,Male,23,Computer Science,100.0,70.06,96.08,77.55,79.58,67.37,56.83,79.78,C,21.93,No,Yes,Bachelor's,Low,2,7.47
+STU0839,Female,19,Science,86.95,64.46,82.85,65.24,79.13,67.78,56.7,71.87,C,21.45,No,Yes,High School,Medium,5,6.25
+STU0840,Female,19,Computer Science,82.53,61.31,84.4,46.67,65.49,57.21,60.44,67.32,D,16.27,No,Yes,PhD,Medium,4,6.25
+STU0841,Male,22,Arts,94.53,77.72,73.55,65.97,72.94,75.95,37.61,69.92,D,16.77,No,Yes,Bachelor's,Low,5,7.4
+STU0842,Female,18,Business,95.33,95.97,100.0,91.89,94.33,76.53,96.69,95.7,A,37.06,No,Yes,PhD,Low,4,8.01
+STU0843,Male,24,Business,93.62,84.35,92.16,81.47,80.43,79.35,100.0,87.57,B,29.79,No,Yes,Bachelor's,Medium,9,4.54
+STU0844,Other,20,Engineering,99.29,77.76,77.37,69.32,76.63,64.17,48.87,72.68,C,15.38,No,Yes,PhD,High,4,6.79
+STU0845,Male,22,Science,59.82,29.0,43.71,40.53,40.08,40.22,29.86,37.63,F,9.97,Yes,Yes,High School,Medium,6,6.42
+STU0846,Male,20,Science,96.84,97.15,89.97,88.92,94.35,87.18,93.5,92.26,A,33.47,No,Yes,Master's,High,7,5.5
+STU0847,Male,18,Science,66.45,36.51,45.02,43.53,44.76,59.74,34.27,42.3,F,7.88,Yes,Yes,High School,Low,6,6.48
+STU0848,Other,23,Arts,89.54,71.65,67.93,73.12,75.75,46.64,79.62,70.52,C,23.77,No,No,Master's,High,5,7.59
+STU0849,Female,23,Science,76.24,59.0,84.65,58.76,69.9,64.76,49.41,68.36,D,17.92,Yes,Yes,PhD,Medium,4,6.21
+STU0850,Female,24,Business,99.77,100.0,89.59,87.97,100.0,69.49,97.9,92.82,A,35.46,No,Yes,PhD,Low,4,7.61
+STU0851,Male,18,Arts,90.78,49.46,62.11,61.0,54.06,66.71,46.39,56.63,F,10.53,No,Yes,Master's,Low,7,7.75
+STU0852,Female,22,Computer Science,94.93,69.82,79.97,72.02,73.83,73.67,58.91,73.2,C,21.64,Yes,Yes,Bachelor's,Medium,4,7.89
+STU0853,Male,24,Science,88.49,49.31,58.47,60.34,50.36,86.36,46.42,55.84,F,14.93,No,Yes,High School,Medium,7,6.52
+STU0854,Female,18,Science,88.47,90.74,99.3,82.74,97.75,60.35,77.48,90.39,A,29.95,No,Yes,Bachelor's,Low,4,8.52
+STU0855,Male,21,Computer Science,87.38,75.73,100.0,70.59,86.41,55.87,48.16,80.77,B,21.53,No,No,PhD,High,2,7.04
+STU0856,Male,19,Science,89.44,93.08,92.02,76.97,92.16,76.05,73.57,87.4,B,,No,Yes,High School,High,4,7.68
+STU0857,Male,24,Computer Science,90.76,100.0,100.0,98.32,98.97,72.32,100.0,98.26,A,38.91,No,Yes,High School,High,2,8.48
+STU0858,Male,24,Arts,73.82,45.42,63.23,38.91,53.19,71.12,38.39,52.04,F,6.63,Yes,Yes,Bachelor's,Medium,3,5.59
+STU0859,Female,22,Business,67.92,43.19,19.5,33.41,32.14,50.81,15.46,29.93,F,3.84,No,Yes,Master's,Low,5,7.17
+STU0860,Male,20,Computer Science,78.88,70.73,59.53,59.6,62.88,75.21,43.64,61.87,D,14.01,Yes,No,Master's,High,5,6.99
+STU0861,Female,21,Engineering,95.43,100.0,100.0,85.17,97.98,76.5,76.64,94.06,A,23.92,Yes,Yes,High School,Low,2,8.17
+STU0862,Male,22,Computer Science,100.0,98.83,86.57,80.14,98.06,85.29,79.48,89.05,B,27.53,Yes,No,Master's,High,5,7.07
+STU0863,Female,18,Science,93.94,100.0,100.0,94.99,98.53,91.39,100.0,98.67,A,38.29,Yes,Yes,PhD,Low,2,8.32
+STU0864,Male,18,Arts,100.0,100.0,100.0,74.4,100.0,78.33,75.94,92.67,A,25.3,Yes,Yes,Bachelor's,Medium,3,8.06
+STU0865,Male,18,Arts,100.0,76.44,82.38,78.76,74.96,90.45,77.84,79.56,C,27.84,Yes,Yes,Bachelor's,Medium,9,4.15
+STU0866,Female,18,Computer Science,100.0,100.0,100.0,98.92,97.78,73.86,90.43,97.35,A,36.05,Yes,Yes,Bachelor's,Medium,5,8.21
+STU0867,Male,20,Business,91.61,80.15,70.07,62.35,68.95,75.56,30.91,67.68,D,12.27,Yes,Yes,High School,High,6,7.33
+STU0868,Male,21,Engineering,100.0,74.21,100.0,97.97,96.38,65.55,97.17,90.88,A,35.13,No,No,High School,Medium,3,7.39
+STU0869,Female,23,Arts,89.23,87.81,100.0,88.94,100.0,66.34,80.45,91.66,A,,Yes,Yes,Master's,Medium,5,7.82
+STU0870,Female,19,Science,92.55,70.27,70.39,49.84,73.31,63.46,25.39,62.72,D,11.68,No,Yes,Bachelor's,Medium,6,7.6
+STU0871,Male,20,Science,91.48,74.43,76.7,60.24,86.32,85.39,46.98,72.09,C,17.07,Yes,Yes,PhD,Low,5,6.22
+STU0872,Male,20,Business,100.0,100.0,100.0,94.17,100.0,97.39,99.85,98.98,A,35.66,Yes,Yes,PhD,Low,4,7.19
+STU0873,Female,23,Arts,83.8,90.49,98.28,67.1,93.52,63.49,53.74,84.99,B,28.07,No,Yes,Bachelor's,Low,2,8.89
+STU0874,Male,23,Computer Science,86.03,64.16,86.25,59.47,77.06,61.09,43.12,70.22,C,18.1,Yes,Yes,High School,Low,4,7.45
+STU0875,Male,19,Science,100.0,79.11,97.52,85.63,95.12,66.86,68.87,86.5,B,23.75,No,No,High School,Low,4,7.41
+STU0876,Male,19,Business,92.28,100.0,98.59,84.79,94.89,76.47,100.0,95.54,A,34.47,Yes,Yes,High School,Low,4,8.33
+STU0877,Female,23,Arts,93.75,83.12,71.46,85.07,71.42,68.98,86.49,77.79,C,28.87,No,Yes,PhD,Low,10,3.05
+STU0878,Female,18,Arts,88.95,86.87,73.01,72.33,81.97,65.67,79.47,77.55,C,23.33,No,Yes,Bachelor's,Medium,7,6.98
+STU0879,Male,20,Arts,88.92,54.84,54.74,56.75,51.85,87.43,46.0,55.54,F,13.07,Yes,Yes,PhD,Medium,6,6.11
+STU0880,Male,22,Arts,88.54,55.25,55.9,48.9,44.28,67.87,37.2,52.25,F,10.79,Yes,Yes,Bachelor's,High,6,6.56
+STU0881,Male,19,Arts,95.98,71.64,96.84,76.21,78.02,82.65,72.72,82.44,B,22.55,Yes,Yes,PhD,Medium,5,7.77
+STU0882,Female,19,Science,88.8,58.37,67.21,73.78,61.23,71.57,45.61,63.45,D,18.42,Yes,Yes,PhD,Low,7,7.14
+STU0883,Male,23,Business,84.83,68.6,69.57,56.9,69.33,54.31,36.76,63.36,D,14.78,No,Yes,Master's,Low,6,7.02
+STU0884,Male,21,Arts,69.93,50.78,40.33,39.03,45.94,37.5,8.64,40.0,F,3.1,No,Yes,PhD,High,4,5.07
+STU0885,Female,22,Engineering,97.69,71.76,84.22,65.62,88.02,83.03,71.06,77.32,C,20.31,No,Yes,Bachelor's,Medium,3,7.59
+STU0886,Male,22,Engineering,82.4,56.96,59.55,54.46,57.22,82.96,35.84,56.71,F,13.85,No,Yes,PhD,Medium,7,7.39
+STU0887,Female,19,Business,91.61,66.83,89.02,73.6,79.31,76.43,71.81,77.84,C,21.74,No,Yes,Master's,High,6,6.0
+STU0888,Male,18,Computer Science,,87.11,92.72,85.4,81.79,81.45,78.08,87.1,B,28.9,No,Yes,Master's,Low,7,5.76
+STU0889,Male,21,Computer Science,81.46,48.85,66.35,59.28,57.45,56.12,53.59,58.24,F,13.14,No,Yes,Bachelor's,Low,7,7.22
+STU0890,Male,22,Computer Science,80.8,41.2,83.06,49.49,63.8,74.79,37.18,60.63,D,16.04,Yes,Yes,Master's,Low,5,7.04
+STU0891,Female,19,Engineering,100.0,96.46,100.0,73.89,91.35,90.03,57.36,89.57,B,21.81,Yes,Yes,Master's,Low,2,8.85
+STU0892,Female,22,Computer Science,96.13,55.72,48.33,60.91,47.35,69.94,53.23,53.54,F,14.73,Yes,Yes,High School,High,7,6.1
+STU0893,Female,24,Science,93.37,100.0,100.0,90.47,100.0,80.15,89.92,96.57,A,37.78,Yes,Yes,Bachelor's,Medium,2,7.8
+STU0894,Male,21,Arts,72.53,70.83,71.66,61.62,68.52,40.36,32.76,64.18,D,21.59,Yes,Yes,Master's,Low,4,6.54
+STU0895,Female,21,Engineering,95.29,88.7,100.0,85.78,93.84,83.47,60.0,89.6,B,27.33,Yes,Yes,Master's,Medium,4,7.03
+STU0896,Male,24,Business,81.67,71.82,82.34,68.68,79.78,59.61,49.16,72.95,C,21.98,Yes,Yes,Master's,Medium,6,6.81
+STU0897,Male,20,Business,99.31,68.62,93.15,89.55,91.07,67.18,64.14,82.07,B,27.33,Yes,No,Bachelor's,Low,5,7.09
+STU0898,Female,24,Arts,92.71,84.28,97.6,72.06,89.83,78.19,74.04,86.33,B,24.34,No,Yes,High School,Low,5,7.56
+STU0899,Male,23,Engineering,80.83,65.08,99.26,78.42,91.01,46.94,94.7,83.69,B,37.58,Yes,Yes,PhD,Low,8,5.73
+STU0900,Male,23,Computer Science,100.0,100.0,91.26,93.3,85.83,83.42,81.67,91.86,A,30.02,Yes,No,High School,Medium,4,7.76
+STU0901,Male,19,Computer Science,88.64,65.82,71.57,61.35,69.44,59.59,62.59,66.89,D,12.39,Yes,Yes,Bachelor's,High,7,7.3
+STU0902,Male,21,Science,83.51,47.19,66.67,57.07,55.26,53.35,60.18,57.9,F,15.86,No,Yes,Bachelor's,Low,6,7.84
+STU0903,Male,20,Science,94.69,97.49,100.0,86.6,96.08,76.35,88.72,94.66,A,30.88,Yes,No,Bachelor's,Medium,3,8.0
+STU0904,Female,20,Computer Science,74.4,51.56,45.66,51.06,51.9,57.8,16.06,46.22,F,8.07,No,No,PhD,Medium,6,5.56
+STU0905,Male,22,Business,95.78,91.65,100.0,89.77,94.75,91.19,88.56,94.27,A,34.4,No,Yes,Bachelor's,Low,5,8.11
+STU0906,Female,22,Business,80.29,57.08,62.21,51.63,49.52,51.38,44.26,55.74,F,12.61,Yes,Yes,High School,High,7,6.66
+STU0907,Female,24,Science,84.28,30.01,76.66,59.14,45.39,81.17,44.71,56.27,F,16.0,No,Yes,Master's,Low,6,6.07
+STU0908,Male,20,Arts,86.62,81.4,76.91,74.6,82.77,57.92,84.11,78.04,C,24.86,Yes,Yes,Master's,Low,7,6.24
+STU0909,Male,24,Computer Science,78.13,56.21,68.55,55.49,54.19,71.7,41.85,59.56,F,12.86,Yes,No,Bachelor's,High,5,7.69
+STU0910,Male,24,Science,98.9,76.89,75.56,80.73,79.97,90.18,49.53,75.24,C,21.02,Yes,Yes,Bachelor's,Low,3,7.19
+STU0911,Female,22,Science,90.52,100.0,100.0,89.47,100.0,75.63,84.11,95.61,A,37.99,No,Yes,PhD,Low,4,7.7
+STU0912,Male,21,Computer Science,54.71,59.44,34.46,32.91,46.1,35.86,51.05,43.36,F,8.64,Yes,Yes,Master's,High,3,6.65
+STU0913,Female,24,Computer Science,,69.38,63.79,78.28,66.18,42.51,59.08,66.07,D,24.42,Yes,Yes,PhD,Medium,7,6.51
+STU0914,Male,18,Business,76.53,61.97,44.01,48.82,55.57,41.7,10.66,46.93,F,8.07,Yes,Yes,PhD,Medium,4,5.58
+STU0915,Female,21,Arts,56.32,24.63,53.24,44.38,33.04,63.58,25.35,40.46,F,10.04,No,Yes,PhD,Medium,6,7.29
+STU0916,Male,20,Arts,63.86,46.38,44.54,41.55,45.67,48.12,6.19,41.01,F,5.84,No,Yes,PhD,Medium,4,6.71
+STU0917,Male,20,Computer Science,79.17,49.52,59.04,54.36,48.58,52.29,48.08,53.48,F,11.54,No,Yes,High School,Medium,7,7.93
+STU0918,Female,24,Engineering,77.51,46.5,61.26,55.07,54.7,50.58,25.04,51.83,F,14.54,No,Yes,Bachelor's,Low,6,6.78
+STU0919,Female,21,Science,57.99,24.89,62.44,25.99,46.89,48.07,15.93,40.66,F,9.18,Yes,Yes,Bachelor's,High,4,7.6
+STU0920,Male,22,Science,78.23,63.1,66.21,52.1,65.48,58.63,46.19,60.86,D,15.25,Yes,Yes,PhD,Medium,6,7.4
+STU0921,Female,22,Computer Science,94.52,94.72,100.0,80.38,100.0,56.42,82.46,91.8,A,26.23,No,Yes,PhD,High,4,8.41
+STU0922,Female,23,Engineering,75.39,92.25,86.29,68.66,85.77,68.96,88.65,84.45,B,37.13,Yes,Yes,High School,Medium,7,3.49
+STU0923,Female,20,Business,85.23,88.06,99.89,86.27,93.66,71.54,76.63,90.52,A,36.08,No,No,PhD,Low,9,3.04
+STU0924,Female,19,Computer Science,88.71,55.99,86.11,69.13,69.86,89.37,55.35,71.49,C,,Yes,Yes,High School,Medium,7,7.7
+STU0925,Male,23,Computer Science,93.53,100.0,100.0,87.51,98.48,86.23,75.0,94.79,A,30.49,Yes,Yes,High School,Medium,5,8.46
+STU0926,Male,22,Science,84.14,77.21,67.88,63.22,68.54,36.33,58.42,67.06,D,15.13,No,Yes,PhD,High,4,7.45
+STU0927,Male,21,Computer Science,73.12,38.54,31.23,47.53,32.73,72.67,33.46,37.95,F,5.15,No,No,Bachelor's,High,3,5.09
+STU0928,Female,22,Computer Science,87.49,94.6,100.0,100.0,91.74,82.07,97.52,96.68,A,42.69,Yes,Yes,High School,Low,7,4.64
+STU0929,Female,21,Computer Science,98.9,77.78,80.15,89.16,70.49,71.76,84.63,79.97,C,28.53,No,Yes,Bachelor's,High,5,7.39
+STU0930,Male,23,Science,86.34,96.68,86.94,75.73,88.3,64.75,72.6,85.28,B,26.31,Yes,Yes,Bachelor's,High,4,7.93
+STU0931,Male,20,Business,96.55,66.21,98.08,84.73,85.28,81.36,94.85,85.67,B,30.94,Yes,Yes,High School,High,7,5.15
+STU0932,Female,22,Business,74.37,63.92,67.67,58.91,66.96,49.35,57.51,63.42,D,17.63,Yes,No,Master's,Low,5,6.19
+STU0933,Other,24,Computer Science,80.28,54.31,93.35,58.22,67.55,61.79,53.96,70.22,C,16.22,Yes,Yes,High School,Low,5,6.92
+STU0934,Female,21,Science,89.64,79.08,100.0,100.0,87.51,81.71,100.0,92.61,A,41.62,No,Yes,Master's,Low,9,4.94
+STU0935,Male,20,Business,89.13,78.94,100.0,91.22,92.93,76.48,90.96,90.63,A,36.49,Yes,Yes,High School,High,5,8.65
+STU0936,Male,19,Business,82.77,54.9,76.75,56.41,63.59,59.55,37.03,62.09,D,14.1,Yes,Yes,High School,High,6,7.4
+STU0937,Male,21,Business,94.66,83.21,93.25,94.98,81.14,85.95,89.33,89.03,B,34.19,Yes,Yes,Bachelor's,Low,4,7.35
+STU0938,Female,23,Science,86.32,54.04,46.92,54.38,61.77,72.08,34.84,51.35,F,10.56,No,Yes,Bachelor's,High,6,7.55
+STU0939,Male,19,Science,,68.64,65.74,46.41,66.35,62.07,44.26,61.29,D,11.68,Yes,No,PhD,High,6,7.87
+STU0940,Female,19,Computer Science,78.27,70.4,77.83,68.09,68.3,57.46,64.62,71.22,C,24.18,No,Yes,Bachelor's,Medium,6,6.42
+STU0941,Male,18,Arts,90.19,100.0,98.88,84.95,100.0,72.09,95.35,95.49,A,36.64,No,Yes,Bachelor's,Low,7,4.62
+STU0942,Female,22,Business,93.93,58.37,69.77,74.12,63.65,67.4,44.21,64.29,D,18.73,No,Yes,Bachelor's,Low,6,7.26
+STU0943,Female,21,Arts,74.33,44.92,69.52,54.0,49.51,40.06,55.06,56.12,F,17.56,No,Yes,Bachelor's,High,7,7.83
+STU0944,Female,19,Science,91.73,73.0,89.41,77.41,81.67,70.59,59.03,78.76,C,26.77,No,Yes,PhD,High,5,8.21
+STU0945,Male,18,Science,83.77,59.44,70.67,62.35,69.97,65.79,52.65,64.5,D,13.14,No,Yes,Bachelor's,Medium,4,7.44
+STU0946,Male,23,Science,91.42,95.63,67.67,69.04,80.48,74.51,72.74,77.0,C,22.41,No,Yes,Master's,Low,7,6.11
+STU0947,Male,20,Arts,97.31,77.08,100.0,89.12,78.24,89.97,86.96,88.66,B,32.01,Yes,Yes,Master's,Low,5,8.38
+STU0948,Female,24,Science,86.84,64.41,87.65,54.99,77.74,62.95,47.87,70.74,C,13.7,Yes,Yes,PhD,High,6,7.47
+STU0949,Female,24,Computer Science,75.98,61.83,76.12,69.07,71.99,57.11,62.72,68.79,D,24.88,No,Yes,Bachelor's,Low,6,6.56
+STU0950,Female,21,Science,63.14,32.9,38.98,41.93,33.01,58.17,19.13,36.28,F,6.27,No,Yes,Master's,High,6,6.24
+STU0951,Female,19,Engineering,79.75,53.69,75.3,64.15,61.6,56.28,56.6,64.03,D,20.4,No,Yes,High School,Medium,5,6.89
+STU0952,Female,24,Arts,69.36,47.67,46.35,43.22,58.3,57.02,47.66,48.07,F,6.98,Yes,Yes,Master's,High,6,6.33
+STU0953,Male,22,Engineering,91.79,87.02,100.0,82.68,90.22,69.35,78.27,89.47,B,28.81,No,Yes,Bachelor's,Medium,5,8.76
+STU0954,Female,24,Science,95.13,100.0,100.0,91.12,94.39,73.67,80.5,94.84,A,37.47,Yes,Yes,Master's,High,2,8.32
+STU0955,Male,24,Computer Science,77.88,60.18,70.83,61.05,65.63,69.89,27.93,61.84,D,14.72,Yes,Yes,High School,Medium,4,6.6
+STU0956,Male,24,Business,,26.27,50.54,58.08,41.28,57.65,22.4,42.22,F,10.72,No,Yes,Master's,Medium,7,6.41
+STU0957,Female,18,Science,96.16,100.0,100.0,76.96,100.0,84.84,71.3,92.92,A,27.92,Yes,Yes,Bachelor's,Low,2,7.62
+STU0958,Male,19,Computer Science,74.08,26.7,52.25,52.9,27.13,39.74,39.19,41.52,F,5.86,No,No,High School,High,3,7.21
+STU0959,Male,22,Arts,58.98,22.79,30.27,36.43,23.23,32.89,15.66,27.29,F,7.05,No,Yes,PhD,Low,4,7.66
+STU0960,Female,19,Engineering,98.17,50.75,95.49,72.11,78.89,55.36,55.6,73.14,C,10.87,No,No,High School,Low,5,7.17
+STU0961,Male,21,Engineering,92.14,72.07,100.0,72.39,87.67,62.06,66.5,82.4,B,,Yes,Yes,Master's,High,3,7.77
+STU0962,Female,21,Engineering,67.8,51.19,33.0,43.05,35.92,72.81,27.76,40.81,F,4.68,No,Yes,PhD,Low,4,5.54
+STU0963,Male,21,Arts,85.14,59.08,73.0,62.62,72.25,67.94,49.15,65.25,D,13.78,Yes,Yes,High School,Low,4,7.03
+STU0964,Male,23,Computer Science,77.11,56.9,37.6,46.43,52.08,54.47,37.69,46.05,F,8.18,No,Yes,High School,Low,6,6.66
+STU0965,Male,24,Arts,43.84,36.35,44.54,36.14,38.96,42.9,27.74,38.91,F,11.54,No,No,High School,High,3,6.59
+STU0966,Male,23,Engineering,68.8,46.74,35.51,52.56,45.52,64.28,8.69,40.63,F,9.14,No,Yes,Bachelor's,Low,6,7.17
+STU0967,Female,18,Science,82.3,63.28,67.57,55.11,75.42,53.64,36.52,61.61,D,12.97,No,Yes,PhD,Low,4,7.08
+STU0968,Male,21,Business,99.27,100.0,100.0,86.48,94.73,100.0,75.87,95.03,A,32.45,No,Yes,PhD,Low,2,7.13
+STU0969,Female,22,Arts,92.64,66.71,86.75,67.69,79.51,76.87,66.87,75.68,C,22.62,Yes,Yes,High School,High,6,6.19
+STU0970,Male,19,Arts,99.05,68.82,91.19,80.17,89.93,83.26,60.02,80.3,B,19.01,No,Yes,PhD,Medium,5,7.23
+STU0971,Female,24,Computer Science,50.18,23.63,22.17,27.85,26.16,45.12,15.92,24.31,F,4.3,No,Yes,Master's,Medium,6,6.04
+STU0972,Female,20,Computer Science,82.84,84.3,100.0,94.17,88.38,71.22,100.0,92.6,A,38.96,No,Yes,Master's,Medium,4,8.62
+STU0973,Female,22,Arts,97.45,99.98,100.0,90.17,100.0,71.75,87.16,95.82,A,37.04,Yes,Yes,High School,Medium,4,7.14
+STU0974,Male,24,Engineering,100.0,100.0,100.0,100.0,100.0,100.0,95.07,99.51,A,48.66,No,Yes,Master's,Low,9,4.97
+STU0975,Male,23,Business,,45.97,40.01,40.1,37.91,42.39,25.49,39.97,F,6.49,No,Yes,High School,High,4,7.91
+STU0976,Male,23,Computer Science,95.92,90.26,100.0,96.32,94.98,86.31,100.0,95.83,A,41.25,No,Yes,Master's,Low,10,4.55
+STU0977,Female,22,Engineering,53.41,44.59,17.69,31.92,29.92,37.98,28.36,29.85,F,7.4,No,Yes,High School,High,6,5.38
+STU0978,Male,23,Science,91.28,72.87,74.14,65.71,70.35,66.5,53.59,69.74,D,19.45,Yes,Yes,High School,Low,4,7.25
+STU0979,Female,21,Computer Science,94.58,69.01,75.63,73.43,73.53,94.68,70.43,73.87,C,24.56,No,Yes,PhD,Medium,7,6.98
+STU0980,Female,18,Engineering,84.17,80.76,95.25,92.18,87.5,66.25,100.0,89.42,B,37.31,Yes,Yes,PhD,Medium,9,4.27
+STU0981,Male,19,Engineering,88.8,69.19,77.48,62.19,76.55,70.7,37.32,68.67,D,14.15,Yes,Yes,High School,High,4,6.6
+STU0982,Female,18,Business,91.21,46.97,78.11,56.32,68.25,75.8,45.7,62.71,D,13.57,Yes,Yes,PhD,Low,4,7.93
+STU0983,Male,24,Business,86.59,90.33,100.0,87.42,88.8,95.29,99.67,94.31,A,37.83,Yes,Yes,PhD,Medium,4,7.05
+STU0984,Male,19,Science,82.12,62.9,53.61,66.45,58.59,87.38,62.38,60.92,D,21.71,No,Yes,Bachelor's,High,5,7.22
+STU0985,Female,19,Engineering,47.62,33.49,34.23,21.21,33.59,50.93,20.53,31.49,F,6.74,No,Yes,Master's,Low,5,5.11
+STU0986,Female,18,Engineering,92.54,100.0,100.0,88.67,100.0,100.0,86.55,96.96,A,36.15,Yes,Yes,PhD,High,5,8.12
+STU0987,Female,22,Business,86.3,86.21,100.0,79.14,93.03,59.6,68.36,87.54,B,26.98,Yes,Yes,High School,Low,2,7.1
+STU0988,Male,19,Computer Science,94.45,52.86,86.35,74.27,64.7,82.12,70.43,72.2,C,23.11,Yes,No,Bachelor's,Low,5,7.6
+STU0989,Male,18,Computer Science,84.43,64.16,88.16,72.51,83.43,68.3,70.0,76.53,C,24.19,No,Yes,Bachelor's,Low,2,7.31
+STU0990,Female,19,Arts,,94.46,100.0,85.05,100.0,52.02,100.0,93.97,A,,Yes,Yes,PhD,High,2,8.59
+STU0991,Female,20,Business,88.18,68.47,83.37,66.55,78.65,75.18,42.55,72.16,C,20.14,Yes,Yes,High School,High,4,8.0
+STU0992,Female,22,Arts,89.56,91.15,100.0,100.0,98.56,66.74,100.0,95.98,A,43.39,Yes,Yes,High School,Low,9,4.1
+STU0993,Male,21,Business,90.56,73.45,83.35,80.02,79.06,87.78,61.82,78.01,C,22.88,Yes,Yes,High School,Medium,4,7.8
+STU0994,Female,19,Science,87.39,98.36,94.95,67.9,100.0,65.96,69.62,88.27,B,26.52,Yes,Yes,High School,Low,3,7.15
+STU0995,Male,20,Engineering,89.28,78.37,100.0,87.75,76.97,66.91,100.0,88.8,B,37.36,No,Yes,High School,High,4,8.78
+STU0996,Male,21,Science,79.02,64.47,74.38,76.02,69.4,78.55,65.77,71.0,C,20.72,Yes,Yes,Master's,Low,7,6.38
+STU0997,Female,21,Business,100.0,80.93,96.05,72.91,85.63,79.35,68.33,84.15,B,18.38,No,No,High School,High,4,6.54
+STU0998,Male,24,Engineering,51.31,52.58,49.14,39.63,51.59,52.67,47.59,48.84,F,11.79,No,Yes,High School,Low,3,6.68
+STU0999,Female,19,Computer Science,88.35,67.39,81.6,59.21,79.96,74.92,44.49,70.48,C,13.61,No,Yes,Master's,Low,5,6.88
+STU1000,Male,18,Computer Science,57.64,47.64,28.0,41.4,37.92,50.49,35.75,37.81,F,5.17,No,Yes,PhD,Medium,3,6.76

@@ -1,0 +1,232 @@
+/* Custom Styling for NeuroStudy UI */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+/* Main Fonts and App Container */
+.stApp {
+    font-family: 'Inter', sans-serif;
+    background-color: #0c0b15;
+    background-image: 
+        radial-gradient(circle at 10% 20%, rgba(20, 10, 40, 0.5) 0%, transparent 50%),
+        radial-gradient(circle at 90% 80%, rgba(40, 10, 40, 0.3) 0%, transparent 50%);
+    color: #e2e8f0;
+}
+
+[data-testid="stAppViewContainer"] {
+    background: transparent;
+}
+
+[data-testid="stHeader"] {
+    background-color: transparent !important;
+}
+
+/* Sidebar Styling */
+[data-testid="stSidebar"] {
+    background-color: #12101e !important;
+    border-right: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+[data-testid="stSidebar"] hr {
+    border-color: rgba(255, 255, 255, 0.05);
+}
+
+.sidebar-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.sidebar-title img {
+    width: 30px;
+    height: 30px;
+    border-radius: 8px;
+}
+
+/* Headers */
+h1, h2, h3, h4 {
+    color: #ffffff !important;
+    font-weight: 700;
+}
+
+/* Metric Cards */
+.neuro-metric-card {
+    background: #171527;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 16px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    height: 100%;
+}
+
+.neuro-metric-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+}
+
+.metric-icon-wrapper {
+    width: 40px;
+    height: 40px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+    font-size: 1.2rem;
+}
+
+.icon-blue { background-color: rgba(59, 130, 246, 0.1); color: #3b82f6; }
+.icon-green { background-color: rgba(16, 185, 129, 0.1); color: #10b981; }
+.icon-yellow { background-color: rgba(245, 158, 11, 0.1); color: #f59e0b; }
+.icon-purple { background-color: rgba(139, 92, 246, 0.1); color: #8b5cf6; }
+
+.metric-value-huge {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #ffffff;
+    line-height: 1.2;
+}
+
+.metric-label-sub {
+    font-size: 0.85rem;
+    color: #94a3b8;
+    margin-top: 5px;
+}
+
+/* Standard Cards */
+.neuro-card {
+    background: #171527;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    margin-bottom: 20px;
+}
+
+.card-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 5px;
+}
+
+.card-subtitle {
+    font-size: 0.85rem;
+    color: #94a3b8;
+    margin-bottom: 20px;
+}
+
+/* Buttons */
+.stButton>button {
+    background: linear-gradient(90deg, #6366f1 0%, #8b5cf6 100%);
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    padding: 0.6rem 1.5rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.stButton>button:hover {
+    box-shadow: 0 0 15px rgba(99, 102, 241, 0.5);
+    transform: translateY(-2px);
+    color: #ffffff;
+}
+
+.btn-secondary>button {
+    background: #2a273b !important;
+    border: 1px solid rgba(255,255,255,0.1) !important;
+    color: #e2e8f0 !important;
+}
+
+.btn-secondary>button:hover {
+    background: #36324b !important;
+    box-shadow: none !important;
+}
+
+/* Dataframe Styling */
+[data-testid="stDataFrame"] {
+    background-color: transparent;
+}
+[data-testid="stDataFrame"] > div {
+    background-color: transparent !important;
+    border: none !important;
+}
+
+/* Radio buttons & Selectboxes */
+.stRadio > div {
+    gap: 0;
+}
+
+.stRadio [role="radiogroup"] > label {
+    padding: 12px 20px;
+    border-radius: 8px;
+    margin-bottom: 5px;
+    transition: all 0.2s;
+}
+
+.stRadio [role="radiogroup"] > label:hover {
+    background-color: rgba(255,255,255,0.05);
+}
+
+.stRadio [role="radiogroup"] > label[data-checked="true"] {
+    background-color: rgba(99, 102, 241, 0.15);
+    border-left: 3px solid #6366f1;
+}
+
+/* Expanders */
+.streamlit-expanderHeader {
+    background-color: #1c192f !important;
+    border-radius: 10px !important;
+}
+.streamlit-expanderContent {
+    border: 1px solid rgba(255,255,255,0.05) !important;
+    border-top: none !important;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    background-color: #171527 !important;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulse-subtle {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.02); }
+    100% { transform: scale(1); }
+}
+
+.neuro-card, .neuro-metric-card, .stTabs {
+    animation: fadeIn 0.5s ease-out forwards;
+}
+
+.metric-value-huge {
+    animation: pulse-subtle 4s infinite ease-in-out;
+}
+
+/* Tab Styling */
+.stTabs [data-baseweb="tab-list"] {
+    gap: 10px;
+}
+
+.stTabs [data-baseweb="tab"] {
+    background-color: rgba(255, 255, 255, 0.03);
+    border-radius: 8px 8px 0 0;
+    padding: 10px 20px;
+    color: #94a3b8;
+}
+
+.stTabs [aria-selected="true"] {
+    background-color: rgba(139, 92, 246, 0.1) !important;
+    color: #ffffff !important;
+}
+

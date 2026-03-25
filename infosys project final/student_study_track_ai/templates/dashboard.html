@@ -1,0 +1,359 @@
+{% extends 'layout.html' %}
+
+{% block page_title %}Overview Dashboard{% endblock %}
+
+{% block content %}
+<!-- ===== ROW 1: Core Stats + Academic KPIs ===== -->
+<div class="row g-3 mb-4">
+    <div class="col-6 col-md-2">
+        <div class="glass-card top-card h-100 text-center">
+            <p><i class="fa-solid fa-users text-info me-1"></i> Total Students</p>
+            <h3>{{ "{:,}".format(total_students) }}</h3>
+        </div>
+    </div>
+    <div class="col-6 col-md-2">
+        <div class="glass-card top-card h-100 text-center">
+            <p><i class="fa-solid fa-calendar-check text-success me-1"></i> Avg Attendance</p>
+            <h3>{{ kpi_data.get('Attendance', '—') }}<small class="text-muted fs-6">%</small></h3>
+        </div>
+    </div>
+    <div class="col-6 col-md-2">
+        <div class="glass-card top-card h-100 text-center">
+            <p><i class="fa-solid fa-file-pen text-warning me-1"></i> Avg Midterm</p>
+            <h3>{{ kpi_data.get('Midterm Score', '—') }}</h3>
+        </div>
+    </div>
+    <div class="col-6 col-md-2">
+        <div class="glass-card top-card h-100 text-center">
+            <p><i class="fa-solid fa-graduation-cap text-primary me-1"></i> Avg Final</p>
+            <h3>{{ kpi_data.get('Final Score', '—') }}</h3>
+        </div>
+    </div>
+    <div class="col-6 col-md-2">
+        <div class="glass-card top-card h-100 text-center">
+            <p><i class="fa-solid fa-brain text-danger me-1"></i> Avg Stress</p>
+            <h3>{{ kpi_data.get('Stress Level', '—') }}<small class="text-muted fs-6">/10</small></h3>
+        </div>
+    </div>
+    <div class="col-6 col-md-2">
+        <div class="glass-card top-card h-100 text-center">
+            <p><i class="fa-solid fa-moon text-purple me-1"></i> Avg Sleep</p>
+            <h3>{{ kpi_data.get('Sleep Hours', '—') }}<small class="text-muted fs-6">h</small></h3>
+        </div>
+    </div>
+</div>
+<div class="row g-3 mb-4">
+    <div class="col-6 col-md-3">
+        <div class="glass-card top-card h-100 text-center">
+            <p><i class="fa-solid fa-book-open text-info me-1"></i> Avg Study Hours</p>
+            <h3>{{ kpi_data.get('Study Hours', '—') }}<small class="text-muted fs-6">h</small></h3>
+        </div>
+    </div>
+    <div class="col-6 col-md-3">
+        <div class="glass-card top-card h-100 text-center">
+            <p><i class="fa-solid fa-star text-warning me-1"></i> Avg Quiz Score</p>
+            <h3>{{ kpi_data.get('Quiz Score', '—') }}<small class="text-muted fs-6">%</small></h3>
+        </div>
+    </div>
+    <div class="col-6 col-md-3">
+        <div class="glass-card top-card h-100 text-center">
+            <p><i class="fa-solid fa-tasks text-success me-1"></i> Avg Assignment</p>
+            <h3>{{ kpi_data.get('Assignment Score', '—') }}</h3>
+        </div>
+    </div>
+    <div class="col-6 col-md-3">
+        <div class="glass-card top-card h-100 text-center">
+            <p><i class="fa-solid fa-circle-nodes text-primary me-1"></i> Primary Profile</p>
+            <h3 style="font-size: 1.1rem; color: var(--primary-color); margin-top: 10px;">{{ cluster_dist }}</h3>
+        </div>
+    </div>
+</div>
+
+<!-- ADVANCED ANALYTICS: Students Per Cluster -->
+<div class="row g-4 mb-4">
+    <div class="col-12">
+        <div class="glass-card">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <h6 class="m-0"><i class="fa-solid fa-users-viewfinder text-info me-2"></i> Students Per Cluster</h6>
+                <span class="badge bg-secondary">Behavior Segmentation</span>
+            </div>
+            <div class="row g-3 text-center">
+                {% for name, count in students_per_cluster.items() %}
+                <div class="col">
+                    <div class="p-3 rounded" style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1);">
+                        <div class="display-6 fw-bold text-info">{{ count }}</div>
+                        <small class="text-muted">{{ name }}</small>
+                        <div class="mt-1">
+                            <div class="progress" style="height: 4px;">
+                                <div class="progress-bar bg-info" style="width: {{ (count / total_students * 100)|round|int }}%"></div>
+                            </div>
+                            <small class="text-secondary">{{ (count / total_students * 100)|round(1) }}%</small>
+                        </div>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- LEADERBOARD & EXAM COUNTDOWN -->
+
+<div class="row g-4 mb-4">
+    <div class="col-md-8">
+        <div class="glass-card h-100">
+            <h5 class="mb-4"><i class="fa-solid fa-trophy text-warning me-2"></i> Top Students Leaderboard</h5>
+            <div class="table-responsive">
+                <table class="table table-dark table-borderless table-hover align-middle m-0">
+                    <thead class="text-secondary">
+                        <tr>
+                            <th>Rank</th>
+                            <th>Student ID</th>
+                            <th>Specialization</th>
+                            <th>Avg Score</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for st in top_students %}
+                        <tr style="border-bottom: 1px solid rgba(255,255,255,0.05);">
+                            <td>
+                                {% if loop.index == 1 %}<i class="fa-solid fa-medal text-warning me-1"></i>{% endif %}
+                                {% if loop.index == 2 %}<i class="fa-solid fa-medal text-secondary me-1"></i>{% endif %}
+                                {% if loop.index == 3 %}<i class="fa-solid fa-medal text-danger me-1"></i>{% endif %}
+                                #{{ loop.index }}
+                            </td>
+                            <td class="fw-bold">{{ st.student_id }}</td>
+                            <td>{{ st.subject }}</td>
+                            <td><span class="badge w-100 p-2 {% if loop.index == 1 %}bg-warning text-dark{% else %}bg-success{% endif %}">{{ st.quiz_score }}%</span></td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="glass-card h-100 text-center d-flex flex-column justify-content-center">
+            <h5 class="mb-3 text-white"><i class="fa-regular fa-clock text-danger me-2"></i> Next Major Exam</h5>
+            <div id="examCountdown" class="display-4 fw-bold text-danger my-3">--:--:--</div>
+            <p class="text-muted mb-0">Calculus Final</p>
+            <small class="text-secondary mt-2">Target Goal: 90%</small>
+        </div>
+    </div>
+</div>
+
+<div class="row g-4 mb-4">
+    <div class="col-md-4">
+        <div class="glass-card">
+            <h5 class="mb-4">Cluster Distribution</h5>
+            <div class="chart-container">
+                <canvas id="clusterDonutChart"></canvas>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-8">
+        <div class="glass-card">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h5 class="m-0">Trend Analysis Over Time</h5>
+                <select id="trendFeatureSelect" class="form-select form-select-sm w-auto bg-dark text-white border-secondary" style="font-size: 0.85rem;" onchange="fetchTrendData()">
+                    {% for feature in trend_features %}
+                        <option value="{{ feature }}">{{ feature.replace('_', ' ').title() }}</option>
+                    {% endfor %}
+                </select>
+            </div>
+            <div class="chart-container">
+                <canvas id="studyTrendLineChart"></canvas>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ADVANCED ANALYTICS: Correlation Heatmap -->
+<div class="row g-4 mb-4">
+    <div class="col-md-12">
+        <div class="glass-card">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h5 class="m-0"><i class="fa-solid fa-layer-group text-warning me-2"></i> Advanced Analysis: Feature Correlation Matrix</h5>
+                <span class="badge bg-secondary">System-Wide</span>
+            </div>
+            <div class="table-responsive">
+                <table class="table table-dark table-bordered text-center align-middle" style="font-size: 0.85rem; border-color: rgba(255,255,255,0.1);">
+                    <thead>
+                        <tr>
+                            <th class="text-secondary bg-dark" style="border-color: rgba(255,255,255,0.1);">Metrics</th>
+                            {% for col in heatmap_cols %}
+                                <th style="border-color: rgba(255,255,255,0.1);">{{ col }}</th>
+                            {% endfor %}
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for row_name, row_vals in heatmap.items() %}
+                        <tr>
+                            <th class="text-start text-white bg-dark" style="white-space: nowrap; border-color: rgba(255,255,255,0.1);">{{ row_name }}</th>
+                            {% for col in heatmap_cols %}
+                                {% set val = row_vals.get(col, 0) %}
+                                {% set abs_val = val|abs %}
+                                {% if val >= 0 %}
+                                    <td style="background-color: rgba(16, 185, 129, {{ abs_val * 0.95 }}); color: {% if abs_val > 0.45 %}#fff{% else %}#94a3b8{% endif %}; border-color: rgba(255,255,255,0.1); font-weight: 500;">
+                                        {{ val }}
+                                    </td>
+                                {% else %}
+                                    <td style="background-color: rgba(239, 68, 68, {{ abs_val * 0.95 }}); color: {% if abs_val > 0.45 %}#fff{% else %}#94a3b8{% endif %}; border-color: rgba(255,255,255,0.1); font-weight: 500;">
+                                        {{ val }}
+                                    </td>
+                                {% endif %}
+                            {% endfor %}
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row g-4">
+    <div class="col-md-12">
+        <div class="glass-card">
+            <h5 class="mb-4">Feature Means by Profile</h5>
+            <div class="chart-container" style="height: 350px;">
+                <canvas id="featureMeansBarChart"></canvas>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+    // Exam Countdown Timer Simulation
+    function updateCountdown() {
+        const now = new Date().getTime();
+        // Set exam to 14 days from initial load locally
+        let examTime = localStorage.getItem('examTime');
+        if (!examTime) {
+            examTime = now + (14 * 24 * 60 * 60 * 1000); // 14 days
+            localStorage.setItem('examTime', examTime);
+        }
+        const distance = examTime - now;
+        
+        const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+        
+        document.getElementById("examCountdown").innerHTML = `${days}d ${hours}h ${minutes}m`;
+    }
+    setInterval(updateCountdown, 60000);
+    updateCountdown();
+
+    // Global chart instances
+    let trendChart = null;
+
+    // Fetch dashboard data via AJAX and render charts
+    Chart.defaults.color = '#94a3b8';
+    Chart.defaults.font.family = 'Inter';
+
+    fetch('/api/dashboard_data')
+        .then(response => {
+            if (!response.ok) throw new Error('API error: ' + response.status);
+            return response.json();
+        })
+        .then(data => {
+            // 1. Donut Chart (Cluster Distribution)
+            if (data.pie_labels && data.pie_labels.length > 0) {
+                new Chart(document.getElementById('clusterDonutChart').getContext('2d'), {
+                    type: 'doughnut',
+                    data: {
+                        labels: data.pie_labels,
+                        datasets: [{
+                            data: data.pie_data,
+                            backgroundColor: ['#10b981', '#3b82f6', '#8b5cf6', '#ef4444'],
+                            borderWidth: 0,
+                            hoverOffset: 10
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        plugins: { legend: { position: 'bottom' } }
+                    }
+                });
+            }
+
+            // 2. Initial Trend Line Chart
+            if (data.line_labels && data.line_data) {
+                const sel = document.getElementById('trendFeatureSelect');
+                const initialLabel = sel && sel.options[sel.selectedIndex] ? sel.options[sel.selectedIndex].text : 'Feature';
+                renderTrendChart(data.line_labels, data.line_data, 'Avg ' + initialLabel);
+            }
+
+            // 3. Feature Means Bar Chart
+            if (data.bar_data && Object.keys(data.bar_data).length > 0) {
+                const colors = ['#3b82f6', '#10b981', '#f59e0b', '#8b5cf6', '#ef4444', '#06b6d4'];
+                new Chart(document.getElementById('featureMeansBarChart').getContext('2d'), {
+                    type: 'bar',
+                    data: {
+                        labels: data.cluster_order || ['Focused', 'Balanced', 'Struggling'],
+                        datasets: Object.keys(data.bar_data).map((feature, idx) => ({
+                            label: 'Avg ' + feature,
+                            data: data.bar_data[feature],
+                            backgroundColor: colors[idx % colors.length],
+                            borderRadius: 4
+                        }))
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        plugins: { legend: { position: 'top', labels: { color: '#94a3b8', boxWidth: 12 } } },
+                        scales: {
+                            x: { grid: { display: false }, ticks: { color: '#94a3b8' } },
+                            y: { grid: { color: 'rgba(255,255,255,0.05)' }, ticks: { color: '#94a3b8' }, beginAtZero: true }
+                        }
+                    }
+                });
+            }
+        })
+        .catch(err => console.error('Dashboard data fetch failed:', err));
+
+    function renderTrendChart(labels, dataArray, labelName) {
+        const ctx = document.getElementById('studyTrendLineChart').getContext('2d');
+        if (trendChart) { trendChart.destroy(); }
+        trendChart = new Chart(ctx, {
+            type: 'line',
+            data: {
+                labels: labels,
+                datasets: [{
+                    label: labelName,
+                    data: dataArray,
+                    borderColor: '#8b5cf6',
+                    backgroundColor: 'rgba(139,92,246,0.1)',
+                    borderWidth: 3,
+                    tension: 0.4,
+                    fill: true,
+                    pointBackgroundColor: '#8b5cf6',
+                    pointRadius: 4
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: { legend: { labels: { color: '#94a3b8' } } },
+                scales: {
+                    x: { grid: { color: 'rgba(255,255,255,0.05)' }, ticks: { color: '#94a3b8', maxTicksLimit: 8 } },
+                    y: { grid: { color: 'rgba(255,255,255,0.05)' }, ticks: { color: '#94a3b8' }, beginAtZero: false }
+                }
+            }
+        });
+    }
+
+    window.fetchTrendData = function() {
+        const sel = document.getElementById('trendFeatureSelect');
+        const feature = sel.value;
+        const featureName = sel.options[sel.selectedIndex].text;
+        fetch(`/api/dashboard_data?feature=${encodeURIComponent(feature)}`)
+            .then(res => res.json())
+            .then(data => renderTrendChart(data.line_labels, data.line_data, 'Avg ' + featureName))
+            .catch(err => console.error('Trend fetch failed:', err));
+    };
+</script>
+{% endblock %}

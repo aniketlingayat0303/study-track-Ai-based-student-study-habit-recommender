@@ -1,0 +1,320 @@
+:root {
+    --bg-main: #0c0b15;
+    --bg-card: rgba(255, 255, 255, 0.05);
+    --border-color: rgba(255, 255, 255, 0.1);
+    --text-primary: #f8fafc;
+    --text-muted: #94a3b8;
+    
+    --primary-color: #8b5cf6;
+    --secondary-color: #3b82f6;
+    --success-color: #10b981;
+    --warning-color: #f59e0b;
+    --danger-color: #ef4444;
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+/* Glassmorphism Classes */
+.glass-card {
+    background: var(--bg-card);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.glass-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(139, 92, 246, 0.4);
+}
+
+/* Sidebar Styling */
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 250px;
+    height: 100vh;
+    background: rgba(12, 11, 21, 0.95);
+    border-right: 1px solid var(--border-color);
+    padding: 20px 0;
+    z-index: 1000;
+}
+
+.sidebar .brand {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #fff;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.sidebar .brand span {
+    color: var(--primary-color);
+}
+
+.sidebar-nav {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar-nav li {
+    padding: 10px 20px;
+}
+
+.sidebar-nav a {
+    color: var(--text-muted);
+    text-decoration: none;
+    font-size: 1.1rem;
+    display: block;
+    padding: 10px 15px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.sidebar-nav a:hover, .sidebar-nav a.active {
+    background: rgba(139, 92, 246, 0.15);
+    color: var(--primary-color);
+}
+
+/* Main Content Area */
+.main-content {
+    margin-left: 250px;
+    padding: 30px;
+    min-height: 100vh;
+}
+
+/* Auth Pages */
+.auth-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: radial-gradient(circle at top right, rgba(236, 72, 153, 0.25), transparent 40%),
+                radial-gradient(circle at bottom left, rgba(6, 182, 212, 0.25), transparent 40%);
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 400px;
+    border-color: rgba(236, 72, 153, 0.2);
+}
+
+.auth-card .btn-primary {
+    background: linear-gradient(135deg, #ec4899, #06b6d4);
+    border: none;
+}
+.auth-card .btn-primary:hover {
+    background: linear-gradient(135deg, #db2777, #0891b2);
+    box-shadow: 0 0 15px rgba(236, 72, 153, 0.4);
+}
+.auth-card .text-gradient {
+    background: linear-gradient(to right, #ec4899, #06b6d4);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Form Controls */
+.form-control {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid var(--border-color);
+    color: white;
+}
+.form-control:focus {
+    background: rgba(255,255,255,0.1);
+    border-color: var(--primary-color);
+    color: white;
+    box-shadow: 0 0 0 0.25rem rgba(139, 92, 246, 0.25);
+}
+
+/* Theme-Aware Input Colors */
+#studentPanel .form-control {
+    color: #60a5fa !important; /* Vibrant Blue */
+    font-weight: 600;
+}
+#studentPanel .form-control:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 0.25rem rgba(59, 130, 246, 0.25);
+}
+
+#adminPanel .form-control {
+    color: #fbbf24 !important; /* Vibrant Amber */
+    font-weight: 600;
+}
+#adminPanel .form-control:focus {
+    border-color: #f59e0b;
+    box-shadow: 0 0 0 0.25rem rgba(245, 158, 11, 0.25);
+}
+
+.form-label {
+    color: var(--text-muted);
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+.btn-primary:hover {
+    background-color: #7c3aed;
+    border-color: #7c3aed;
+}
+
+/* Dashboard Top Cards */
+.top-card {
+    text-align: center;
+}
+.top-card h3 {
+    font-weight: 700;
+    margin: 10px 0 5px;
+    font-size: 2rem;
+}
+.top-card p {
+    color: var(--text-muted);
+    margin: 0;
+}
+
+/* Utilities */
+.text-gradient {
+    background: linear-gradient(to right, var(--primary-color), var(--secondary-color));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+.streak-badge {
+    background: rgba(245, 158, 11, 0.2);
+    color: var(--warning-color);
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-weight: bold;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+}
+
+/* Charts */
+.chart-container {
+    position: relative;
+    height: 300px;
+    width: 100%;
+}
+
+/* Tables */
+.table {
+    color: var(--text-primary);
+}
+.table thead th {
+    border-bottom: 2px solid var(--border-color);
+    color: var(--text-muted);
+}
+.table td, .table th {
+    border-top: 1px solid var(--border-color);
+}
+.table-hover tbody tr:hover {
+    color: #fff;
+    background-color: rgba(255,255,255,0.05);
+}
+
+/* ===== FOCUS STATION STYLES ===== */
+.timer-container {
+    position: relative;
+    width: 200px;
+    height: 200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.timer-circle {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    background: conic-gradient(var(--primary-color) 0%, rgba(255,255,255,0.1) 0%);
+    transition: background 1s linear;
+    z-index: 1;
+}
+
+.timer-inner {
+    position: relative;
+    width: 185px;
+    height: 185px;
+    border-radius: 50%;
+    background: #0f172a;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+    box-shadow: inset 0 0 15px rgba(0,0,0,0.5);
+}
+
+.timer-display {
+    font-size: 2.2rem;
+    font-weight: 700;
+    font-family: 'Courier New', Courier, monospace;
+    color: var(--primary-color);
+    text-shadow: 0 0 10px rgba(59, 130, 246, 0.4);
+}
+
+.timer-btn.active {
+    background: var(--primary-color) !important;
+    color: white !important;
+    border-color: var(--primary-color) !important;
+}
+
+.music-btn {
+    transition: all 0.2s;
+    border: 1px solid rgba(255,255,255,0.1);
+    background: rgba(255,255,255,0.05);
+    color: #94a3b8;
+}
+
+.music-btn:hover, .music-btn.active {
+    background: rgba(59, 130, 246, 0.2);
+    border-color: var(--primary-color);
+    color: var(--primary-color);
+}
+
+.focus-toast {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: rgba(239, 68, 68, 0.95);
+    color: white;
+    padding: 15px 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+    z-index: 9999;
+    animation: slideInRight 0.3s ease-out;
+    border-left: 5px solid #fff;
+}
+
+@keyframes slideInRight {
+    from { transform: translateX(100%); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+}
+
+.quote-card {
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    font-style: italic;
+    color: #cbd5e1;
+    background: rgba(59, 130, 246, 0.05);
+    border-radius: 12px;
+    padding: 15px;
+    border: 1px dashed rgba(59, 130, 246, 0.3);
+}

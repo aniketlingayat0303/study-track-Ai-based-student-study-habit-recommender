@@ -1,0 +1,92 @@
+{% extends 'layout.html' %}
+
+{% block page_title %}AI Study Assistant{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-lg-8">
+        <div class="glass-card d-flex flex-column" style="height: 65vh;">
+            <div class="chat-header border-bottom border-secondary pb-3 mb-3 d-flex align-items-center">
+                <i class="fa-solid fa-robot fa-2x text-primary me-3"></i>
+                <div>
+                    <h5 class="mb-0">StudyTrack.AI Tutor</h5>
+                    <small class="text-success"><i class="fa-solid fa-circle fa-xs"></i> Online and ready to help</small>
+                </div>
+            </div>
+            
+            <div id="chatBox" class="chat-messages flex-grow-1 overflow-auto mb-3 pe-2" style="display: flex; flex-direction: column; gap: 1rem;">
+                <div class="d-flex">
+                    <div class="bg-dark border border-primary text-white p-3 rounded-3" style="max-width: 80%; border-bottom-left-radius: 0 !important;">
+                        Hello! I am your personal AI Study Tutor. You can ask me anything about your subjects, how to focus, scheduling, or dealing with exam stress!
+                    </div>
+                </div>
+            </div>
+            
+            <div class="chat-input mt-auto">
+                <form id="chatForm" class="d-flex gap-2">
+                    <input type="text" id="userInput" class="form-control bg-dark text-white border-secondary" placeholder="Type your question here..." required autocomplete="off">
+                    <button type="submit" class="btn btn-primary px-4 fw-bold"><i class="fa-solid fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+document.getElementById('chatForm').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const input = document.getElementById('userInput');
+    const msg = input.value.trim();
+    if (!msg) return;
+    
+    // Add user message to UI
+    const chatBox = document.getElementById('chatBox');
+    chatBox.innerHTML += `
+        <div class="d-flex justify-content-end">
+            <div class="bg-primary text-white p-3 rounded-3" style="max-width: 80%; border-bottom-right-radius: 0 !important;">
+                ${msg}
+            </div>
+        </div>
+    `;
+    input.value = '';
+    chatBox.scrollTop = chatBox.scrollHeight;
+    
+    // Show typing indicator
+    const typingId = 'typing-' + Date.now();
+    chatBox.innerHTML += `
+        <div id="${typingId}" class="d-flex">
+            <div class="bg-dark border border-secondary text-white p-3 rounded-3 text-muted">
+                <i class="fa-solid fa-ellipsis fa-fade"></i> AI is thinking...
+            </div>
+        </div>
+    `;
+    chatBox.scrollTop = chatBox.scrollHeight;
+    
+    try {
+        const response = await fetch('/api/chat', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ message: msg })
+        });
+        const data = await response.json();
+        
+        // Remove typing indicator
+        document.getElementById(typingId).remove();
+        
+        // Add AI response to UI
+        chatBox.innerHTML += `
+            <div class="d-flex">
+                <div class="bg-dark border border-primary text-white p-3 rounded-3" style="max-width: 80%; border-bottom-left-radius: 0 !important;">
+                    ${data.response.replace(/\n/g, '<br>')}
+                </div>
+            </div>
+        `;
+        chatBox.scrollTop = chatBox.scrollHeight;
+    } catch (err) {
+        document.getElementById(typingId).innerText = "Error connecting to AI Tutor.";
+    }
+});
+</script>
+{% endblock %}

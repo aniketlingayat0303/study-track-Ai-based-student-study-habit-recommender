@@ -1,0 +1,200 @@
+{% extends 'layout.html' %}
+
+{% block page_title %}Assess Me{% endblock %}
+
+{% block content %}
+<div class="row g-4">
+    <!-- Form Side -->
+    <div class="col-md-5">
+        <div class="glass-card h-100">
+            <h4 class="mb-4">Log Study Session</h4>
+            <form action="{{ url_for('assess') }}" method="POST">
+                <div class="mb-3">
+                    <label class="form-label">Study Hours per Week</label>
+                    <input type="number" step="0.1" name="study_hours" class="form-control" value="15" required>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Avg Quiz Score (0-100)</label>
+                    <input type="number" step="0.1" name="quiz_score" class="form-control" value="80" required>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Distraction Level (1-10)</label>
+                    <input type="range" name="distraction_level" class="form-range" min="1" max="10" value="5" id="distRange" oninput="distOutput.value = distRange.value">
+                    <output id="distOutput" class="text-white">5</output>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Session Duration (minutes)</label>
+                    <input type="number" name="session_duration" class="form-control" value="60" required>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">Night Study Preference?</label>
+                    <select name="night_preference" class="form-select bg-dark text-white border-secondary">
+                        <option value="No">No</option>
+                        <option value="Yes">Yes</option>
+                    </select>
+                </div>
+                <div class="mb-4">
+                    <label class="form-label">Subject</label>
+                    <input type="text" name="subject" class="form-control" required placeholder="e.g. Mathematics">
+                </div>
+                
+                <button type="submit" class="btn btn-primary w-100 py-2 fw-bold">Assess Profile <i class="fa-solid fa-wand-magic-sparkles ms-2"></i></button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Recommendation Output Side -->
+    <div class="col-md-7">
+        {% if recommendation %}
+        <div class="glass-card h-100" style="border-color: var(--success-color);">
+            <div class="d-flex align-items-center mb-4">
+                <div class="bg-success bg-opacity-25 text-success rounded-circle p-3 me-3">
+                    <i class="fa-solid fa-check fa-2x"></i>
+                </div>
+                <div>
+                    <h5 class="m-0 text-muted">AI Profile Generated</h5>
+                    <h2 class="m-0 text-success fw-bold">{{ recommendation.cluster_name }}</h2>
+                </div>
+            </div>
+            
+            <hr class="border-secondary">
+            
+            <div class="row mb-4">
+                <div class="col-6">
+                    <div class="p-3 rounded" style="background: rgba(16, 185, 129, 0.1); border: 1px solid #10b981;">
+                        <h6 class="text-success m-0"><i class="fa-solid fa-bullseye me-2"></i> Predicted Score</h6>
+                        <h3 class="fw-bold mt-2 mb-0">{{ recommendation.predicted_score }}%</h3>
+                    </div>
+                </div>
+                <div class="col-6">
+                    <div class="p-3 rounded h-100" style="background: rgba(245, 158, 11, 0.1); border: 1px solid #f59e0b;">
+                        <h6 class="text-warning m-0"><i class="fa-solid fa-book-open me-2"></i> Targeted Subject Strategy</h6>
+                        <small class="text-white mt-1 d-block lh-sm">{{ recommendation.subject_tip }}</small>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mb-4">
+                <h5 class="text-white"><i class="fa-solid fa-calendar-day text-primary me-2"></i> Suggested Daily Schedule</h5>
+                <p class="text-muted" style="white-space: pre-line;">{{ recommendation.daily_schedule }}</p>
+            </div>
+            
+            <div class="mb-4">
+                <h5 class="text-white"><i class="fa-solid fa-calendar-week text-primary me-2"></i> Weekly Plan Target</h5>
+                <p class="text-muted">{{ recommendation.weekly_plan }}</p>
+            </div>
+            
+            <div class="mb-4">
+                <h5 class="text-white"><i class="fa-solid fa-robot text-secondary me-2"></i> Adaptive Feedback</h5>
+                <div class="p-3 rounded" style="background: rgba(59, 130, 246, 0.1); border-left: 4px solid var(--secondary-color);">
+                    <span class="text-white">{{ recommendation.adaptive_feedback }}</span>
+                </div>
+            </div>
+
+            <div>
+                <h5 class="text-white"><i class="fa-solid fa-lightbulb text-warning me-2"></i> Actionable Tips</h5>
+                <ul class="text-muted">
+                    {% for tip in recommendation.actionable_tips %}
+                        <li>{{ tip }}</li>
+                    {% endfor %}
+                </ul>
+            </div>
+        </div>
+        {% else %}
+        <div class="glass-card h-100 d-flex flex-column justify-content-center align-items-center text-center opacity-50">
+            <i class="fa-solid fa-clipboard-list fa-4x text-muted mb-3"></i>
+            <h4 class="text-white">Awaiting Assessment</h4>
+            <p class="text-muted max-w-75">Fill out your study session details on the left, and our Machine Learning engine will analyze your behavior to classify your learner persona instantly.</p>
+        </div>
+        {% endif %}
+    </div>
+</div>
+
+<hr class="border-secondary my-5">
+
+<!-- ===== FOCUS STATION: STUDY PRODUCTIVITY HUB ===== -->
+<div class="row g-4 mb-5">
+    <div class="col-12">
+        <h3 class="text-white mb-4"><i class="fa-solid fa-rocket text-primary me-2"></i> Focus Station: Productivity Hub</h3>
+    </div>
+    
+    <!-- Column 1: Pomodoro Timer -->
+    <div class="col-md-4">
+        <div class="glass-card h-100 text-center">
+            <h5 class="mb-4 text-white-50">Focus Timer</h5>
+            <div class="timer-container mb-4">
+                <div class="timer-circle"></div>
+                <div class="timer-inner">
+                    <div class="timer-display" id="timer-display">25:00</div>
+                    <small class="text-white-50 mt-1" id="timer-mode">Focus Mode</small>
+                </div>
+            </div>
+            <div class="d-flex justify-content-center gap-2 mb-4">
+                <button class="btn btn-sm btn-outline-info timer-btn active" id="btn-focus">Focus</button>
+                <button class="btn btn-sm btn-outline-info timer-btn" id="btn-short">Break</button>
+                <button class="btn btn-sm btn-outline-info timer-btn" id="btn-long">Long</button>
+            </div>
+            <div class="d-flex gap-2">
+                <button class="btn btn-primary flex-grow-1 fw-bold" id="timer-start"><i class="fa-solid fa-play me-2"></i> Start Focus</button>
+                <button class="btn btn-outline-secondary" id="timer-reset"><i class="fa-solid fa-rotate-left"></i></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Column 2: Hub & Quotes -->
+    <div class="col-md-4">
+        <div class="glass-card h-100">
+            <h5 class="mb-4 text-white-50 text-center">Study Music & Motivation</h5>
+            <div class="d-grid gap-2 mb-4">
+                <button class="btn music-btn btn-sm text-start py-2" id="music-lofi" onclick="FocusStation.music.play('lofi')">
+                    <i class="fa-solid fa-headphones me-2"></i> Lofi Study Beats
+                </button>
+                <button class="btn music-btn btn-sm text-start py-2" id="music-relax" onclick="FocusStation.music.play('relax')">
+                    <i class="fa-solid fa-couch me-2"></i> Relaxing Ambience
+                </button>
+                <button class="btn music-btn btn-sm text-start py-2" id="music-fresh" onclick="FocusStation.music.play('fresh')">
+                    <i class="fa-solid fa-leaf me-2"></i> Fresh Mind Focus
+                </button>
+                <button class="btn music-btn btn-sm text-start py-2" id="music-motivation" onclick="FocusStation.music.play('motivation')">
+                    <i class="fa-solid fa-fire-flame-curved me-2"></i> Power Motivation
+                </button>
+            </div>
+            
+            <div class="quote-card mt-3">
+                <div id="focus-quote" class="small">"Your only limit is your mind."</div>
+            </div>
+            
+            <!-- Hidden YouTube Player for Audio -->
+            <div style="display: none;">
+                <iframe id="music-player-iframe" width="10" height="10" src="" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <!-- Column 3: Focus Shield (Site Blocker) -->
+    <div class="col-md-4">
+        <div class="glass-card h-100">
+            <h5 class="mb-4 text-white-50 text-center">Focus Shield (Site Blocker)</h5>
+            <div class="text-center mb-4">
+                <span class="badge bg-secondary mb-2" id="shield-status">Focus Shield: INACTIVE</span>
+                <p class="small text-muted px-2">Enable this to block distractions from Instagram, Facebook, and YouTube during your session.</p>
+            </div>
+            <div class="p-3 mb-4 rounded" style="background: rgba(0,0,0,0.2); border: 1px solid rgba(255,255,255,0.05);">
+                <div class="small text-white-50 mb-2">Restricted Apps:</div>
+                <div class="d-flex flex-wrap gap-2">
+                    <span class="badge rounded-pill border border-secondary text-secondary small">Instagram</span>
+                    <span class="badge rounded-pill border border-secondary text-secondary small">Facebook</span>
+                    <span class="badge rounded-pill border border-secondary text-secondary small">Telegram</span>
+                    <span class="badge rounded-pill border border-secondary text-secondary small">WhatsApp</span>
+                    <span class="badge rounded-pill border border-secondary text-secondary small">YouTube</span>
+                </div>
+            </div>
+            <button class="btn btn-outline-success w-100 fw-bold py-2" id="shield-toggle">
+                <i class="fa-solid fa-shield-halved me-2"></i> Enable Focus Shield
+            </button>
+        </div>
+    </div>
+</div>
+
+<script src="{{ url_for('static', filename='js/focus_station.js') }}"></script>
+{% endblock %}

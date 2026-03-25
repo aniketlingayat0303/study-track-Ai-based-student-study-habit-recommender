@@ -1,0 +1,403 @@
+{% extends 'layout.html' %}
+
+{% block page_title %}Admin Control Panel{% endblock %}
+
+{% block content %}
+<!-- ===== TOP ACTION CARDS ===== -->
+<div class="row g-4 justify-content-center mb-4">
+    <!-- Retrain Model -->
+    <div class="col-md-6">
+        <div class="glass-card text-center h-100" style="border-top: 4px solid var(--primary-color);">
+            <div class="mb-4 text-primary">
+                <i class="fa-solid fa-code-branch fa-4x"></i>
+            </div>
+            <h4>Retrain ML Models</h4>
+            <p class="text-muted">Re-run the KMeans clustering pipeline on the existing dataset to update the AI cluster definitions.</p>
+            <form action="{{ url_for('admin') }}" method="POST" class="d-flex justify-content-center gap-2 mt-3">
+                <button type="submit" name="action" value="quick_train" class="btn btn-outline-info px-3 py-2 fw-bold" onclick="this.innerHTML='<i class=\'fa-solid fa-spinner fa-spin\'></i>';">
+                    <i class="fa-solid fa-bolt me-2"></i> Quick Train
+                </button>
+                <button type="submit" name="action" value="full_train" class="btn btn-outline-primary px-3 py-2 fw-bold" onclick="this.innerHTML='<i class=\'fa-solid fa-spinner fa-spin\'></i>';">
+                    <i class="fa-solid fa-microchip me-2"></i> Full Train
+                </button>
+            </form>
+            {% if training_results %}
+            <div class="mt-4 p-3 rounded" style="background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.1);">
+                <h6 class="text-info fw-bold mb-3"><i class="fa-solid fa-square-poll-vertical me-2"></i> Training Insights</h6>
+                <div class="row g-3 align-items-center">
+                    <div class="col-md-5 text-start">
+                        <div class="d-flex justify-content-between small mb-1">
+                            <span class="text-white-50">Accuracy (R²):</span>
+                            <span class="text-warning fw-bold">{{ training_results.r2_score }}%</span>
+                        </div>
+                        <div class="d-flex justify-content-between small mb-1">
+                            <span class="text-white-50">Sampled Points:</span>
+                            <span class="text-info fw-bold">{{ training_results.pca_points|length }}</span>
+                        </div>
+                        <hr class="my-2 border-secondary opacity-25">
+                        <div class="small text-white-50 mb-2">Cluster Separation:</div>
+                        <div class="d-flex flex-wrap gap-2">
+                            <span class="badge bg-success">Focused ({{ training_results.cluster_counts.get('0', 0) }})</span>
+                            <span class="badge bg-primary">Balanced ({{ training_results.cluster_counts.get('1', 0) }})</span>
+                            <span class="badge bg-danger">Struggling ({{ training_results.cluster_counts.get('2', 0) }})</span>
+                        </div>
+                    </div>
+                    <div class="col-md-7">
+                        <div style="height: 180px; position: relative;">
+                            <canvas id="clusterScatterChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            {% elif accuracy_score %}
+            <div class="alert alert-success border-success mt-4 text-start p-3" style="background: rgba(25, 135, 84, 0.1);">
+                <h6 class="text-success fw-bold"><i class="fa-solid fa-check-double me-2"></i> Intelligence Engine Updated</h6>
+                <div class="d-flex justify-content-between">
+                    <span class="text-white">Active Student Records:</span>
+                    <span class="text-info fw-bold">{{ total_students }}</span>
+                </div>
+                <div class="d-flex justify-content-between mt-1">
+                    <span class="text-white">Predictor Accuracy (R²):</span>
+                    <span class="text-warning fw-bold">{{ accuracy_score }}%</span>
+                </div>
+            </div>
+            {% endif %}
+        </div>
+    </div>
+
+    <!-- Upload CSV -->
+    <div class="col-md-6">
+        <div class="glass-card text-center h-100" style="border-top: 4px solid var(--secondary-color);">
+            <div class="mb-4 text-secondary">
+                <i class="fa-solid fa-cloud-arrow-up fa-4x"></i>
+            </div>
+            <h4>Upload Custom Dataset</h4>
+            <p class="text-muted">Replace the student database with a new exported CSV format. Columns are auto-mapped.</p>
+            <form action="{{ url_for('admin') }}" method="POST" enctype="multipart/form-data">
+                <input type="hidden" name="action" value="upload">
+                <div class="mb-3 mx-auto" style="max-width: 300px;">
+                    <input class="form-control bg-dark text-white border-secondary" type="file" name="csv_file" accept=".csv" required>
+                </div>
+                <button type="submit" class="btn btn-outline-secondary px-4 py-2 fw-bold">
+                    <i class="fa-solid fa-upload me-2"></i> Upload Database
+                </button>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- ===== STUDENT PROFILE LOOKUP ===== -->
+<div class="glass-card mb-4" style="border-top: 4px solid #ec4899;">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h4 class="m-0"><i class="fa-solid fa-user-gear text-pink me-2" style="color: #ec4899;"></i> Student Profile Deep Dive</h4>
+        <span class="badge bg-pink text-white" style="background-color: #ec4899;">Intelligence Lookup</span>
+    </div>
+    
+    <div class="row g-3 align-items-center mb-4">
+        <div class="col-md-8">
+            <div class="input-group">
+                <span class="input-group-text bg-dark border-secondary text-secondary"><i class="fa-solid fa-magnifying-glass"></i></span>
+                <input type="text" id="studentIdInput" class="form-control bg-dark text-white border-secondary" placeholder="Enter Student ID (e.g. STU12345)...">
+                <button class="btn btn-pink text-white px-4 fw-bold" style="background-color: #ec4899;" onclick="lookupStudent()">Search Profile</button>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div id="lookupStatus" class="small text-muted">Enter an ID to view individual performance metrics.</div>
+        </div>
+    </div>
+
+    <!-- Results Panel (Hidden by default) -->
+    <div id="studentResult" class="d-none animate__animated animate__fadeIn">
+        <hr class="border-secondary opacity-25">
+        <div class="row g-4 mt-1">
+            <div class="col-md-4">
+                <div class="text-center p-4 rounded h-100" style="background: rgba(236, 72, 153, 0.05); border: 1px solid rgba(236, 72, 153, 0.1);">
+                    <div class="mb-3">
+                        <i class="fa-solid fa-circle-user fa-5x text-pink" style="color: #ec4899;"></i>
+                    </div>
+                    <h5 id="res_id" class="text-white mb-1">STU-001</h5>
+                    <div id="res_cluster" class="badge rounded-pill bg-info mb-3 fs-6">Focused Achiever</div>
+                    <p id="res_email" class="text-muted small">email@example.com</p>
+                </div>
+            </div>
+            <div class="col-md-8">
+                <div class="row g-3">
+                    <div class="col-sm-4">
+                        <div class="p-3 rounded bg-glass-dark">
+                            <small class="text-muted d-block mb-1">Study Hours</small>
+                            <span id="res_hours" class="fs-4 fw-bold text-info">0.0</span>
+                        </div>
+                    </div>
+                    <div class="col-sm-4">
+                        <div class="p-3 rounded bg-glass-dark">
+                            <small class="text-muted d-block mb-1">Quiz Score</small>
+                            <span id="res_quiz" class="fs-4 fw-bold text-success">0.0</span>
+                        </div>
+                    </div>
+                    <div class="col-sm-4">
+                        <div class="p-3 rounded bg-glass-dark">
+                            <small class="text-muted d-block mb-1">Final Score</small>
+                            <span id="res_final" class="fs-4 fw-bold text-warning">0.0</span>
+                        </div>
+                    </div>
+                    <div class="col-sm-4">
+                        <div class="p-3 rounded bg-glass-dark">
+                            <small class="text-muted d-block mb-1">Attendance</small>
+                            <span id="res_attendance" class="fs-4 fw-bold text-primary">0%</span>
+                        </div>
+                    </div>
+                    <div class="col-sm-4">
+                        <div class="p-3 rounded bg-glass-dark">
+                            <small class="text-muted d-block mb-1">Stress Level</small>
+                            <span id="res_stress" class="fs-4 fw-bold text-danger">0/10</span>
+                        </div>
+                    </div>
+                    <div class="col-sm-4">
+                        <div class="p-3 rounded bg-glass-dark">
+                            <small class="text-muted d-block mb-1">Subject</small>
+                            <span id="res_subject" class="fs-5 fw-bold text-white">N/A</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="mt-4 p-3 rounded bg-dark border border-secondary border-opacity-25 small text-muted">
+                    <i class="fa-solid fa-clock-rotate-left me-2"></i> Last Activity: <span id="res_date" class="text-white-50">Never</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ===== SYSTEM METRICS SECTION ===== -->
+<div class="glass-card mb-4" style="border-top: 4px solid #f59e0b;">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h4 class="m-0"><i class="fa-solid fa-gauge-high text-warning me-2"></i> System Metrics</h4>
+        <span class="badge bg-warning text-dark fs-6">Live</span>
+    </div>
+    <div class="row g-3 text-center mb-4">
+        <div class="col-6 col-md-3">
+            <div class="p-3 rounded" style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1);">
+                <div class="fs-4 fw-bold text-info">{{ sys_metrics.total_records }}</div>
+                <small class="text-muted">Total Records</small>
+            </div>
+        </div>
+        <div class="col-6 col-md-3">
+            <div class="p-3 rounded" style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1);">
+                <div class="fs-4 fw-bold text-success">{{ sys_metrics.total_cols }}</div>
+                <small class="text-muted">Dataset Columns</small>
+            </div>
+        </div>
+        <div class="col-6 col-md-3">
+            <div class="p-3 rounded" style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1);">
+                <div class="fs-4 fw-bold text-warning">{{ sys_metrics.csv_size }}</div>
+                <small class="text-muted">CSV File Size</small>
+            </div>
+        </div>
+        <div class="col-6 col-md-3">
+            <div class="p-3 rounded" style="background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1);">
+                <div class="fs-4 fw-bold text-primary">{{ sys_metrics.kmeans_size }}</div>
+                <small class="text-muted">KMeans Model Size</small>
+            </div>
+        </div>
+    </div>
+    <hr class="border-secondary">
+    <h6 class="text-secondary mb-3"><i class="fa-solid fa-server me-2"></i> Component Health Status</h6>
+    <div class="row g-2">
+        {% set items = [
+            ('KMeans Clustering Engine (kmeans.pkl)', sys_metrics.kmeans_status, 'fa-brain'),
+            ('Standard Scaler (scaler.pkl)',          sys_metrics.scaler_status, 'fa-sliders'),
+            ('PCA Reducer (pca.pkl)',                 sys_metrics.pca_status,    'fa-compress-arrows-alt'),
+            ('Score Predictor LR (predictor.pkl)',    sys_metrics.predictor_status, 'fa-chart-line'),
+            ('CSV Data Storage (students.csv)',       sys_metrics.csv_status,    'fa-database'),
+        ] %}
+        {% for label, status, icon in items %}
+        <div class="col-md-6">
+            <div class="d-flex justify-content-between align-items-center p-2 rounded" style="background: rgba(255,255,255,0.03);">
+                <span><i class="fa-solid {{ icon }} text-info me-2"></i>{{ label }}</span>
+                <span class="badge {% if status in ['Online', 'Mounted'] %}bg-success{% else %}bg-danger{% endif %}">{{ status }}</span>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+
+<!-- ===== CLUSTER ANALYTICS + SCORE BANDS ===== -->
+<div class="row g-4 mb-4">
+    <!-- Cluster Distribution -->
+    <div class="col-md-6">
+        <div class="glass-card h-100" style="border-top: 4px solid #8b5cf6;">
+            <h5 class="mb-4"><i class="fa-solid fa-sitemap text-purple me-2" style="color:#8b5cf6;"></i> Cluster Distribution</h5>
+            {% for name, count in cluster_stats.items() %}
+            {% set pct = (count / sys_metrics.total_records * 100)|round(1) %}
+            <div class="mb-3">
+                <div class="d-flex justify-content-between mb-1">
+                    <span class="text-white">{{ name }}</span>
+                    <span class="text-info fw-bold">{{ count }} <small class="text-secondary">({{ pct }}%)</small></span>
+                </div>
+                <div class="progress" style="height: 8px; border-radius: 4px;">
+                    <div class="progress-bar" style="width: {{ pct }}%; background: linear-gradient(90deg, #8b5cf6, #3b82f6);"></div>
+                </div>
+            </div>
+            {% else %}
+            <p class="text-muted">No cluster data available. Please train the model first.</p>
+            {% endfor %}
+        </div>
+    </div>
+
+    <!-- Score Band Distribution -->
+    <div class="col-md-6">
+        <div class="glass-card h-100" style="border-top: 4px solid #10b981;">
+            <h5 class="mb-4"><i class="fa-solid fa-signal text-success me-2"></i> Score Distribution Bands</h5>
+            {% set band_colors = ['#10b981', '#f59e0b', '#ef4444'] %}
+            {% for band, count in score_bands.items() %}
+            {% set pct = (count / sys_metrics.total_records * 100)|round(1) %}
+            <div class="mb-3">
+                <div class="d-flex justify-content-between mb-1">
+                    <span class="text-white">{{ band }}</span>
+                    <span class="text-warning fw-bold">{{ count }} <small class="text-secondary">({{ pct }}%)</small></span>
+                </div>
+                <div class="progress" style="height: 8px; border-radius: 4px;">
+                    <div class="progress-bar {% if loop.index == 1 %}bg-success{% elif loop.index == 2 %}bg-warning{% else %}bg-danger{% endif %}" style="width: {{ pct }}%;"></div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</div>
+
+<!-- ===== ACADEMIC AVERAGES TABLE ===== -->
+<div class="glass-card mb-4" style="border-top: 4px solid #3b82f6;">
+    <h5 class="mb-4"><i class="fa-solid fa-table-list text-primary me-2"></i> Academic Performance Averages</h5>
+    <div class="row g-3">
+        {% for metric, val in score_metrics.items() %}
+        <div class="col-6 col-md-3">
+            <div class="d-flex justify-content-between align-items-center p-3 rounded" style="background: rgba(59,130,246,0.1); border: 1px solid rgba(59,130,246,0.2);">
+                <span class="text-white-50">{{ metric }}</span>
+                <span class="text-info fw-bold fs-5">{{ val }}</span>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+
+<!-- ===== SCORE ANALYTICS CHART ===== -->
+<div class="glass-card" style="border-top: 4px solid #ef4444;">
+    <h5 class="mb-4"><i class="fa-solid fa-chart-bar text-danger me-2"></i> Score Band Analytics</h5>
+    <div class="chart-container" style="height: 220px;">
+        <canvas id="scoreBandChart"></canvas>
+    </div>
+</div>
+
+{% endblock %}
+
+{% block scripts %}
+<script>
+    // Score Band Chart
+    const bandLabels = {{ score_bands.keys()|list|tojson }};
+    const bandValues = {{ score_bands.values()|list|tojson }};
+    new Chart(document.getElementById('scoreBandChart').getContext('2d'), {
+        type: 'bar',
+        data: {
+            labels: bandLabels,
+            datasets: [{
+                label: 'Number of Students',
+                data: bandValues,
+                backgroundColor: ['#10b981', '#f59e0b', '#ef4444'],
+                borderRadius: 6,
+                borderWidth: 0
+            }]
+        },
+        options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: { legend: { display: false } },
+            scales: {
+                x: { grid: { display: false }, ticks: { color: '#94a3b8' } },
+                y: { grid: { color: 'rgba(255,255,255,0.05)' }, ticks: { color: '#94a3b8' }, beginAtZero: true }
+            }
+        }
+    });
+
+    // Cluster Scatter Chart (PCA)
+    {% if training_results and training_results.pca_points %}
+    const pcaData = {{ training_results.pca_points|tojson }};
+    const clusterColors = { 0: '#10b981', 1: '#3b82f6', 2: '#ef4444' };
+    const clusterNames  = { 0: 'Focused', 1: 'Balanced', 2: 'Struggling' };
+
+    new Chart(document.getElementById('clusterScatterChart').getContext('2d'), {
+        type: 'scatter',
+        data: {
+            datasets: [0, 1, 2].map(cid => ({
+                label: clusterNames[cid],
+                data: pcaData.filter(p => p.cluster === cid).map(p => ({ x: p.x, y: p.y })),
+                backgroundColor: clusterColors[cid],
+                pointRadius: 4,
+                hoverRadius: 6
+            }))
+        },
+        options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: { 
+                legend: { display: false },
+                tooltip: {
+                    callbacks: {
+                        label: (ctx) => `${clusterNames[ctx.datasetIndex]}: (${ctx.parsed.x.toFixed(2)}, ${ctx.parsed.y.toFixed(2)})`
+                    }
+                }
+            },
+            scales: {
+                x: { display: false },
+                y: { display: false }
+            }
+        }
+    });
+    {% endif %}
+
+    // Student Lookup AJAX
+    async function lookupStudent() {
+        const sid = document.getElementById('studentIdInput').value.trim();
+        const status = document.getElementById('lookupStatus');
+        const resPanel = document.getElementById('studentResult');
+        
+        if (!sid) {
+            status.innerHTML = '<span class="text-warning">Please enter a Student ID.</span>';
+            return;
+        }
+
+        status.innerHTML = '<i class="fa-solid fa-spinner fa-spin me-2"></i> Searching records...';
+        resPanel.classList.add('d-none');
+
+        try {
+            const response = await fetch(`/api/student_lookup/${sid}`);
+            const data = await response.json();
+
+            if (!response.ok) {
+                status.innerHTML = `<span class="text-danger"><i class="fa-solid fa-circle-exclamation me-1"></i> ${data.error || 'Lookup failed'}</span>`;
+                return;
+            }
+
+            // Populate mapping
+            document.getElementById('res_id').textContent = data.student_id || 'Unknown';
+            document.getElementById('res_email').textContent = data.email || 'N/A';
+            document.getElementById('res_hours').textContent = data.study_hours || '0.0';
+            document.getElementById('res_quiz').textContent = data.quiz_score || '0.0';
+            document.getElementById('res_final').textContent = data.final_score || '0.0';
+            document.getElementById('res_attendance').textContent = (data.attendance || 0) + '%';
+            document.getElementById('res_stress').textContent = (data.stress_level || 0) + '/10';
+            document.getElementById('res_subject').textContent = data.subject || 'N/A';
+            document.getElementById('res_date').textContent = data.date || 'No Date';
+
+            const clusterBadge = document.getElementById('res_cluster');
+            clusterBadge.textContent = data.cluster_name;
+            clusterBadge.className = 'badge rounded-pill mb-3 fs-6 ' + 
+                (data.cluster == 0 ? 'bg-success' : (data.cluster == 1 ? 'bg-primary' : 'bg-danger'));
+
+            status.innerHTML = `<span class="text-success"><i class="fa-solid fa-check me-1"></i> Profile loaded successfully!</span>`;
+            resPanel.classList.remove('d-none');
+        } catch (err) {
+            status.innerHTML = '<span class="text-danger">A network error occurred.</span>';
+            console.error(err);
+        }
+    }
+</script>
+{% endblock %}

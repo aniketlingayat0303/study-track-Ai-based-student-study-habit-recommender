@@ -1,0 +1,38 @@
+{
+    "admin": {
+        "password": "admin123",
+        "role": "admin"
+    },
+    "student": {
+        "password": "student123",
+        "role": "student"
+    },
+    "Aniket": {
+        "password": "aniket@2003",
+        "role": "student"
+    },
+    "sumathy": {
+        "password": "sumthy@2003",
+        "role": "admin"
+    },
+    "Sumathy": {
+        "password": "Sumthy@2003",
+        "role": "admin"
+    },
+    "AniketL": {
+        "password": "Aniket@2003",
+        "role": "student"
+    },
+    "Aman_123": {
+        "password": "Aman@12345",
+        "role": "student"
+    },
+    "Akshya": {
+        "password": "Akshya@1234",
+        "role": "admin"
+    },
+    "Bullet": {
+        "password": "Aniket@2003",
+        "role": "student"
+    }
+}
